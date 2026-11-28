@@ -1,0 +1,40 @@
+{
+  "slug": "dont-be-angry-im-so-cute-pet",
+  "title": "\"Don't be angry, I'm so cute\": your pet, the mess and the big eyes",
+  "published": "2026-11-28T18:40:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield"],
+  "summary": "Your pet sits beside the mess it made, looks up with huge eyes and tilts its head, as if cuteness should cancel the trouble.",
+  "why": "Virlo's trend tracker, updated November 27, 2026, lists \"Teacher don't be angry because I am so cute\" as fresh: 231 creators used it in the last 7 days and none the week before, with about 18.2M total views. People lip-sync a short original sound about why they shouldn't be in trouble while the screen shows what went wrong. The tracker doesn't say anyone makes it with AI, so this pack is our AI version with your pet in the starring role.",
+  "steps": [
+    "Pick a clear photo of your pet with its face and markings easy to see.",
+    "Choose the mess: a chewed slipper, a tipped plant, a roll of unrolled paper towel.",
+    "Paste the main prompt into an image-to-video tool with the photo.",
+    "Add the trending sound from the app's library, add one line of caption, and say it's made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: caught by the mess",
+      "text": "Use the pet in this photo. Keep its face, fur colour and markings exactly the same. Make a 10-second vertical clip in a bright, tidy living room. Seconds 0 to 3: the camera slowly pans across the floor to a tipped-over houseplant with soil spread across the rug. Seconds 3 to 6: the camera stops on the pet sitting right next to the soil, a little on its nose. Seconds 6 to 10: the pet looks up into the lens with wide, shiny eyes, tilts its head slowly to one side, then the other, and its ears soften. Soft daylight, gentle handheld camera, realistic fur and movement. No text, no logos."
+    },
+    {
+      "label": "Variation: the paper towel roll",
+      "text": "Use the cat in this photo. Keep its face, fur and markings the same. Make a 10-second vertical clip in a kitchen. A paper towel roll has been pulled out into a long, twisted trail across the floor. The camera follows the trail to the cat, lying in the middle of it with one paw still on the roll. The cat freezes, looks up at the camera with huge round eyes and gives one slow blink. Warm morning light, realistic. No text, no logos."
+    },
+    {
+      "label": "Variation: two pets, one suspect",
+      "text": "Use the two pets in this photo. Keep each face, fur colour and markings the same. Make a 10-second vertical clip in a hallway. A chewed slipper lies on the floor between them. The camera moves from the slipper up to the two pets. One looks away at the wall, very innocent. The other looks straight into the lens with big, pleading eyes and tilts its head. Soft light, slow push-in, realistic. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the shop pet",
+      "text": "Use this photo of our shop cat or dog [upload] and this photo of our shop [upload]. Keep the pet's face and markings exactly the same, and keep the shop looking like the photo. Make a 10-second vertical clip. The camera finds a small pile of knocked-over gift boxes near the counter, then moves to the pet sitting beside them. The pet looks up with big eyes and tilts its head, as if asking to be forgiven. Warm light, steady camera. No readable text, no logos or brand names."
+    }
+  ],
+  "tips": [
+    "Pick a harmless mess. Nothing that would hurt a real pet, like chocolate, cords or broken glass.",
+    "A photo taken at your pet's eye level makes the big-eyes moment land.",
+    "Keep your caption short, like \"Who did this?\" or \"I'm sure there's an explanation.\"",
+    "Say it's made with AI in your caption."
+  ],
+  "tags": ["pets", "video", "image-to-video", "funny", "business"]
+}

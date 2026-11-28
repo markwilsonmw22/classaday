@@ -1,0 +1,40 @@
+{
+  "slug": "wait-hold-on-whos-that",
+  "title": "\"Wait, hold on… who's that?\": the double-take reveal",
+  "published": "2026-11-28T18:40:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield"],
+  "summary": "You look into the camera, do a double take, and the shot swings round to show who's with you: a partner's hand, a friend, your pet or a new product.",
+  "why": "Virlo's trend tracker, updated November 27, 2026, lists the \"Who's That? soft launch\" as fresh: 150 creators used it in the last 7 days and none the week before, with about 11.8M views in total. People lip-sync an original sound of a man asking \"who's that?\" and then reveal a friend, a partner's hand or face, or themselves. Our earlier soft-launch pack is slow and dreamy and never shows the person; this one is a quick, funny double take with a reveal. The tracker doesn't say it's made with AI, so these prompts are our AI version.",
+  "steps": [
+    "Get a clear photo of you, plus a photo of who or what you're revealing. Only use photos of people who have agreed.",
+    "Paste the main prompt into an image-to-video tool with both photos.",
+    "Add the trending sound from the app's library so the double take lines up with the line.",
+    "Post it and say it's made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the hand on your shoulder",
+      "text": "Use the person in the first photo as the main person. Keep their face, hair and clothes exactly the same. Make an 8-second vertical selfie-style clip in a cosy café with warm light. Seconds 0 to 3: the person smiles at the camera, relaxed, holding a mug. Seconds 3 to 5: they stop, look at the lens, then glance sideways with wide eyes, a quick double take. Seconds 5 to 8: the camera swings a little to show a hand resting on their shoulder, with a simple ring and a knit sleeve, and the person grins and shrugs. The other person's face stays out of frame. Realistic, handheld. No text, no logos."
+    },
+    {
+      "label": "Variation: full reveal with your partner or friend",
+      "text": "Use the people in these two photos. Keep both faces, hair and clothes exactly the same. Make an 8-second vertical clip on a snowy evening street with string lights. The first person looks into the camera, then freezes and does a slow double take to the side. The camera pans to show the second person standing right there, waving at the lens. They both laugh. Realistic, gentle handheld camera. No text, no logos."
+    },
+    {
+      "label": "Variation: your pet is the new love",
+      "text": "Use the person in the first photo and the pet in the second photo. Keep both looking exactly the same. Make an 8-second vertical clip in a living room. The person looks into the camera, stops mid-smile and does a dramatic double take. The camera tilts down to reveal the pet sitting on their lap, staring proudly at the lens. The person holds the pet up like a big announcement. Soft lamp light, realistic. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the new product",
+      "text": "Use this photo of me [upload] and this photo of our new product [upload]. Keep my face and the product exactly the same. Make an 8-second vertical clip in our shop. I smile at the camera, then stop, look sideways and do a double take. The camera pans to the new product sitting on the counter under a soft spotlight, and I point at it with both hands. Warm light, handheld. No readable text, no logos or brand names."
+    }
+  ],
+  "tips": [
+    "Ask before you post anyone else's face or hand, even for a soft launch.",
+    "Make the double take big. A slow freeze, then a fast turn, reads best on a small screen.",
+    "Line the reveal up with the question in the sound.",
+    "Say it's made with AI in your caption."
+  ],
+  "tags": ["soft-launch", "video", "reveal", "funny", "business"]
+}
