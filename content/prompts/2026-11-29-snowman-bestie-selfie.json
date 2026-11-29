@@ -1,0 +1,40 @@
+{
+  "slug": "snowman-bestie-selfie",
+  "title": "Snowman bestie: a cheeky selfie with a snowman in sunglasses",
+  "published": "2026-11-29T18:54:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Seedance"],
+  "summary": "A selfie in a snowy pine forest: you pout, your snowman friend sticks out its tongue, flashes a twig peace sign and winks over its shades.",
+  "why": "Remake The Trend lists \"Snowman Bestie\" as hot, with 74 creators posting AI versions in the seven days to November 29, 2026. It says the template went round from a TikTok post on November 21, after posts sharing still-photo versions made with ChatGPT on November 18 and 19.",
+  "steps": [
+    "Pick one clear selfie, face and shoulders, taken at arm's length.",
+    "For a still photo, paste the image prompt into ChatGPT or Gemini with your selfie.",
+    "For the moving version, use that photo as the start frame in an image-to-video tool with the video prompt. Set vertical 9:16, about 10 seconds.",
+    "Pick the take where the snowman's wink is clear, and add a jingly holiday sound."
+  ],
+  "prompts": [
+    {
+      "label": "Image prompt: the snowman selfie",
+      "text": "Using the person in my photo, make a realistic close selfie taken at arm's length, shoulders up, in a snowy pine forest with snow gently falling. Right beside them is a friendly snowman, cheek to cheek with them. The snowman has round black sunglasses, a knitted beanie with a pom-pom, a striped scarf and a carrot nose, and is sticking its tongue out playfully while holding up a twig hand in a peace sign. The person does a cute pout at the lens. Soft white winter daylight, natural colours. Keep the person's face exactly as in the photo. Vertical 9:16. No text, no logos."
+    },
+    {
+      "label": "Video prompt: the wink",
+      "text": "Vertical 9:16 selfie video, about 10 seconds, handheld at arm's length in a snowy pine forest with snow falling. The person from my photo pouts at the camera. The snowman beside them, in black sunglasses, a pom-pom beanie and a striped scarf, sticks out its tongue and raises a twig peace sign. Then it slowly lowers its sunglasses with its twig hand and gives a big wink. Both lean their heads together and grin at the camera. Soft winter daylight. Keep the person's face the same as the photo. No text."
+    },
+    {
+      "label": "Variation: a snowy Canadian backyard",
+      "text": "Vertical 9:16 selfie video, about 10 seconds. The person from my photo, in a toque and winter coat, takes a selfie in a snowy backyard with a wooden fence, a shovel stuck in a snowbank and a house with warm lit windows behind. A snowman with sunglasses and a striped scarf leans in, sticks out its tongue, winks over its shades, and both grin as big snowflakes fall. Keep the person's face the same as the photo. No text."
+    },
+    {
+      "label": "Variation for a small business: the shopfront snowman",
+      "text": "Vertical 9:16 selfie video, about 10 seconds. The shop owner from my photo takes a selfie outside their snowy shopfront with holiday lights in the window. A cheerful snowman beside them wears sunglasses and a scarf in the shop's colours, holds a small sign that says \"Open\", winks over its shades, and both grin at the camera as snow falls. Keep the owner's face and the shopfront the same as the photos. No other text, no logos."
+    }
+  ],
+  "tips": [
+    "Ask for a selfie \"at arm's length, shoulders up\" so it looks like you took it yourself.",
+    "If the snowman's face goes blank, say \"the snowman has a clear, cheeky expression\".",
+    "Change the scarf colours to match your team, your shop or your holiday outfit.",
+    "Do a friend version with two photos, but only with friends who said yes."
+  ],
+  "tags": ["video", "christmas", "winter", "selfie", "business"]
+}

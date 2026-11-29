@@ -1,0 +1,40 @@
+{
+  "slug": "cleaning-his-console-bath-prank",
+  "title": "\"Cleaning his console\": the bathtub prank, with a sweet smile",
+  "published": "2026-11-29T18:50:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Seedance", "Veo", "Higgsfield"],
+  "summary": "A selfie clip by a bubbling bathtub: you smile, slide a game console into the water, toss the controller in after it and giggle. All AI, no gadgets harmed.",
+  "why": "Two trend trackers list it this week. Jump On The Trend traces it to a TikTok post from November 21, 2026 that it says had about 90 million views and 8.9 million likes when checked on November 27. Remake The Trend added an AI version on November 28 and says it passed 91 million plays within a week.",
+  "steps": [
+    "Pick one clear selfie of yourself, face and shoulders, in good light.",
+    "Open an image-to-video tool that takes a reference photo and paste the main prompt. Set it to vertical 9:16 and 7 to 10 seconds.",
+    "Generate a few takes. Keep the one where your face stays steady and the splash lands cleanly.",
+    "Add a caption like \"cleaning his console for him\" and a light, cheerful sound."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the bathtub clean",
+      "text": "Vertical 9:16 selfie video, about 8 seconds, handheld phone at arm's length. The person from my photo kneels at the edge of a large corner bathtub full of gently bubbling water, in a tiled bathroom with warm light. They smile sweetly at the camera, then slowly lower a plain white game console into the water and watch it sink. Next they pick up a plain white controller from the edge of the tub and toss it in with a small splash. They giggle, put a hand on their cheek and give a little wave. Keep their face and clothes the same as the photo. Plain white devices with no logos, no brand names, no text."
+    },
+    {
+      "label": "Variation: the twist, it was a toy",
+      "text": "Vertical 9:16 selfie video, about 9 seconds. The person from my photo kneels by a bubbling bathtub and smiles at the camera. They lower a plain white game console into the water. It bobs straight back up and floats like a rubber duck, and a squeak sound plays. They lift it out, show it is a soft foam toy, and laugh. Warm bathroom light, tiled walls. Keep their face the same as the photo. No logos, no text."
+    },
+    {
+      "label": "Variation: your pet does the cleaning",
+      "text": "Vertical 9:16 video, about 8 seconds. The pet from my photo sits on the edge of a bubbling bathtub, looking proud. It nudges a plain white game controller off the edge with one paw, and it drops into the water with a plop. The pet looks straight at the camera with a calm, innocent face, then blinks slowly. Warm bathroom light. Keep the pet's markings the same as the photo. No logos, no text."
+    },
+    {
+      "label": "Variation for a small business: the waterproof test",
+      "text": "Vertical 9:16 selfie video, about 8 seconds. The shop owner from my photo kneels by a bubbling bathtub and smiles at the camera. They drop the product from my second photo into the water on purpose. It keeps glowing or working under the water as bubbles rise around it. They lift it out, dry and fine, and give a thumbs up. Warm light, tiled bathroom. Show the product exactly as in the photo. No other logos and no text on screen."
+    }
+  ],
+  "tips": [
+    "It's a joke clip. Make it with AI, and never do it to a real console.",
+    "Ask for \"plain white devices with no logos\" so the tool doesn't draw a real brand.",
+    "For the business version, only show it working underwater if your product really is waterproof.",
+    "If the splash looks messy, shorten the clip to 7 seconds and try again."
+  ],
+  "tags": ["video", "image-to-video", "funny", "couples", "business"]
+}

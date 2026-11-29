@@ -1,0 +1,40 @@
+{
+  "slug": "elevator-deadpan-duo",
+  "title": "Elevator deadpan: one walks in, one sings, both stare at the camera",
+  "published": "2026-11-29T18:52:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Seedance", "Veo", "Higgsfield"],
+  "summary": "Two friends in a steel elevator: one mouths the song, the other walks in, fixes their hair, checks a phone, then you both stand side by side with blank faces.",
+  "why": "Jump On The Trend marks \"365 Elevator\" as rising. It traces it to a TikTok edit from November 19, 2026 set to the song \"365\", and says that account's follow-up edits added up to about 34 million views by November 24, with pet versions showing up from November 25.",
+  "steps": [
+    "Pick two clear photos: you and a friend who said yes. Waist up or full body works best.",
+    "Use an image-to-video tool that takes two reference photos, or make one starting frame with the image prompt below.",
+    "Paste the main prompt, set vertical 9:16 and about 12 to 14 seconds, and generate a few takes.",
+    "Add your trending sound in the app and line up the blank stare with the last beat."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the elevator stare",
+      "text": "Vertical 9:16 video, about 13 seconds, one continuous shot. The camera is fixed, straight on from the open doorway of a brushed-steel elevator with two white strip lights on the ceiling. The first person from my photos stands on the right, in a loose black shirt, mouthing the words to a song with a calm face. The second person from my photos walks in with their back to the camera, in a white T-shirt, turns around, touches their hair and glances at their phone. They end side by side, arms by their sides, staring at the camera with completely straight, deadpan faces. Cool, flat elevator light. Keep both faces the same as the photos. No text, no logos."
+    },
+    {
+      "label": "Image prompt: both of you in one starting frame",
+      "text": "Using the two people in these photos, make one realistic photo of them standing side by side inside a brushed-steel elevator, seen straight on from the doorway. Two white strip lights on the ceiling, cool flat light. One wears a loose black shirt, the other a plain white T-shirt. Both look at the camera with straight, blank faces. Keep their faces exactly as in the photos. Vertical 9:16. No text, no logos."
+    },
+    {
+      "label": "Variation: you and your pet",
+      "text": "Vertical 9:16 video, about 12 seconds, fixed camera facing a brushed-steel elevator. The person from my first photo stands on the left, mouthing a song with a calm face. The pet from my second photo trots in, turns around and sits neatly beside them. Both look straight at the camera with the same serious, unbothered expression. Cool, flat elevator light. Keep the person and the pet the same as the photos. No text."
+    },
+    {
+      "label": "Variation for a small business: the team elevator",
+      "text": "Vertical 9:16 video, about 12 seconds, fixed camera facing a steel elevator. Two team members from my photos, in their work aprons or uniforms, ride up together. One mouths a song, the other steps in holding a box of the product from my third photo, turns and stands beside them. Both stare at the camera with straight, deadpan faces as the doors begin to close. Cool, flat light. No text, no logos except what is on the product in the photo."
+    }
+  ],
+  "tips": [
+    "The joke is the blank face. Add \"no smiling, completely straight faces\" if your takes keep grinning.",
+    "Say \"the camera does not move\" to stop the tool adding zooms.",
+    "Add the music in the app after you generate. Most tools can't match a song by name.",
+    "Only use photos of people who agreed to be in your video."
+  ],
+  "tags": ["video", "image-to-video", "friends", "funny", "business"]
+}
