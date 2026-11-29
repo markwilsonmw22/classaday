@@ -1,0 +1,40 @@
+{
+  "slug": "private-jet-arrival-joke",
+  "title": "Private jet arrival: you wave from the steps like it's a world tour",
+  "published": "2026-11-29T06:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "One photo becomes a tongue-in-cheek 10-second clip: you step off a white jet, wave, and walk past a cheering crowd to a waiting car.",
+  "why": "Remake the Trend's weekly AI video list, updated November 28, 2026, added \"Private Jet Exit\" on November 26 and counts 39 creators posting it in the past week. The person steps out of a white private jet, waves, and walks across the tarmac between two guards to a black car while a crowd cheers behind barriers. We haven't covered it before.",
+  "steps": [
+    "Pick one clear, full-body photo of yourself. Sunglasses and a smart outfit help sell the joke.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and about 10 seconds. Make a few takes.",
+    "Add a funny caption that makes the joke clear, like \"Me arriving at the family dinner\" or \"Back from the corner store\"."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the arrival",
+      "text": "Vertical 9:16 video, about 10 seconds. A sleek white private jet with no markings sits on a sunny airport tarmac. The door opens and the person from my photo steps out at the top of the stairs, pauses, and gives a slow, grand wave. They walk down the steps and across the tarmac toward a waiting black car, with two calm guards in dark suits walking on each side. Behind metal barriers, a small crowd cheers and waves. Low-angle shot that follows them, warm afternoon light, light breeze. Keep their face, hair and clothes the same as the photo. No logos, no text, no famous faces in the crowd."
+    },
+    {
+      "label": "Variation: your pet arrives",
+      "text": "Vertical 9:16 video, about 10 seconds. A small white private jet with no markings sits on a sunny tarmac. The door opens and the pet from my photo appears at the top of the stairs, wearing tiny sunglasses. It trots down the steps between two guards in dark suits toward a waiting black car, while a crowd behind barriers cheers. Low-angle tracking shot. Keep the pet's markings exactly the same as the photo. No logos or text."
+    },
+    {
+      "label": "Variation: snowy Canadian runway",
+      "text": "Vertical 9:16 video, about 10 seconds. A white private jet with no markings sits on a small snowy northern airstrip, pine trees behind it. The person from my photo steps out in a big winter parka, waves grandly, and walks down the steps toward a waiting pickup truck while a handful of bundled-up friends cheer behind a snowbank. Light snow falls. Low-angle shot. Keep their face the same as the photo. No logos or text."
+    },
+    {
+      "label": "Variation for a small business: the VIP delivery",
+      "text": "Vertical 9:16 video, about 10 seconds. A white private jet with no markings sits on a sunny tarmac. The door opens and a guard in a dark suit carries the product from my photo, [describe it], down the stairs on a velvet cushion, toward a waiting black car, as a small crowd behind barriers cheers. Low-angle tracking shot. Keep the product exactly as it looks in the photo. No logos, no text. Playful and over the top."
+    }
+  ],
+  "tips": [
+    "The joke works best when the caption is ordinary, so viewers know it's a gag, not a real trip.",
+    "Say \"no markings\" and \"no logos\" so the tool doesn't paint an airline or brand on the plane.",
+    "Don't use it to pretend you really flew somewhere. Keep it clearly playful.",
+    "For a business, ask for slow, smooth camera moves so the product stays sharp."
+  ],
+  "tags": ["video", "image-to-video", "funny", "travel", "business"]
+}

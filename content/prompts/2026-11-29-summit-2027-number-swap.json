@@ -1,0 +1,40 @@
+{
+  "slug": "summit-2027-number-swap",
+  "title": "Peak 2027: you push the 6 off a snowy summit and set the 7 in place",
+  "published": "2026-11-29T06:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "One photo becomes a 10-second new-year clip: giant stone numbers read 2026 on a mountain top, you swap the 6 for a 7, and the sunrise turns them gold.",
+  "why": "Remake the Trend's weekly AI video list, updated November 28, 2026, added \"Peak 2027\" that day and counts 12 creators posting it in the past week. On a snowy summit, giant stone numbers read 2026; the person pushes the 6 off the edge, sets a 7 in its place, and the numbers glow gold at sunrise. Our earlier new-year pack is a hug with your future self; this one is a solo hero moment on a mountain.",
+  "steps": [
+    "Pick one clear, full-body photo of yourself. Winter clothes suit the scene best.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and about 10 seconds. Make three or four takes.",
+    "Keep the take where the numbers read clearly as 2026, then 2027. Post it now or save it for New Year's Eve."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the summit swap",
+      "text": "Vertical 9:16 video, about 10 seconds. The person from my photo stands on a snowy mountain summit at dawn. Beside them stand four huge carved stone numbers reading 2026, each taller than they are, dusted with snow. The person walks to the 6, leans into it and pushes it slowly over the edge, where it tumbles out of sight. They then roll a matching stone 7 into the empty spot, so the numbers read 2027. The sun rises over the peaks and the four numbers glow warm gold. The person steps back and raises both arms. Wide shot, slow drift to the side. Keep their face, hair and clothes the same as the photo. Crisp, cinematic light. The numbers must read 2026 at the start and 2027 at the end."
+    },
+    {
+      "label": "Variation: two of you",
+      "text": "Vertical 9:16 video, about 10 seconds. The two people from my photos stand on a snowy summit next to four giant stone numbers reading 2026. Together they push the 6 off the edge, then lift a stone 7 into its place so it reads 2027. Sunrise turns the numbers gold, and they high-five. Wide shot, slow push in. Keep both faces and outfits the same as the photos. The numbers must read clearly."
+    },
+    {
+      "label": "Variation: Canadian lake version",
+      "text": "Vertical 9:16 video, about 10 seconds. The person from my photo stands on a frozen lake surrounded by snowy pine trees, next to four tall ice-block numbers reading 2026. They slide the 6 away across the ice and push an ice 7 into its spot, so it reads 2027. Pink morning light hits the numbers and they sparkle. The person cheers. Still, wide camera. Keep their face and clothes the same as the photo."
+    },
+    {
+      "label": "Variation for a small business: the year-end thank you",
+      "text": "Vertical 9:16 video, about 10 seconds. The owner from my photo stands on a snowy hilltop beside four giant stone numbers reading 2026. They swap the 6 for a 7, so it reads 2027, and the numbers glow gold at sunrise. The product from my second photo, [describe it], sits on a small rock in the foreground. The owner waves to the camera. Wide shot. Keep the person and the product the same as the photos. No text, no logos added."
+    }
+  ],
+  "tips": [
+    "AI often scrambles numbers. Say the exact digits twice in the prompt and pick the take where they read right.",
+    "Add your own caption after, like \"Ready for 2027\", in your editing app. Text made by the video tool can come out garbled.",
+    "If the stone falls too fast, add \"slowly\" and \"heavy\" to the push.",
+    "Save it for the last week of December if you want it to land on New Year's Eve."
+  ],
+  "tags": ["video", "image-to-video", "new-year", "cinematic", "business"]
+}

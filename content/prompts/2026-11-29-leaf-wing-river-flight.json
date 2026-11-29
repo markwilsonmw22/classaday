@@ -1,0 +1,40 @@
+{
+  "slug": "leaf-wing-river-flight",
+  "title": "Leaf wings: you fly over a river while crocodiles snap below",
+  "published": "2026-11-29T06:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "One photo becomes a silly 10-second clip: leaves tied to your arms, a running jump, a wobbly flight over a river, and crocodiles just missing your feet.",
+  "why": "Remake the Trend's weekly AI video list, updated November 28, 2026, added \"Banana Leaf Flying\" on November 25 and counts 43 creators posting it in the past week. The person ties big leaves to their arms on a riverbank, runs, leaps and flies across while crocodiles snap at their feet, then lands on a palm trunk. We haven't covered it before.",
+  "steps": [
+    "Pick one clear, full-body photo of yourself. Shorts and a T-shirt fit the jungle scene.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and about 10 seconds. Make a few takes.",
+    "Keep the take with the closest crocodile miss and the funniest landing."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the leaf flight",
+      "text": "Vertical 9:16 video, about 10 seconds. The person from my photo stands on a muddy tropical riverbank with two huge, long green leaves tied to their arms with string, like homemade wings. They take a running start and leap off the bank, flapping hard. They wobble but stay up, gliding low over the brown river. Two crocodiles burst out of the water and snap their jaws just below the person's feet, missing by a hair. The person pulls their knees up, panics, then lands hugging a leaning palm trunk on the far side and looks back at the camera, stunned. Side tracking shot that follows the flight. Bright daylight. Keep their face, hair and clothes the same as the photo. Funny, cartoonish timing, no injuries."
+    },
+    {
+      "label": "Variation: friends cheering",
+      "text": "Vertical 9:16 video, about 10 seconds. The person from my first photo flies over a jungle river with big green leaves tied to their arms, flapping wildly while crocodiles snap just under their feet. On the far bank, the friend from my second photo jumps up and down cheering, then catches them in a hug as they crash-land. Tracking shot, bright daylight. Keep both faces and outfits the same as the photos. Light, comedic, nobody gets hurt."
+    },
+    {
+      "label": "Variation: Canadian winter version",
+      "text": "Vertical 9:16 video, about 10 seconds. The person from my photo stands on a snowy riverbank with two big evergreen branches tied to their arms like wings. They run, jump and glide low over an icy river. A pair of curious beavers pop up from the water and splash just below their boots. The person lands in a soft snowbank on the other side and throws up their arms. Tracking shot, soft winter light. Keep their face and winter clothes the same as the photo."
+    },
+    {
+      "label": "Variation for a small business: special delivery",
+      "text": "Vertical 9:16 video, about 10 seconds. The owner from my photo stands on a jungle riverbank holding a small parcel, with big green leaves tied to their arms. They leap and glide over the river, crocodiles snapping just below, and land safely on the far bank. They hold the parcel up to the camera with a proud grin. Tracking shot, bright daylight. Keep the person the same as the photo. No text, no logos added. Funny, no injuries."
+    }
+  ],
+  "tips": [
+    "Say \"missing by a hair\" and \"no injuries\" so the crocodiles stay funny, not scary.",
+    "A side tracking shot makes the flight feel real. A still camera often makes the person float in place.",
+    "If the leaves turn into real wings, repeat \"homemade leaf wings tied on with string\".",
+    "This is AI only. Please don't try leaf wings near a real river."
+  ],
+  "tags": ["video", "image-to-video", "funny", "animals", "business"]
+}
