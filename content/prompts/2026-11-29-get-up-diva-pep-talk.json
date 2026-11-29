@@ -1,0 +1,40 @@
+{
+  "slug": "get-up-diva-pep-talk",
+  "title": "\"Get up, diva\": the pep talk after a rough moment",
+  "published": "2026-11-29T00:44:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Show a small setback, then flip it with the line \"Get up, diva\" and a quick, funny pep talk. AI helps you write the setback and the comeback.",
+  "why": "Later's Instagram Reels trends roundup, updated November 27, 2026, lists \"Get up, diva\" from November 20: a pep talk after a setback, with the on-screen text \"Get up, diva\" over original audio. Our other text packs are lists and relatable captions; this one is a two-part fall-and-bounce-back.",
+  "steps": [
+    "Think of a small, everyday setback: a burnt dinner, a missed bus, a typo in a big email.",
+    "Use the main prompt to get setback captions and short pep-talk lines.",
+    "Film two quick shots: you looking defeated (on the couch, on the floor, head on the desk), then you standing up and fixing your hair or coat.",
+    "Put the setback caption on the first shot and \"Get up, diva\" plus one pep-talk line on the second. Use the trend's original audio."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: setback and comeback",
+      "text": "I'm making a short Reel. First shot: me looking defeated after a small setback. Second shot: me getting up with the text \"Get up, diva\". My setback is: [your small setback]. Write 8 options for the first-shot caption (under 10 words, funny and honest) and 8 short pep-talk lines for the second shot (under 12 words, dramatic in a playful way, like a best friend hyping you up). No hashtags, no emojis, nothing mean about anyone else."
+    },
+    {
+      "label": "Variation: December edition",
+      "text": "Write 10 pairs of lines for a two-shot \"Get up, diva\" Reel about small December struggles: tangled lights, a gift that won't wrap neatly, cookies that spread into one big cookie, shovelling the driveway twice. Each pair has a setback caption (under 10 words) and a pep-talk line (under 12 words). Keep it light, warm and in plain Canadian English."
+    },
+    {
+      "label": "Variation: say it to a friend",
+      "text": "My friend just had a small setback: [what happened, kept general]. Write 6 short, cheerful \"Get up, diva\" pep-talk messages I could send them or put on screen in a Reel we film together. Each under 15 words, kind, a bit dramatic, never making fun of them."
+    },
+    {
+      "label": "Variation for a small business: behind-the-scenes bounce-back",
+      "text": "I run [type of business]. Write 8 pairs of lines for a \"Get up, diva\" Reel about small, harmless behind-the-scenes mishaps, like a sign blowing over or the card reader taking a nap. Each pair: a setback caption under 10 words and a pep-talk line under 12 words. No sales talk, no discounts, no complaints about customers."
+    }
+  ],
+  "tips": [
+    "Keep the setback small and funny. This trend is about bouncing back, not real bad news.",
+    "Make the second shot bigger: stand up, put on sunglasses, fix your coat, walk off.",
+    "Short captions win. If a line wraps to three rows on your phone, cut it.",
+    "Only include other people if they're happy to be in it."
+  ],
+  "tags": ["text", "reels", "instagram", "funny", "business"]
+}

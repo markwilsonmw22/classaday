@@ -1,0 +1,40 @@
+{
+  "slug": "snow-road-vapour-ring-jump",
+  "title": "Snow road jump: a ring of frosty vapour behind you in the headlights",
+  "published": "2026-11-29T00:44:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "Make a 3-second winter clip from one photo: you jump on a snowy road at night and a pale ring of vapour blooms behind you in the headlights.",
+  "why": "AI Trend Club lists \"Snow Road Steam Ring\", traced to a TikTok post from November 27, 2026 with 105,800 views on the original. It's a silent 3-second vertical clip: a person jumps on a snowy road at night, lit by headlights, and a pale white vapour ring appears behind them. Our other winter packs are dances and snow globes; this one is a single, quiet hero moment.",
+  "steps": [
+    "Choose one clear, full-body photo of yourself in winter clothes. A plain background is easiest.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and the shortest length, about 3 seconds. Generate three or four takes.",
+    "Pick the take where the ring forms right as you land, then post it silent or with a soft wind sound."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the vapour ring",
+      "text": "Vertical 9:16 video, about 3 seconds. The person from my photo stands in the middle of a quiet, snowy country road at night, lit from behind by the warm glow of car headlights. They crouch and jump straight up. At the top of the jump, a smooth, pale white ring of frosty vapour bursts outward behind them, like a slow ripple of breath in cold air, glowing in the headlights. Fine snow drifts through the beams. They land softly and look toward the camera. Camera stays still at chest height. Keep their face, hair and clothes the same as the photo. Calm, cinematic, no text."
+    },
+    {
+      "label": "Variation: northern lights ring",
+      "text": "Vertical 9:16 video, about 3 seconds. The person from my photo stands on a snowy rural road at night under a clear sky with soft green northern lights. They jump, and a thin ring of glowing pale green mist spreads out behind them and fades as they land. Snow sparkles on the ground. Still camera, wide shot. Keep their face and outfit the same as the photo."
+    },
+    {
+      "label": "Variation: pet version",
+      "text": "Vertical 9:16 video, about 3 seconds. The pet from my photo stands on a snowy path at night, lit by a porch light. It hops up playfully, and a small, soft ring of frosty mist puffs out behind it, then drifts away as it lands and shakes snow off its fur. Still camera at the pet's eye level. Keep the pet's markings exactly the same as the photo."
+    },
+    {
+      "label": "Variation for a small business: the winter launch moment",
+      "text": "Vertical 9:16 video, about 3 seconds. The product from my photo, [describe it], sits on a small snowbank by a quiet road at night, lit by warm headlights. Snow falls gently. A smooth ring of pale frosty vapour bursts outward behind the product, then slowly fades, leaving it glowing in the light. Still camera, close-up. Keep the product exactly as it looks in the photo. No text, no logos added."
+    }
+  ],
+  "tips": [
+    "Ask for a still camera. The ring reads best when nothing else is moving.",
+    "Backlight is the trick: headlights or a porch light behind you make the vapour glow.",
+    "If the ring looks like smoke or fire, add \"soft, white, frosty mist, not smoke\".",
+    "This is AI, so no need to stand on a real road at night. Stay safe and use any photo."
+  ],
+  "tags": ["video", "image-to-video", "winter", "cinematic", "business"]
+}

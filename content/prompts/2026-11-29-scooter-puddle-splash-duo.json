@@ -1,0 +1,40 @@
+{
+  "slug": "scooter-puddle-splash-duo",
+  "title": "Scooter puddle splash: two of you, one big wave across the street",
+  "published": "2026-11-29T00:44:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Seedance"],
+  "summary": "Turn two photos into a short side-on clip of you and a friend on a little scooter, sending a huge puddle splash across a colourful street.",
+  "why": "AI Trend Club lists \"Scooter Puddle Splash Couple\", traced to a TikTok post from November 27, 2026 that it says had 1.3 million views and 54,600 likes when checked on November 28. It's a silent 6-second clip from a fixed side view: two adults ride a small scooter down a pink-walled street and spray water across the road as they cross the puddles.",
+  "steps": [
+    "Pick two clear photos: you and the friend, partner or family member riding with you (ask them first). Full body or waist up works best.",
+    "Open an image-to-video tool that takes two reference images, or put both people into one still first with the image prompt below.",
+    "Paste the main video prompt, set it to vertical 9:16 and about 6 seconds, and generate a few takes.",
+    "Keep the take where both faces stay steady and the splash lands mid-clip. Add your own sound or leave it silent like the original."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the splash ride",
+      "text": "Vertical 9:16 video, about 6 seconds. Fixed camera from the side, at street level. The two people from my photos ride together on a small, slow city scooter, one driving and one sitting behind, both smiling and holding on. They roll along a quiet street with a bright pink painted wall behind them, after the rain. As they cross a wide puddle, the front wheel throws a big, glittering sheet of water across the road and the two of them laugh and lean away from it. They keep riding out of frame. Soft daylight, wet pavement shine, natural motion. Keep both faces and outfits the same as the photos. No text, no logos on the scooter."
+    },
+    {
+      "label": "Image prompt: put both of you in one starting frame",
+      "text": "Using the two people in these photos, make one realistic photo of them sitting together on a small pastel city scooter, side view, on a wet street with a bright pink painted wall behind them. Both wear their own outfits and helmets. Keep their faces exactly as in the photos. Soft daylight after rain, puddles on the road. Vertical 9:16. No brand names or logos anywhere."
+    },
+    {
+      "label": "Variation: winter slush splash",
+      "text": "Vertical 9:16 video, about 6 seconds, fixed side camera. The two people from my photos ride a small scooter slowly along a snowy Canadian side street lined with brick houses and snowbanks. They hit a wide puddle of grey slush and a big, slow spray of slush and snowflakes arcs across the road. They both gasp, then laugh and keep going. Overcast winter light, breath visible in the cold. Keep both faces the same as the photos."
+    },
+    {
+      "label": "Variation for a small business: the delivery splash",
+      "text": "Vertical 9:16 video, about 6 seconds, fixed side camera. Two team members from my photos ride a small scooter with a plain delivery box on the back, past a bright painted wall on a wet street. As they cross a puddle, a big spray of water flies across the road, but the box stays perfectly dry and upright. They glance back at it and give a relieved thumbs up. No text, no logos, no real company names."
+    }
+  ],
+  "tips": [
+    "A fixed side view is the whole look. If your tool adds camera moves, add \"the camera does not move\" to the prompt.",
+    "Two-photo tools keep faces steadier than one blended photo. If yours only takes one, make the starting frame first.",
+    "Helmets keep it looking like a safe, sensible ride. Leave them in.",
+    "Only use photos of people who said yes to being in your video."
+  ],
+  "tags": ["video", "image-to-video", "friends", "couples", "business"]
+}
