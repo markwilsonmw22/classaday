@@ -1,0 +1,40 @@
+{
+  "slug": "chibi-santa-finger-hearts",
+  "title": "Chibi Santas: two big-head cartoons making finger hearts by the tree",
+  "published": "2026-11-30T06:46:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "ChatGPT", "Gemini"],
+  "summary": "Two photos become a short, cute clip: you and a loved one as big-head cartoon Santas by a glowing tree, swapping finger hearts.",
+  "why": "Jump on the Trend's 2026 trend list, updated November 28, added \"Christmas Chibi Heart\" on November 27: two big-head cartoon Santas stand by a glowing tree and make finger hearts, in a clip of about 9 seconds. Our snow globe pack is one cartoon you inside glass; this one is a sweet pair.",
+  "steps": [
+    "Pick two clear face photos with permission from both people: a partner, a friend, a parent or your kids.",
+    "Make the still first: paste the image prompt into an image tool with both photos.",
+    "Then upload that still to an image-to-video tool with the video prompt. Set vertical 9:16, about 8 seconds.",
+    "Keep the take where the hearts are clear and both faces still look like the photos."
+  ],
+  "prompts": [
+    {
+      "label": "Image prompt: the chibi pair",
+      "text": "Make a cute 3D cartoon picture, vertical 9:16, of the two people from my photos as chibi characters: big round heads, tiny bodies, rosy cheeks and shiny eyes. Keep their real hair colour, hairstyle, skin tone and face shape so they are easy to recognise. Both wear fluffy red Santa suits with white trim and floppy Santa hats. They stand side by side in a cosy living room next to a tall Christmas tree covered in warm glowing lights, with wrapped gifts on the floor and soft snow falling outside the window. Soft, warm lighting, smooth toy-like look. No text."
+    },
+    {
+      "label": "Video prompt: the finger hearts",
+      "text": "Vertical 9:16 video, about 8 seconds, using my picture as the first frame. The two chibi Santas bounce gently in place by the glowing tree. The first one makes a small finger heart and holds it out, the second one answers with a finger heart of their own, then they lean their big heads together and both make a heart with their arms over their heads. Tiny gold sparkles float up. The tree lights twinkle. Slow, gentle push-in. Keep both faces and outfits the same. Sweet and cheerful."
+    },
+    {
+      "label": "Variation: chibi family with the pet",
+      "text": "Vertical 9:16 video, about 8 seconds. A cosy living room by a glowing Christmas tree. Everyone from my photos as cute 3D chibi characters with big round heads, in matching red and white pyjamas and Santa hats, plus our pet in a tiny elf hat. They wave, then all make finger hearts at the camera while the pet wags and spins. Warm lights, falling snow outside. Keep everyone's hair and faces recognisable. No text."
+    },
+    {
+      "label": "Variation for a small business: the holiday thank-you",
+      "text": "Vertical 9:16 video, about 8 seconds. The two people from my photo, who run a small shop, as cute 3D chibi Santas with big round heads, standing behind their own shop counter decorated with garland and warm string lights. They make finger hearts at the camera, then hold up a small handwritten paper sign together. Gentle push-in, warm light. Keep both faces recognisable. Leave the sign blank so I can add my own thank-you message."
+    }
+  ],
+  "tips": [
+    "Make the still first. Fixing faces in a picture is much easier than in a video.",
+    "If the hearts look like claws, say \"thumb and index finger crossed into a small heart\".",
+    "Name hair colour and style in the prompt so the chibi version still looks like you.",
+    "Only use photos of people who said yes, and ask a parent before using a child's photo."
+  ],
+  "tags": ["christmas", "cartoon", "couples", "family", "business"]
+}

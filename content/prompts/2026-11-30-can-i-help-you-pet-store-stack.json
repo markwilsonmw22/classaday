@@ -1,0 +1,40 @@
+{
+  "slug": "can-i-help-you-pet-store-stack",
+  "title": "\"Can I help you?\": the pet-store bag that keeps getting stacked",
+  "published": "2026-11-30T06:45:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "Turn one photo into a 15-second pet-store gag: you reach for a big bag on the top shelf, a helper loads it on your shoulder, then stacks another on top.",
+  "why": "Jump on the Trend's 2026 trend list, updated November 28, added \"Can I Help You, Miss?\" on November 28 and lists about 34 million views. In a pet-store aisle you reach for a big bag of dog food on the top shelf, the person filming lifts it onto your shoulder, then piles a second bag on top. We haven't covered it yet.",
+  "steps": [
+    "Pick a clear, full-body photo of yourself, or of a friend who said yes.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and about 10 to 15 seconds. Make a few takes.",
+    "Keep the take where the second bag lands on top and your face reacts. That look is the joke."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the double bag",
+      "text": "Vertical 9:16 video, about 12 seconds. A bright pet-supply store aisle with tall metal shelves full of big plain pet food bags with no logos or words. The person from my photo stands on tiptoe, stretching for a huge bag on the top shelf. A friendly helper's arms come in from behind the camera, pull the bag down and drop it onto the person's shoulder. The person wobbles, then smiles politely. Then the helper lifts a second huge bag and stacks it right on top. The person's knees bend a little and they turn to the camera with a stunned, deadpan stare. Handheld phone look, flat store lighting. Keep the face, hair and outfit the same as the photo. Funny, no text."
+    },
+    {
+      "label": "Variation: the cat litter tower",
+      "text": "Vertical 9:16 video, about 12 seconds. A pet-supply store aisle. The person from my photo reaches for one box of cat litter on a high shelf. A helper's hands come in from off-camera and set the box in their arms, then add a second, a third and a fourth until the tower covers their face. Only their eyes peek over the top, blinking at the camera. Handheld phone look, flat store lighting. Plain boxes with no logos or words. Keep the person the same as the photo."
+    },
+    {
+      "label": "Variation: the holiday grocery run",
+      "text": "Vertical 9:16 video, about 12 seconds. A busy grocery store in December with plain red and green displays. The person from my photo reaches for one bag of flour on the top shelf. A helper sets it on their shoulder, then adds a sack of potatoes and a giant bag of oranges on top. The person stands very still, then gives the camera a slow, tired thumbs up. Handheld phone look. No brand names, logos or words on any package. Keep the person the same as the photo."
+    },
+    {
+      "label": "Variation for a small business: the pet shop",
+      "text": "Vertical 9:16 video, about 12 seconds. A cosy independent pet shop with wooden shelves and plain food bags with no logos. A shopper reaches for a big bag on the top shelf. The shop owner from my photo steps in with a big smile, lifts it onto the shopper's shoulder, then cheerfully adds a second bag and a squeaky toy on top. The shopper laughs and gives the camera a thumbs up. Handheld phone look, warm light. Keep the owner the same as the photo. No text."
+    }
+  ],
+  "tips": [
+    "Say \"plain bags with no logos or words\". The tools love to invent pet food brands.",
+    "If the bag floats, add \"the bag is heavy and presses down on the shoulder\".",
+    "The stare at the end sells it. Ask for \"a slow turn to the camera, deadpan\".",
+    "Only use photos of people who said yes to being in your video."
+  ],
+  "tags": ["video", "funny", "pets", "shopping", "business"]
+}

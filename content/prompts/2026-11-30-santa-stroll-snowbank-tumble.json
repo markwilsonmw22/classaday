@@ -1,0 +1,40 @@
+{
+  "slug": "santa-stroll-snowbank-tumble",
+  "title": "Santa stroll: arm in arm, singing, until he tips into a snowbank",
+  "published": "2026-11-30T06:47:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "One photo becomes a silly late-night walk with Santa: you sing and slip on an icy sidewalk, then he topples head-first into a snowbank, boots kicking.",
+  "why": "Remake the Trend's weekly AI video list, updated November 29, 2026, added a Santa sidewalk clip on November 28 and counts 34 creators posting it this week: you and Santa walk arm in arm late at night, wobble, grab a lamppost, sing and laugh, and he ends up head-first in a big bin. The original has them tipsy. Our version keeps it family-friendly: an icy sidewalk does the wobbling and a soft snowbank catches him.",
+  "steps": [
+    "Pick a clear, full-body photo of yourself, or of a friend who said yes.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and about 8 to 10 seconds. Make a few takes.",
+    "Keep the take where Santa's boots kick in the air and you're laughing beside him."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the snowbank tumble",
+      "text": "Vertical 9:16 video, about 10 seconds. A quiet city sidewalk late at night, fresh snow, warm streetlights and shop windows glowing with holiday lights. The person from my photo walks arm in arm with a jolly Santa Claus in a classic red suit and white beard. They sing and laugh together, slipping and sliding on the icy sidewalk. They both grab a lamppost to stay up and spin around it once. Then Santa slips and tips head-first into a big, soft snowbank, only his black boots sticking out and kicking in the air. The person doubles over laughing, then turns to the camera, still giggling. Handheld phone look, cosy night light. Keep the face, hair and outfit the same as the photo. Silly and wholesome, no text."
+    },
+    {
+      "label": "Variation: you're the one who falls",
+      "text": "Vertical 9:16 video, about 10 seconds. A snowy small-town main street at night with string lights over the road. The person from my photo and a jolly Santa Claus walk arm in arm, swinging their free arms and singing. The person slips on a patch of ice and lands bum-first in a fluffy snowbank. Santa laughs a big belly laugh, then reaches down and pulls them up, and they carry on singing. Handheld phone look. Keep the person the same as the photo. Wholesome, no text."
+    },
+    {
+      "label": "Variation: the pet and Santa",
+      "text": "Vertical 9:16 video, about 8 seconds. A snowy sidewalk at night under warm streetlights. Santa Claus walks along holding a leash, and the pet from my photo trots happily beside him in a tiny red scarf. The pet suddenly spots a squirrel and tugs, and Santa slides on the ice and tips head-first into a snowbank, boots kicking. The pet turns back, sits and tilts its head at the camera. Keep the pet the same as the photo. Funny, no text."
+    },
+    {
+      "label": "Variation for a small business: the shop window",
+      "text": "Vertical 9:16 video, about 10 seconds. A snowy sidewalk at night outside a small shop with a glowing, decorated window. The shop owner from my photo walks out arm in arm with a jolly Santa Claus, both singing. Santa slips on the ice and lands head-first in a soft snowbank beside the shop door, boots kicking. The owner laughs and helps him up, and they both wave at the camera in front of the window. Handheld phone look. Keep the owner the same as the photo. No logos or text."
+    }
+  ],
+  "tips": [
+    "Say \"soft snowbank\" and \"wholesome\" so the fall stays goofy, not painful.",
+    "If Santa disappears, add \"his black boots stick out of the snow and kick\".",
+    "Leave drinks out of it. The ice gives you all the wobbling you need.",
+    "Only use photos of people who said yes to being in your video."
+  ],
+  "tags": ["christmas", "santa", "funny", "winter", "business"]
+}
