@@ -1,0 +1,40 @@
+{
+  "slug": "suitcase-to-superbike",
+  "title": "Suitcase to superbike: your carry-on unfolds and you ride off from the airport",
+  "published": "2026-11-30T12:38:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway", "Sora"],
+  "summary": "One travel photo becomes a slick clip: your suitcase unfolds into a glowing motorbike at the airport kerb, and you ride away.",
+  "why": "Jump on the Trend's 2026 trend list, updated November 30, added \"Suitcase Turns Into Motorcycle\" on November 30 and lists about 3 million views: at an airport kerb a suitcase unfolds into a glowing superbike and the rider drives off. Our motorbike-to-mecha pack starts with a real bike; this one starts with your luggage.",
+  "steps": [
+    "Pick a clear, full-body photo of you standing with a suitcase. An airport, train station or hotel entrance works best.",
+    "Upload it to an image-to-video tool and paste the main prompt. Set vertical 9:16, 8 to 10 seconds.",
+    "Run it two or three times. Keep the take where the bike unfolds in smooth steps and your face stays the same.",
+    "Add a fast engine sound or a travel song, plus a short caption like \"Vacation mode: on\"."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt",
+      "text": "Vertical 9:16 video, about 9 seconds, using my photo as the first frame. I stand at a busy airport drop-off kerb beside my hard-shell suitcase. I tap the handle twice. The suitcase splits open along its seams and unfolds piece by piece: the wheels slide out and grow, panels flip into a sleek fairing, a seat and handlebars rise up, and thin blue light strips glow along the sides. It becomes a shiny futuristic sport motorbike in the same colour as the suitcase. I put on a helmet that pops out of the back, swing a leg over, and ride off smoothly down the road as people turn to look. Smooth tracking shot, realistic daylight. Keep my face, hair and outfit the same. No logos, no text."
+    },
+    {
+      "label": "Variation: winter getaway",
+      "text": "Vertical 9:16 video, about 9 seconds, using my photo as the first frame. Light snow falls outside a train station at dusk, with warm lights in the windows. I set down my suitcase and click the handle. It unfolds in neat mechanical steps into a sturdy, glowing adventure motorbike with chunky snow tires and warm amber light strips. I zip my winter coat, put on a helmet and ride off down a snowy road, leaving soft tracks. Cinematic, cosy colours. Keep my face and outfit the same. No logos, no text."
+    },
+    {
+      "label": "Variation: the scooter version for kids at heart",
+      "text": "Vertical 9:16 video, about 8 seconds, using my photo as the first frame. In a bright hotel lobby, my small carry-on suitcase pops open and folds out into a cute, rounded electric scooter in pastel colours with a little basket on the front. I hop on, give a cheeky wave to the camera, and roll off across the shiny floor. Playful, bouncy movement, soft lighting. Keep my face and outfit the same. No logos, no text."
+    },
+    {
+      "label": "Variation for a small business: the delivery that arrives in style",
+      "text": "Vertical 9:16 video, about 9 seconds, using my photo as the first frame. I stand outside my small shop holding a plain delivery case. I tap it twice and it unfolds into a sleek electric delivery motorbike with a clean storage box on the back and glowing light strips in my shop's colours. I place a wrapped order in the box, give a thumbs up to the camera and ride off down the street. Bright daylight, smooth tracking shot. Keep my face the same. Leave the storage box plain so I can add my own text later."
+    }
+  ],
+  "tips": [
+    "Describe the unfolding in small steps (wheels, panels, seat, handlebars). Tools copy steps better than \"it transforms\".",
+    "Say \"in the same colour as the suitcase\" so the bike looks like it really came from your luggage.",
+    "Full-body photos give the best results. A close-up selfie leaves no room for the bike.",
+    "If your face changes when you put the helmet on, ask for the visor to stay open."
+  ],
+  "tags": ["video", "image-to-video", "travel", "transformation", "business"]
+}

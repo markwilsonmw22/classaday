@@ -1,0 +1,40 @@
+{
+  "slug": "pet-pedals-a-tiny-bike",
+  "title": "Tiny bike, big effort: your pet pedals across the kitchen in a little helmet",
+  "published": "2026-11-30T12:38:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "Turn a photo of your pet into a short clip of it pedalling a toy bike across the floor, tiny helmet on, very serious face.",
+  "why": "Jump on the Trend's 2026 trend list, updated November 30, added \"Cycling Parrot\" on November 30 and lists about 157 million views for it: a parrot in a tiny helmet pedals a toy bike across a tiled floor. Our pet packs have dancing, boxing and red carpets, but no bike ride yet, and it works with any small pet.",
+  "steps": [
+    "Pick a sharp photo of your pet where its whole body is visible. Side or three-quarter angles work best.",
+    "Upload it to an image-to-video tool with the main prompt. Set vertical 9:16, about 8 seconds.",
+    "Make two or three takes. Keep the one where the feet or paws actually go round with the pedals.",
+    "Add a bouncy song or a little bell sound, and a caption like \"Morning commute\"."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt",
+      "text": "Vertical 9:16 video, about 8 seconds, using my photo of my pet as the first frame. My pet sits on a tiny red toy bicycle on a clean tiled kitchen floor, wearing a little round bike helmet. It grips the handlebars and pedals with real effort, feet going round with the pedals, and rolls slowly across the floor from left to right. It wobbles once, steadies itself, and keeps going with a very serious face. The camera follows at floor level. Bright morning light, realistic fur or feathers. Keep my pet's colours and markings exactly the same. Cute and funny, no text."
+    },
+    {
+      "label": "Variation: holiday ride past the tree",
+      "text": "Vertical 9:16 video, about 8 seconds, using my photo of my pet as the first frame. My pet pedals a tiny green toy bicycle with a little bell across a cosy living room floor, wearing a small Santa hat over its helmet. It rings the bell with one foot or paw as it rolls past a glowing Christmas tree and a pile of wrapped gifts. Warm, soft lights twinkle in the background. Floor-level tracking shot. Keep my pet's colours and markings the same. Cute and cheerful, no text."
+    },
+    {
+      "label": "Variation: the race with a second pet",
+      "text": "Vertical 9:16 video, about 9 seconds, using my photo of my two pets as the first frame. Both pets sit on tiny matching toy bikes side by side on a smooth hallway floor, each in a little helmet. They look at each other, then start pedalling hard. One pulls ahead, the other catches up, and they cross a strip of tape on the floor at the same time. Floor-level camera, bright light. Keep both pets' colours and markings the same. Funny and sweet, no text."
+    },
+    {
+      "label": "Variation for a small business: the shop pet delivers",
+      "text": "Vertical 9:16 video, about 8 seconds, using my photo of our shop pet as the first frame. Our shop pet pedals a tiny toy bicycle with a little basket on the front across the shop floor, wearing a small helmet. A small paper bag sits in the basket. It rolls up to the counter, stops, and looks proudly at the camera. Bright, friendly lighting. Keep the pet's colours and markings the same. Leave the paper bag plain so I can add my own text later."
+    }
+  ],
+  "tips": [
+    "Say \"feet going round with the pedals\". Without it, many tools just slide the bike along.",
+    "Name your pet's colours and markings in the prompt if the clip starts to change them.",
+    "Floor-level camera angles make the bike look tiny and the effort look big.",
+    "It's a cartoon idea. Never put a real pet on a toy bike to copy it."
+  ],
+  "tags": ["pets", "video", "image-to-video", "funny", "business"]
+}

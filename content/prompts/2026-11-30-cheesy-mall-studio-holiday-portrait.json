@@ -1,0 +1,40 @@
+{
+  "slug": "cheesy-mall-studio-holiday-portrait",
+  "title": "Cheesy mall-studio portrait: matching sweaters, stiff poses, the full holiday set",
+  "published": "2026-11-30T12:38:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Turn a photo of you and someone you love into a gloriously awkward department-store studio portrait, matching sweaters and all.",
+  "why": "Jump on the Trend's 2026 trend list, updated November 30, added a department-store \"photoshoot\" trend on November 30: a deliberately awkward mall-studio portrait of two people in matching sweaters, made as three photos. Our 1980s picture day pack is a solo school photo; this one is a pair, dressed up for the holidays.",
+  "steps": [
+    "Pick one clear photo of the two of you, or one photo of each person. Get a yes from everyone in it.",
+    "Paste the main prompt into an image tool with the photo. Ask for a vertical 4:5 picture.",
+    "Ask for two more poses with the same sweaters and backdrop, so you have a set of three.",
+    "Post them as a carousel, or print one for the fridge."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt",
+      "text": "Using my photo, make a vertical 4:5 portrait of the two people as if taken at an old-fashioned department-store photo studio. They wear matching chunky knit holiday sweaters with a snowflake pattern. They pose in a stiff, over-the-top way: one stands behind the other with both hands on their shoulders, both heads tilted the same way, big frozen smiles. The backdrop is a mottled blue-grey studio canvas with a soft spotlight glow behind their heads. Flat, bright flash lighting, slightly soft focus, a faint vignette at the edges, like a printed photo from a mall portrait package. Keep both faces, hair and skin tones exactly as in my photo. No text, no logos."
+    },
+    {
+      "label": "Pose two and three for the set",
+      "text": "Keep the same two people, sweaters, backdrop and lighting. Make two more portraits in the same style. In the first, they sit back to back on a wooden stool with arms folded and serious faces, looking over their shoulders at the camera. In the second, they lie on their stomachs on the studio floor, chins resting on their hands, with a small fake snowman and wrapped gift boxes beside them. Keep the faces the same in every picture."
+    },
+    {
+      "label": "Variation: the whole family and the dog",
+      "text": "Using my photos, make a vertical 4:5 department-store studio portrait of everyone from my photos plus our dog, all in matching red plaid pyjamas. They pose in a stiff pyramid: the tallest at the back, everyone's hands placed on the shoulders of the person in front, the dog sitting proudly in the middle wearing a tiny bow tie. Laser-light backdrop in purple and blue, bright flash, slightly soft focus, like a mall portrait from years ago. Keep every face and the dog's markings exactly the same. No text."
+    },
+    {
+      "label": "Variation for a small business: the team holiday card",
+      "text": "Using my photo of our small team, make a vertical 4:5 old-fashioned studio portrait for our holiday card. Everyone wears matching green holiday sweaters and stands in a stiff row, arms around each other's shoulders, heads tilted the same way, big frozen smiles. Mottled blue-grey backdrop, bright flash lighting, slightly soft focus. Leave clear space at the bottom so I can add our own greeting. Keep every face the same. No logos."
+    }
+  ],
+  "tips": [
+    "The joke is the stiffness. Ask for \"heads tilted the same way\" and \"frozen smiles\".",
+    "Name the sweater pattern and colour, then repeat it word for word for every pose in the set.",
+    "If faces drift, upload a separate close-up photo of each person.",
+    "Only use photos of people who said yes, and ask a parent before using a child's photo."
+  ],
+  "tags": ["image", "holiday", "couples", "family", "business"]
+}
