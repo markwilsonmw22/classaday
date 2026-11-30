@@ -1,0 +1,40 @@
+{
+  "slug": "umbrella-and-rose-rainy-street",
+  "title": "Umbrella and a rose: a rainy-street rescue for two",
+  "published": "2026-11-30T00:40:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "Two photos become a 10-second rainy-day moment: one of you waits in the rain, the other spins in with an umbrella and a red rose, and you walk off together.",
+  "why": "Remake the Trend's weekly AI video list, updated November 29, 2026, added \"Umbrella Man\" on November 29 and counts 23 creators posting it this week. One person in red waits on a rainy grey street with no umbrella, the other spins in wearing a black suit, opens an umbrella, offers a red rose, and they walk off together. Our zombie hug pack also has rain and an umbrella, but this one is a sweet, classic rescue with no twist.",
+  "steps": [
+    "Pick two clear photos with permission from both people: you and your partner, a friend or a family member.",
+    "Open an image-to-video tool that takes two reference photos, upload both and paste the main prompt.",
+    "Set vertical 9:16 and about 10 seconds. Make a few takes.",
+    "Keep the take where the umbrella opens cleanly and the rose stays in one hand."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the rainy-street rescue",
+      "text": "Vertical 9:16 video, about 10 seconds. A rainy, pale-grey city street lined with old townhouses, wet cobblestones shining. The person from my first photo stands alone in a red coat with no umbrella, rain falling on their hair, looking a little fed up. The person from my second photo, in a black suit, steps in with a graceful spin, opens a large black umbrella over them both and pulls a single red rose from inside their jacket. The first person laughs and takes the rose. They link arms and walk away down the street under the umbrella, backs to the camera. Slow, steady medium shot, soft grey daylight, the red coat and rose are the only bright colours. Keep both faces, hair and builds the same as the photos. Sweet and romantic, no text."
+    },
+    {
+      "label": "Variation: best friends",
+      "text": "Vertical 9:16 video, about 10 seconds. A rainy grey city street. The person from my first photo waits at a bus stop with no umbrella, soaked and grumpy. The friend from my second photo dashes in with a dramatic spin, pops open a bright yellow umbrella over them both and hands over a warm takeout cup instead of a rose. They both burst out laughing and walk off together, splashing through a puddle. Medium shot, soft daylight. Keep both faces and outfits the same as the photos. Funny and warm, no text."
+    },
+    {
+      "label": "Variation: Canadian snowfall",
+      "text": "Vertical 9:16 video, about 10 seconds. A quiet downtown street at dusk in heavy, slow snowfall, warm shop windows glowing. The person from my first photo stands in a red winter parka with snow piling on their toque. The person from my second photo, in a long dark wool coat, spins in, opens a black umbrella over them and offers a single red rose. They smile, link arms and walk away through the snow. Steady medium shot, soft blue light. Keep both faces the same as the photos."
+    },
+    {
+      "label": "Variation for a small business: the florist",
+      "text": "Vertical 9:16 video, about 10 seconds. A rainy grey street outside a small flower shop with buckets of blooms under the awning. A shopper in a red coat waits in the rain. The florist from my photo steps out with a little spin, opens an umbrella over the shopper and hands them a wrapped bunch of red roses. The shopper beams. Medium shot, soft daylight. Keep the florist the same as the photo. No text, no logos added."
+    }
+  ],
+  "tips": [
+    "Say \"one hand holds the umbrella, the other holds the rose\" if the tool keeps losing one of them.",
+    "Keep everything grey except the red coat and the rose. The colour pop is the whole look.",
+    "If the spin looks rubbery, change it to \"steps in quickly\" and let the umbrella opening be the big moment.",
+    "Only use photos of people who said yes to being in your video."
+  ],
+  "tags": ["video", "couples", "romantic", "rain", "business"]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "cartoon-hula-hoop-candy-swirl",
+  "title": "Cartoon hula hoop: tiny you spins in front of a giant candy swirl",
+  "published": "2026-11-30T00:41:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Higgsfield"],
+  "summary": "Turn your selfie into a cute big-head cartoon, then make it spin a red hula hoop in front of a giant pink-and-white candy swirl and finish with a wink.",
+  "why": "Remake the Trend's weekly AI video list, updated November 29, 2026, added the \"Bassa Sababa Animation\" trend on November 29 and counts 29 creators posting it this week. The person becomes a small big-head cartoon that spins a red hula hoop to the \"Bassa Sababa\" sound in front of a huge pink-and-white candy swirl, then winks. Our cartoon vlogmas and snow globe packs are cartoon looks too, but this one is a short, looping dance.",
+  "steps": [
+    "Pick one clear selfie, face and shoulders, in good light.",
+    "Paste the image prompt into ChatGPT or Gemini with your selfie to make the cartoon you.",
+    "Use that cartoon as the start frame in an image-to-video tool with the video prompt. Set vertical 9:16, about 8 seconds.",
+    "Add the trending sound in the app when you post, and keep the take with the clearest wink."
+  ],
+  "prompts": [
+    {
+      "label": "Image prompt: the cartoon you",
+      "text": "Turn the person in my photo into a cute 3D cartoon character with a big round head, large shiny eyes and a small body, about three heads tall. Keep their face shape, skin tone, hairstyle and hair colour clearly recognisable. Dress them in a simple white T-shirt and pink shorts, holding a red hula hoop at the waist. Behind them is a giant pink-and-white candy swirl that fills the background, with a few floating sparkles. Bright, soft lighting, glossy toy-like finish, vertical 9:16. No text."
+    },
+    {
+      "label": "Video prompt: the hula hoop spin",
+      "text": "Vertical 9:16 video, about 8 seconds, from my cartoon image. The big-head cartoon character spins the red hula hoop around their waist with a happy bounce, hips swinging side to side in a smooth, steady rhythm. The candy swirl behind them slowly turns. On the last beat they catch the hoop in one hand, face the camera and give a big wink with a little head tilt. Fixed front camera, bright and cheerful. Keep the character's face and outfit exactly the same the whole time. No text."
+    },
+    {
+      "label": "Variation: two of you",
+      "text": "Vertical 9:16 video, about 8 seconds. Two cute big-head 3D cartoon characters, made from the two people in my photos, stand side by side in front of a giant pink-and-white candy swirl. Each spins a hula hoop, one red and one teal, in sync. At the end they bump hips, catch their hoops and wink at the camera together. Fixed front camera, bright, glossy toy-like look. Keep both faces recognisable. No text."
+    },
+    {
+      "label": "Variation for a small business: sweet shop",
+      "text": "Vertical 9:16 video, about 8 seconds. A cute big-head 3D cartoon version of the shop owner from my photo, wearing an apron, spins a red hula hoop in front of a giant swirl made of the shop's own candy colours, with jars of sweets on shelves at the sides. At the end they catch the hoop, hold up a small paper bag of treats and wink. Fixed front camera, bright and cheerful. No text, no logos added."
+    }
+  ],
+  "tips": [
+    "Make the still image first. A good cartoon start frame keeps the face steady in the video.",
+    "If the hoop melts into the body, add \"the hoop stays a perfect circle and never passes through the body\".",
+    "Add the sound inside the app when you post, so it stays linked to the trend.",
+    "Ask for \"three heads tall\" to get the cute big-head proportions."
+  ],
+  "tags": ["video", "cartoon", "dance", "image-to-video", "business"]
+}

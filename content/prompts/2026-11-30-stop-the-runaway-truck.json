@@ -1,0 +1,40 @@
+{
+  "slug": "stop-the-runaway-truck",
+  "title": "Stop the truck: you halt a runaway van with two hands, then finish breakfast",
+  "published": "2026-11-30T00:42:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "A cartoonish hero clip: you're eating breakfast on a steep old street when a white box truck rolls downhill, and you stop it with both hands and a calm look.",
+  "why": "Remake the Trend's weekly AI video list, updated November 29, 2026, added the \"Stop the Truck\" trend on November 29 and counts 8 creators posting it so far. The person eats breakfast at a folding table on a steep old city street, a white box truck rolls downhill, and they run at it, stop it with both hands on the bumper and glance back at the camera. It's brand new, so it's an early one to try.",
+  "steps": [
+    "Pick one clear, full-body photo of yourself in everyday clothes.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and about 10 seconds. Make a few takes.",
+    "Keep the take where your hands land on the bumper and the truck stops dead."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the runaway truck",
+      "text": "Vertical 9:16 video, about 10 seconds. A steep, narrow old city street with stone buildings, morning sun. The person from my photo sits at a small folding table halfway down the hill, eating toast with a mug beside them. Behind them, a plain white box truck with no driver starts rolling slowly downhill toward the table. The person notices, puts down the toast, jogs up the hill toward it and plants both hands on the front bumper. The truck stops dead with a small bounce. The person stays braced, then turns their head and glances at the camera, totally calm. Low, steady shot from down the hill. Keep their face, hair and clothes the same as the photo. Cartoonish, no crash, nobody hurt. No text, no logos on the truck."
+    },
+    {
+      "label": "Variation: back to breakfast",
+      "text": "Vertical 9:16 video, about 10 seconds. A steep old city street, morning light. A plain white box truck rolls downhill. The person from my photo stops it with one hand on the bumper while still holding a mug of coffee in the other, without spilling a drop. They give the camera a small shrug, walk back to their folding table and take a sip. Steady shot from down the hill. Keep the person the same as the photo. Funny, calm, nobody hurt. No text, no logos."
+    },
+    {
+      "label": "Variation: Canadian winter hill",
+      "text": "Vertical 9:16 video, about 10 seconds. A steep snowy residential street lined with houses and snowbanks. The person from my photo, in a parka and toque, stands at the bottom holding a coffee. A plain white van slides slowly down the icy hill toward them. They set the coffee on a snowbank, stride up and stop the van with both mittens on the bumper. Snow puffs up around their boots. They look back at the camera and nod. Steady shot from down the hill, soft winter light. Keep the person the same as the photo. Nobody hurt, no logos."
+    },
+    {
+      "label": "Variation for a small business: we've got it",
+      "text": "Vertical 9:16 video, about 10 seconds. A steep street outside a small café with a folding table and chairs on the sidewalk. A plain white delivery truck rolls downhill toward the patio. The café owner from my photo steps out in an apron, stops the truck with both hands on the bumper, then turns and sets a fresh plate of breakfast on the table for a customer as if nothing happened. Steady shot from down the hill. Keep the owner the same as the photo. No text, no logos added. Funny, nobody hurt."
+    }
+  ],
+  "tips": [
+    "Say \"plain white truck, no logos\" so no real company's van shows up.",
+    "A low shot from down the hill makes the stop look heavier and funnier.",
+    "If the truck keeps going, add \"the truck stops completely the moment their hands touch the bumper\".",
+    "This is AI only. Never try to stop a moving vehicle."
+  ],
+  "tags": ["video", "image-to-video", "funny", "hero", "business"]
+}
