@@ -1,0 +1,40 @@
+{
+  "slug": "pancake-flip-pet-encore",
+  "title": "Pancake flip with a pet encore: you flip, then your dog stands up to take a bow",
+  "published": "2026-11-30T18:42:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "One photo of you and your pet in the kitchen becomes a clip: a perfect pancake flip, then your pet rises up beside the stove for the big finish.",
+  "why": "AI Trend Club lists \"Dog Flipping Pancake\" as a new trend from an Instagram reel posted November 26, 2026, with 723K likes when it checked on November 29. A dog watches a pancake flip at the stove, then rises up beside it for the ending. Our other pet packs are dances, rides and stunts; this one is a cosy kitchen moment you share.",
+  "steps": [
+    "Pick a clear photo of you standing at the stove with your pet beside you, or take one now. Your face, your hands and your whole pet should be visible.",
+    "Upload it to an image-to-video tool with the main prompt. Set vertical 9:16, about 10 seconds.",
+    "Make two or three takes. Keep the one where the pancake lands back in the pan and your pet's face stays the same.",
+    "Add a light, bouncy song and a caption like \"Sunday pancakes, supervised\"."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo as the first frame. I stand at a kitchen stove holding a frying pan with one golden pancake in it. My dog sits beside me, eyes fixed on the pan. I tip the pan and the pancake flips high in slow motion. My dog's head follows it up and down. The pancake lands back in the pan perfectly. Then my dog rises up on its back legs beside the counter, front paws in the air, as if it is taking a bow. I laugh and look at the camera. Warm morning light, realistic. Keep my face, my clothes and my dog's colours and markings exactly the same. No text."
+    },
+    {
+      "label": "Variation: the pet-sized pancake",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo as the first frame. I flip a big golden pancake in a frying pan and catch it perfectly. Then I slide a tiny pancake, the size of a cookie, onto a small plate on the counter. My pet stands up beside the counter, sniffs it, and looks at the camera with a proud, happy face. Bright, cosy kitchen. Slow motion on the flip. Keep my face and my pet's colours and markings the same. Sweet and funny, no text."
+    },
+    {
+      "label": "Variation: holiday breakfast",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo as the first frame. Snow falls outside the kitchen window and a small string of warm lights hangs above the stove. I wear a cosy holiday sweater and flip a pancake high in slow motion. My pet, in a little knitted scarf, watches the pancake go up and come down. When it lands, my pet stands up on its back legs beside me like it is cheering. Warm, soft lighting. Keep my face and my pet's markings the same. No text."
+    },
+    {
+      "label": "Variation for a small business: the café flip",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo of our café kitchen and our café pet as the first frame. Our cook flips a pancake high from a pan on the griddle in slow motion. The café pet watches from its bed by the door, ears up. The pancake lands on a stack on a plain white plate, and the pet stands up and wags as if it approves. Bright, clean kitchen. Keep the people and the pet looking the same. Leave the walls plain so I can add our menu text later."
+    }
+  ],
+  "tips": [
+    "Say \"the pancake lands back in the pan\". Without it, some tools let it fly off and vanish.",
+    "If your pet's face changes, name its colours and markings in the prompt.",
+    "Slow motion on the flip makes the pet's head turn the funny part.",
+    "It's an AI idea. In real life, keep pets away from a hot stove."
+  ],
+  "tags": ["pets", "video", "image-to-video", "cooking", "business"]
+}

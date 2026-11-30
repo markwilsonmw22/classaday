@@ -1,0 +1,40 @@
+{
+  "slug": "penguin-ice-wall-melt",
+  "title": "Penguin ice wall: two cartoon penguins reach out and the wall between them melts",
+  "published": "2026-11-30T18:42:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "ChatGPT", "Gemini"],
+  "summary": "Turn you and someone you've missed into two cartoon penguins. One reaches out, the ice wall between you melts, and you hug.",
+  "why": "AI Trend Club lists \"Penguin Ice Wall\" as a new trend from a TikTok posted November 28, 2026, with 262,700 views and 23,900 likes when it checked on November 29. Two cartoon penguins stand on either side of an ice wall, it melts when one reaches out, and they hug. Our holiday reunion pack is a real-life surprise hug; this one is a gentle cartoon about patching things up.",
+  "steps": [
+    "Pick one photo of you and one of the other person. Make sure they're happy to be in it.",
+    "Use the first prompt in ChatGPT or Gemini to turn both photos into two matching cartoon penguins standing on either side of an ice wall.",
+    "Upload that image to an image-to-video tool with the video prompt. Set vertical 9:16, about 15 seconds.",
+    "Add a soft piano song and a short caption like \"Someone had to reach out first\"."
+  ],
+  "prompts": [
+    {
+      "label": "Step 1 image: two penguins, one wall",
+      "text": "Using my two photos, make a vertical 9:16 image of two cute 3D cartoon penguins standing on snowy ice, facing each other. Between them stands a tall wall of clear blue ice. Give the left penguin my hair colour, glasses and favourite colour scarf from photo 1. Give the right penguin the hair colour and look of the person in photo 2. Both penguins look a little sad and alone. Soft blue evening sky, gentle snowfall, soft rounded shapes and smooth textures. No text."
+    },
+    {
+      "label": "Step 2 video: the wall melts",
+      "text": "Vertical 9:16 video, about 15 seconds, using my image as the first frame. Two cartoon penguins stand on either side of a tall ice wall. The left penguin slowly turns toward the wall and lifts one flipper to touch it. Where it touches, the ice begins to glow and melt, and water runs down. The right penguin sees this and reaches out too. The wall melts away to a puddle between them. They waddle across the gap and hug tightly. Snow falls softly. Smooth camera push-in. Keep both penguins' scarves and colours the same. Gentle and sweet, no text."
+    },
+    {
+      "label": "Variation: family across the miles",
+      "text": "Vertical 9:16 video, about 15 seconds. Two cartoon penguins, a parent and a grown child, stand on two separate ice floes with a frozen wall of ice between them. The child penguin wears a red toque and the parent wears a green knitted scarf. The child penguin holds up a small glowing phone, and a warm light spreads into the ice. The wall melts, the floes drift together, and the two penguins hug as warm holiday lights glow in the distance. Soft snowfall, cosy feeling, no text."
+    },
+    {
+      "label": "Variation for a small business: \"We've missed you\"",
+      "text": "Vertical 9:16 video, about 12 seconds. A cartoon penguin in a small apron, in our shop colours, stands on one side of a clear ice wall. A cartoon penguin with a shopping bag stands on the other side. The apron penguin holds up a warm mug, and steam from the mug melts the wall. The two penguins meet in the middle and the shopper penguin takes the mug happily. Snowy, friendly scene. Leave a plain sign in the snow so I can add our own message later. No text."
+    }
+  ],
+  "tips": [
+    "Making the penguin picture first keeps both penguins the same in every take.",
+    "Give each penguin one clear detail, like a scarf colour, so people can tell who's who.",
+    "Say \"melts away to a puddle\". Otherwise the wall sometimes just fades or stays.",
+    "Only use someone else's photo if they've said yes."
+  ],
+  "tags": ["video", "cartoon", "winter", "friends", "business"]
+}
