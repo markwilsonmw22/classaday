@@ -1,0 +1,40 @@
+{
+  "slug": "yacht-ladder-splash-fail",
+  "title": "Yacht ladder fail: you dress up for the boat, and the ladder drops you in the water",
+  "published": "2026-12-01T18:39:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "A 'fancy night out' clip from one photo: you swing onto a big white yacht's boarding ladder in your best outfit, and it folds down and drops you in.",
+  "why": "Jump on the Trend added \"Yacht Boarding Fail\" on December 1, 2026. It builds on an Instagram reel posted November 21, 2026 with 119,326 likes when it checked on December 1, and an earlier TikTok from November 16 with 302,100 views. At night at a marina, a person in a red ball gown grabs a yacht's fold-down ladder, hangs over the water, looks back at the camera, then the ladder swings down and drops them in. Our yacht flyboard pack is a smooth ride; this one is the glamour-gone-wrong fall.",
+  "steps": [
+    "Pick one clear, full-body photo of yourself. A dressy outfit makes the joke land, but any outfit works.",
+    "Use the main prompt in an image-to-video tool with your photo as the first frame. Vertical 9:16, about 10 to 14 seconds.",
+    "If the ladder moves oddly, try again with a shorter clip (6 to 8 seconds) that starts with you already hanging on the rails.",
+    "Post it with a deadpan caption, like \"Made it on board. Sort of.\""
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the ladder drop",
+      "text": "Vertical 9:16 video, about 12 seconds, using my photo. Night at a quiet marina. A large white yacht sits at the dock with a steel fold-down boarding ladder sticking out over dark water. I wear a long red satin evening gown. I step up, grab the ladder rails with both hands and swing out over the water. I hang there with my arms up and my skirt floating out, then look back over my shoulder at the camera with a confident smile. Suddenly the whole ladder swings out from the boat and folds down over my head, and I drop into the water with a big splash. End on the folded ladder above a ring of white foam. Keep my face exactly like my photo. Warm dock lights, cinematic, funny, one shot."
+    },
+    {
+      "label": "Variation: casual clothes",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo. Evening at a marina with string lights. I wear grey sweatpants and a hoodie and hold a takeout coffee. I climb onto the fold-down boarding ladder of a big white yacht like I own the place and give the camera a thumbs up. The ladder slowly tips, folds down, and lowers me into the water, still holding the coffee up high. Only my hand and the cup stay above the surface. Keep my face the same as my photo. Funny, deadpan, one shot."
+    },
+    {
+      "label": "Variation: cottage dock version",
+      "text": "Vertical 9:16 video, about 8 seconds, using my photo. A calm lake at sunset with a wooden cottage dock and a small white motorboat. I wear a summer dress and sunglasses and step from the dock onto the boat's little swim ladder, posing for the camera. The ladder tips back and I slide into the lake with a gentle splash. I pop up laughing with my sunglasses still on. Keep my face the same as my photo. Golden light, light-hearted."
+    },
+    {
+      "label": "Variation for a small business: 'dressed for the big launch'",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo. Night at a marina. I wear a smart outfit and hold a small gift box with a plain ribbon. I grab the fold-down ladder of a big white yacht and pose with the box held high, like I'm arriving at a big launch party. The ladder folds down and drops me into the water with a splash, but my arm comes back up holding the gift box, dry. Keep my face the same as my photo. Cinematic and funny, no logos or boat names."
+    }
+  ],
+  "tips": [
+    "The joke is the confident look back at the camera right before the fall. Ask for a clear pause there.",
+    "Keep the boat plain white with no names or logos on the hull.",
+    "If the water splash looks fake, add 'realistic splash, ripples spreading out' to the prompt.",
+    "Only use your own photo, or a friend's who has agreed to be dunked."
+  ],
+  "tags": ["video", "image-to-video", "funny", "fail", "business"]
+}
