@@ -1,0 +1,40 @@
+{
+  "slug": "pet-ballet-class-tutu-line",
+  "title": "Ballet class for pets: your pet leads a line of dancers in pink tutus",
+  "published": "2026-12-01T06:50:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "ChatGPT", "Gemini"],
+  "summary": "Your pet steps out in front of a row of look-alike dancers in pale pink tutus, in a mirrored ballet studio, while the class sways and hops behind.",
+  "why": "AI Trend Club lists \"Pig Ballet Dance School\" as a new trend from a TikTok posted December 1, 2026, with about 71K views and 4K likes when it checked the same day. A line of pigs in pale pink tutus sways and makes small jumps in a mirrored studio while the front one steps forward. Our chores ballet pack has you dancing; this one puts your pet at the front of the class.",
+  "steps": [
+    "Pick one clear photo of your pet, standing, with the whole body in view.",
+    "Use the first prompt in ChatGPT or Gemini to make the ballet studio picture with your pet at the front.",
+    "Upload that image to an image-to-video tool with the video prompt. Set vertical 9:16, about 10 to 15 seconds.",
+    "Add soft piano music and a caption like \"First day of ballet class\"."
+  ],
+  "prompts": [
+    {
+      "label": "Step 1 image: the ballet class",
+      "text": "Using the photo of my pet, make a vertical 9:16 image of a bright ballet studio with a polished wooden floor, a long wall mirror and a wooden barre. My pet stands at the front wearing a pale pink tutu. Behind them is a neat row of five animals of the same kind, also in pale pink tutus, standing in a line. Soft daylight from tall windows. Keep my pet's face, fur colour and markings exactly the same. Cute and gentle. No text, no logos."
+    },
+    {
+      "label": "Step 2 video: the front dancer steps out",
+      "text": "Vertical 9:16 video, about 12 seconds, using my image as the first frame. The row of dancers in pink tutus sways side to side together and does small, bouncy hops. My pet steps forward from the front of the line, does a proud little hop and a slow turn, and the tutu bounces. The camera moves in slowly for a closer view of the tutu line, then holds on my pet looking pleased. Reflections move in the mirror. Keep my pet's look the same the whole time. Sweet and funny, no text."
+    },
+    {
+      "label": "Variation: the one who gets it wrong",
+      "text": "Vertical 9:16 video, about 12 seconds, using my image as the first frame. The whole class in pink tutus hops left in perfect time. My pet hops right, bumps gently into the dancer beside them, then sits down in the middle of the floor and looks at the camera as if nothing happened. The rest keep dancing around them. Bright studio, playful feeling, no text."
+    },
+    {
+      "label": "Variation for a small business: the recital poster",
+      "text": "Make a vertical 4:5 poster image of a sweet ballet recital. A row of small animals in pale pink tutus stand on a wooden stage under a soft spotlight, with a pale pink curtain behind. Leave a clean empty band across the top for our own title and a clean band at the bottom for our date and details. Soft pastel colours, elegant and playful. No text, no logos."
+    }
+  ],
+  "tips": [
+    "Making the studio picture first keeps your pet's face the same in the video.",
+    "Ask for dancers of the same kind as your pet. It looks like a real class and your pet still stands out at the front.",
+    "Small hops and swaying work better than big leaps. Big moves can twist legs in AI video.",
+    "Studios, dance schools and pet groomers can use the poster version for a winter recital or holiday event."
+  ],
+  "tags": ["pets", "video", "dance", "funny", "business"]
+}

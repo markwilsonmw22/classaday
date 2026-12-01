@@ -1,0 +1,40 @@
+{
+  "slug": "theme-day-clone-intro",
+  "title": "Theme day intro: you turn away, and a second you dances in behind a big title",
+  "published": "2026-12-01T06:50:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "ChatGPT", "Gemini"],
+  "summary": "A two-role vlog opener from one photo: you in everyday clothes turn away while a copy of you, dressed for the day's plan, dances under bold title letters.",
+  "why": "AI Trend Club lists \"Running Day Clone Transition\" as a new trend from an Instagram reel posted November 27, 2026, with 197K likes when it checked on December 1. A creator in a green top turns away while a second version of her in red running clothes dances behind, under the words \"RUNNING DAY\". Our double packs have two of you meeting or a sketch coming alive; this one is a quick title intro for a vlog.",
+  "steps": [
+    "Pick one clear photo of yourself, full body or waist up, facing the camera.",
+    "Decide on your day: running day, baking day, ski day, study day, market day.",
+    "Make the still with the first prompt, then animate it with the video prompt in an image-to-video tool. Vertical 9:16, about 5 to 8 seconds.",
+    "Put the intro at the start of your day vlog. Add the title yourself in your editor if the AI letters come out messy."
+  ],
+  "prompts": [
+    {
+      "label": "Step 1 image: two of you and the title",
+      "text": "Using my photo, make a vertical 9:16 image with two versions of me in the same bright room. In front, I wear my everyday clothes and stand with my body half turned away from the camera. Behind me, a second version of me wears a red running outfit and running shoes, mid-dance with arms up, smiling. Above us, big bold white block letters read \"RUNNING DAY\". Keep both faces exactly like my photo. Clean, bright, fun."
+    },
+    {
+      "label": "Step 2 video: the turn and the dance",
+      "text": "Vertical 9:16 video, about 6 seconds, using my image as the first frame. The me in front slowly turns away from the camera and steps aside. The me in the red running outfit behind keeps dancing with bouncy, happy moves, then jogs on the spot and points at the camera. The title letters stay still and sharp at the top. Keep both faces the same as my photo the whole time. Smooth, upbeat, one shot."
+    },
+    {
+      "label": "Variation: winter theme day",
+      "text": "Vertical 9:16 video, about 6 seconds. Two versions of me from my photo. In front, I wear cosy pyjamas and turn away from the camera, holding a mug. Behind me, the second me wears a puffy winter jacket, toque and mitts and does a happy little dance, then pretends to throw a snowball at the camera. Big bold white letters at the top read \"SKATING DAY\". Keep both faces the same as my photo. Bright and playful."
+    },
+    {
+      "label": "Variation for a small business: today at the shop",
+      "text": "Vertical 9:16 video, about 6 seconds, using my photo. In front, I wear a plain hoodie and turn away from the camera. Behind me, a second me wears our work apron and dances happily beside a clean counter, then holds up a small paper bag to the camera. Big bold white letters at the top read \"BAKING DAY\". Keep both faces the same as my photo. Warm light, friendly, no logos."
+    }
+  ],
+  "tips": [
+    "Change the outfit and the title to match the day. The outfit tells the story faster than the words.",
+    "AI letters can come out misspelled. If they do, leave the top clear and add your title in your editor.",
+    "Keep it under 8 seconds. It's an opener, so the real vlog should start right after.",
+    "Only use your own photo, or a friend's who has agreed."
+  ],
+  "tags": ["vlog", "video", "transition", "business"]
+}
