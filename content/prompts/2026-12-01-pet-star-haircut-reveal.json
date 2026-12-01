@@ -1,0 +1,40 @@
+{
+  "slug": "pet-star-haircut-reveal",
+  "title": "Star haircut reveal: your pet shows off a bright blue star trim",
+  "published": "2026-12-01T00:45:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "ChatGPT", "Gemini"],
+  "summary": "A short, silly reveal: your pet turns to the camera to show a bright blue star-shaped trim on top of its head, then reacts to the new look.",
+  "why": "AI Trend Club lists \"Blue Star Cat Haircut\" as a new trend from a TikTok posted November 29, 2026, with 485K views and 99K likes when it checked on November 30. A white cat turns to show a bright blue star-shaped trim on its head and reacts to it. Our groomer pack has the pet doing the trimming; this one is the pet's own wild new look.",
+  "steps": [
+    "Pick one clear photo of your pet, head and face in view.",
+    "Use the first prompt in ChatGPT or Gemini to give your pet the star trim. Check the face still looks like them.",
+    "Upload your plain pet photo and the star-trim image to an image-to-video tool as first and last frames, with the video prompt. About 10 to 15 seconds.",
+    "Add a dramatic reveal sound and a caption like \"He asked for a little off the top\"."
+  ],
+  "prompts": [
+    {
+      "label": "Step 1 image: the star trim",
+      "text": "Using the photo of my pet, make a vertical 9:16 close-up of my pet sitting on a grooming table. On the top of its head, the fur is neatly trimmed into one big star shape, coloured bright electric blue. The rest of the fur stays its normal colour. My pet looks proud and a bit surprised. Clean, bright grooming room behind, soft light. Keep my pet's face, eyes and markings exactly the same. No text."
+    },
+    {
+      "label": "Step 2 video: the reveal",
+      "text": "Vertical 9:16 video, about 12 seconds. Start with my pet sitting with its back half turned to the camera, head down. My pet slowly turns and lifts its head to show a bright blue star-shaped trim on top of its head. The camera does a quick zoom in on the star. My pet blinks, tilts its head, then gives a small, unimpressed look straight at the camera. Bright grooming room, playful timing, no text."
+    },
+    {
+      "label": "Variation: holiday star",
+      "text": "Vertical 9:16 video, about 12 seconds, using my pet's photo. My pet sits in front of a decorated Christmas tree. It turns to the camera to show a shiny gold star-shaped trim on top of its head, just like the star on the tree. The camera tilts up from the star on the pet to the star on the tree and back. My pet looks very pleased with itself. Warm holiday lights, cosy, no text."
+    },
+    {
+      "label": "Variation for a small business: grooming salon promo",
+      "text": "Vertical 9:16 video, about 12 seconds. A fluffy cartoon-style dog sits on a grooming table in a bright salon in our colours. It turns to the camera to show a neat star-shaped trim in a fun colour. A groomer's hand, seen only from the wrist, gives it a treat. The dog wags happily. Leave a clear space at the top so I can add our own message later. No text, no logos."
+    }
+  ],
+  "tips": [
+    "Making the star-trim picture first keeps the shape crisp in the video.",
+    "Say \"one big star\" and \"top of its head\". Otherwise you can get stars all over.",
+    "This is an AI edit only. Never dye or shave a real pet for a trend.",
+    "Light-coloured pets show the blue best; on dark fur try gold or white."
+  ],
+  "tags": ["pets", "video", "funny", "business"]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "pet-claw-machine-prize",
+  "title": "Claw machine prize: the claw picks your real pet out of a pile of plushies",
+  "published": "2026-12-01T00:45:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "ChatGPT", "Gemini"],
+  "summary": "Your pet sits among a pile of plush toys in an arcade claw machine. The claw grabs them, they look at the camera, and drop into the prize chute.",
+  "why": "AI Trend Club lists \"Pet Claw Machine\" as a new trend from a TikTok posted November 25, 2026, with 129,700 views and 9,933 likes when it checked on November 30. A claw lifts a real-looking pug out of rows of plush dogs, the pug turns to the camera, and the claw lowers it toward the prize chute.",
+  "steps": [
+    "Pick one clear photo of your pet, face and body in view, in good light.",
+    "Use the first prompt in ChatGPT or Gemini to place your pet inside a claw machine full of plush toys that look like them.",
+    "Upload that image to an image-to-video tool with the video prompt. Set vertical 9:16, about 10 seconds.",
+    "Add arcade sounds or an upbeat song and a caption like \"Best prize I ever won\"."
+  ],
+  "prompts": [
+    {
+      "label": "Step 1 image: pet in the claw machine",
+      "text": "Using the photo of my pet, make a vertical 9:16 image looking through the glass of an arcade claw machine. Inside are rows of soft plush toys that look like small cuddly versions of my pet. My real pet sits in the middle of the pile, looking up. A shiny metal claw hangs just above. Bright arcade lights, coloured reflections on the glass, warm and fun. Keep my pet's face, fur colour and markings exactly the same. No text, no logos."
+    },
+    {
+      "label": "Step 2 video: the claw wins",
+      "text": "Vertical 9:16 video, about 10 seconds, using my image as the first frame. The metal claw slowly lowers over my pet and closes gently around them. It lifts my pet up out of the plush toys. While hanging in the air, my pet turns its head and looks straight at the camera with a calm, unbothered face. The claw glides to the corner and lowers my pet toward the prize chute. Arcade lights flash. Keep my pet's look the same the whole time. Gentle, funny, no text."
+    },
+    {
+      "label": "Variation: the claw misses on purpose",
+      "text": "Vertical 9:16 video, about 10 seconds, using my image as the first frame. The claw lowers and grabs my pet, lifts them a little, then my pet wriggles free and flops back onto the pile of plush toys. The claw tries again and my pet lies down flat and refuses to move, looking smug at the camera. Bright arcade lights, playful feeling, no text."
+    },
+    {
+      "label": "Variation for a small business: win our product",
+      "text": "Vertical 9:16 video, about 10 seconds. Looking through the glass of an arcade claw machine full of small wrapped gift boxes in our shop colours. A metal claw lowers, grabs one box with a gift tag, and carries it to the prize chute. The box drops out and a hand catches it. Bright arcade lights, festive and fun. Leave a blank gift tag so I can add our own message later. No text, no logos."
+    }
+  ],
+  "tips": [
+    "Making the claw machine picture first keeps your pet's face the same in the video.",
+    "Ask for plush toys that look like your pet. The real one stands out more when the toys almost match.",
+    "Say \"closes gently\" so the claw doesn't look like it's squeezing your pet.",
+    "This is made with AI only. Never put a real pet in a machine or box."
+  ],
+  "tags": ["pets", "video", "funny", "business"]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "paint-splash-wall-portrait",
+  "title": "Paint splash portrait: colour hits the wall and the face of someone you love appears",
+  "published": "2026-12-01T00:45:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "ChatGPT", "Gemini"],
+  "summary": "You stand by a plain wall in a dim room. A painter throws bright colour at it, and the splashes form a portrait of someone you love.",
+  "why": "AI Trend Club lists \"Colors of Broken Heart\" as a new trend from a TikTok posted November 25, 2026, with 939K views and 75K likes when it checked on November 28. A person stands by a wall, a painter splashes colour onto it, and the marks turn into a face. The post calls it an AI love template. Our sketch packs use pencil drawings of you; this one is loud paint and someone else's face.",
+  "steps": [
+    "Pick two photos: one of you standing, and one face photo of the person you want on the wall. Make sure they're happy to be in it.",
+    "Upload both photos to an image-to-video tool with the main prompt. Set vertical 9:16, about 14 seconds.",
+    "If the face comes out messy, make the finished wall portrait first as an image, then use it as the last frame.",
+    "Add a slow, emotional song and a short caption like \"Some colours stay\"."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the wall portrait",
+      "text": "Vertical 9:16 video, about 14 seconds, using my two photos. In a dim, quiet room, I (photo 1) stand beside a large plain grey wall, looking at it. A painter in a paint-stained apron, seen from behind, throws big splashes of bright paint at the wall: red, deep blue, yellow and pink. Each splash lands and drips. Slowly the splashes and drips join up and form a large, expressive portrait of the face in photo 2. The camera pulls back to show me standing small beside the finished colourful face. Hold on the finished wall. Moody light, emotional feeling, no text."
+    },
+    {
+      "label": "Step image: the finished wall (optional last frame)",
+      "text": "Using my two photos, make a vertical 9:16 image of a dim room with a large grey wall. On the wall is a huge, bold portrait of the face in photo 2, made only of thrown paint splashes and drips in red, deep blue, yellow and pink. I (photo 1) stand beside the wall, looking up at it. Paint cans on the floor. Soft side light. Keep both faces true to the photos. No text."
+    },
+    {
+      "label": "Variation: a happy version for a friend",
+      "text": "Vertical 9:16 video, about 12 seconds, using my two photos. A bright, sunny studio with a big white wall. I (photo 1) stand beside it smiling. Splashes of bright orange, teal, lime and pink fly at the wall in time with a beat. The splashes form a cheerful portrait of my friend's face from photo 2, smiling. I turn to the camera and point at the wall, laughing. Upbeat, joyful, no text."
+    },
+    {
+      "label": "Variation for a small business: our mural",
+      "text": "Vertical 9:16 video, about 12 seconds. A plain wall inside a small shop. Splashes of paint in our brand colours fly at the wall and drip down. The splashes join up into a bold painted picture of our best-known product. The camera pulls back to show the shop, warm and welcoming. Leave a clear space on the wall so I can add our own message later. No text, no logos."
+    }
+  ],
+  "tips": [
+    "Use a clear, front-facing face photo for the wall. Side angles get lost in the paint.",
+    "Name three or four paint colours. The portrait reads better than with every colour at once.",
+    "Ask for the painter \"seen from behind\" so there's no extra face to keep right.",
+    "Only use someone else's photo if they've said yes."
+  ],
+  "tags": ["video", "art", "couples", "friends", "business"]
+}
