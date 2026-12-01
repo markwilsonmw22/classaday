@@ -1,0 +1,36 @@
+{
+  "slug": "seesaw-bowl-tower-catch",
+  "title": "Seesaw bowl catch: you flip into a handstand and land a tower of bowls on your head",
+  "published": "2026-12-01T12:38:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Sora"],
+  "summary": "One photo of you becomes a village-square acrobat: a seesaw launch, a handstand on two poles and a tall stack of bowls caught on your head.",
+  "why": "Jump on the Trend added \"Seesaw Bowl Catch\" as an AI remake trend on December 1, 2026. It traces it to a TikTok posted November 8, 2026 that had 5.6 million views and 250,700 likes when it checked on December 1. The stunt in the clip is AI-made: a seesaw jump, a tower of bowls, a handstand on two poles and a landing with the bowls stacked on the head.",
+  "steps": [
+    "Pick one clear, full-body photo of yourself standing up straight.",
+    "Paste the main prompt into an image-to-video tool with your photo as the first frame. Vertical 9:16, as long as your tool allows (8 to 10 seconds is plenty).",
+    "If the whole routine looks rushed, split it in two: the launch and handstand first, then the bowl landing and the wave.",
+    "Keep the camera wide. Small, far-off faces hide most AI glitches."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the full stunt",
+      "text": "Vertical 9:16 video, about 10 seconds, one continuous wide shot. The person from my photo, in a loose floral blouse and dark trousers, stands on one end of a wooden seesaw in a sunny stone village square. A helper jumps on the other end and launches a tall stack of blue-and-white ceramic bowls into the air. I flip forward into a handstand on top of two tall bamboo poles. The bowls drop and stack neatly on my raised feet. I slowly open into a split, shift to a one-arm handstand, then flip down and land standing, with the whole tower of bowls balanced on my head. I smile and wave at the camera. Keep my face like my photo. Smooth, graceful, calm, real-looking."
+    },
+    {
+      "label": "Variation: winter street festival",
+      "text": "Vertical 9:16 video, about 10 seconds, one wide shot. The person from my photo, in a warm red parka and toque, stands on a wooden seesaw in a snowy town square with string lights. The seesaw launches a stack of colourful enamel mugs into the air. I flip up into a handstand on two tall wooden poles, the mugs land and stack on my feet, then I flip down and land with the whole stack balanced on my head. Small crowd in the background claps. Keep my face like my photo. Cheerful and smooth."
+    },
+    {
+      "label": "Variation for a small business: the café balancing act",
+      "text": "Vertical 9:16 video, about 10 seconds, one wide shot. The person from my photo, wearing a plain work apron, stands on a small wooden seesaw outside a cosy café. The seesaw launches a stack of plain white coffee cups and saucers into the air. I flip into a handstand on two wooden poles, the cups stack on my feet, then I land standing with the full stack balanced on my head and hand one cup to a smiling customer. Warm morning light, no logos or text. Keep my face like my photo."
+    }
+  ],
+  "tips": [
+    "Ask for one continuous wide shot. Cuts and close-ups break the illusion.",
+    "If the bowls melt into each other, ask for fewer of them, like six large bowls instead of a tall tower.",
+    "Say in your caption that the stunt is AI. Nobody should try this at home.",
+    "Only use your own photo, or a friend's who has agreed."
+  ],
+  "tags": ["acrobatics", "stunt", "video", "business"]
+}

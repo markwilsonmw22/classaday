@@ -1,0 +1,40 @@
+{
+  "slug": "rope-couple-red-carpet",
+  "title": "Rope couple: one of you leads, the other follows on a rope with the shopping bags",
+  "published": "2026-12-01T12:38:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "ChatGPT", "Gemini"],
+  "summary": "A playful couple clip from two photos: one steps out like a star, the other trails behind on a soft rope, arms full of bags and drinks.",
+  "why": "AI Trend Club lists \"Rope Couple\" as a new trend from a TikTok posted November 22, 2026, with 1.2M views and 137K likes on the original by December 1. Jump on the Trend added it the same day. In the clip, one partner in a long yellow dress steps off a minibus and waves, while the other follows on a rope tied wrist to wrist, carrying a shopping bag and an iced drink.",
+  "steps": [
+    "Get one clear photo of each of you, ideally full body. Only use a partner or friend who has agreed.",
+    "Make the still with the first prompt, or skip straight to the video prompt if your tool takes two reference photos.",
+    "Animate it in an image-to-video tool. Vertical 9:16, about 6 to 8 seconds.",
+    "Add your own sound. A slow, dramatic track makes the joke land."
+  ],
+  "prompts": [
+    {
+      "label": "Step 1 image: the arrival",
+      "text": "Using my two photos, make a vertical 9:16 image. Person one, from the first photo, wears a long mustard-yellow dress and steps down from a white minibus onto a red carpet, waving like a star. Person two, from the second photo, wears a white T-shirt and baggy jeans and stands just behind, holding a shopping bag in one hand and an iced drink in the other. A soft, thick cream rope loosely links their wrists. Glass lobby doors in the background. Keep both faces exactly like the photos. Bright daylight, fun and playful."
+    },
+    {
+      "label": "Step 2 video: the walk in",
+      "text": "Vertical 9:16 video, about 7 seconds, using my image as the first frame. Person one waves and walks confidently along the red carpet toward the glass doors. Person two follows a step behind, still linked by the loose rope at the wrist, juggling the shopping bag and the iced drink and trying to keep up. At the doors, person one glances back over the shoulder with a little smile. Keep both faces the same as the photos. Smooth, steady camera following them. Light-hearted, no one looks upset."
+    },
+    {
+      "label": "Variation: holiday shopping haul",
+      "text": "Vertical 9:16 video, about 7 seconds, from our two photos. Person one, in a long red winter coat and scarf, steps out of a car onto a snowy sidewalk lined with holiday lights and waves. Person two follows on a soft red ribbon tied loosely wrist to wrist, carrying a tall stack of wrapped gifts and two hot drinks, peeking around the boxes. Person one looks back and laughs. Keep both faces like the photos. Cosy, funny and warm."
+    },
+    {
+      "label": "Variation for a small business: the owner and the helper",
+      "text": "Vertical 9:16 video, about 7 seconds, using two photos of our team. Person one, the owner, walks into our shop like a celebrity, waving at the camera. Person two follows on a loose soft rope at the wrist, carrying boxes of new stock and a coffee, trying not to drop anything. At the counter, person one turns back and they both laugh. Bright, friendly, no logos or text."
+    }
+  ],
+  "tips": [
+    "Keep the rope loose and soft-looking. The joke is the star and the assistant, not anyone being stuck.",
+    "If faces swap between the two people, say clearly who wears what in every prompt.",
+    "Swap who leads for a part two. The comeback clip is half the fun.",
+    "Only use photos of people who have said yes."
+  ],
+  "tags": ["couple", "friends", "video", "business"]
+}
