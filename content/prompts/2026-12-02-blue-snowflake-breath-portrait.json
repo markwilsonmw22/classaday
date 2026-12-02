@@ -1,0 +1,40 @@
+{
+  "slug": "blue-snowflake-breath-portrait",
+  "title": "Blue snowflake portrait: a black-and-white winter close-up, one icy-blue sweater, one breath of snow",
+  "published": "2026-12-02T00:45:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "ChatGPT", "Gemini"],
+  "summary": "A 10-second winter portrait from one photo: everything is black and white except your icy-blue sweater, and you blow a swirl of glittering snowflakes at the camera.",
+  "why": "Remake the Trend added \"Blue Snowflake Portrait\" on December 1, 2026 and counts 74 creators posting AI versions on TikTok in the seven days to December 1. It traces it to a photo template that spread on TikTok from November 26, with a demo posted November 27 that passed 199,000 plays. Our other winter portraits are full colour; this one is black and white with a single blue accent and the snow-blowing moment.",
+  "steps": [
+    "Pick a clear, front-facing photo of yourself from the chest up. Good light on your face matters more than the outfit.",
+    "Make the still first: use the photo prompt in ChatGPT or Gemini to get the black-and-white portrait with the blue sweater.",
+    "Then use the video prompt in an image-to-video tool with that still as the first frame. Vertical 9:16, about 10 seconds.",
+    "Add soft piano or a quiet wind sound and post it with a short caption, like \"First snow.\""
+  ],
+  "prompts": [
+    {
+      "label": "Photo prompt: the selective-colour still",
+      "text": "Turn my photo into a close-up winter portrait, vertical 9:16. Keep my face exactly the same. The whole image is soft black and white, except for a chunky knit sweater in pale icy blue, which is the only colour in the frame. Snowflakes rest in my hair and on my shoulders. Snow falls softly in a blurred, wintry background. I hold one open palm near my lips, as if about to blow on it. Gentle side light, fine film grain, calm and dreamy mood."
+    },
+    {
+      "label": "Video prompt: the snowflake breath",
+      "text": "Vertical 9:16 video, about 10 seconds, starting from my portrait. Black and white everywhere except my icy-blue knit sweater. Snow drifts slowly around me. I look into the camera, lift my open palm to my lips and blow gently. A swirl of tiny, sparkling blue-white snowflakes lifts off my hand and spins toward the lens, filling the frame for a moment. Then the snow settles and I give a small smile. Keep my face the same as my photo. Slow, soft, magical, one shot, no text."
+    },
+    {
+      "label": "Variation: two friends, one breath",
+      "text": "Vertical 9:16 video, about 10 seconds, using the two photos I've shared. Two friends stand cheek to cheek in a snowy black-and-white scene. The only colour is their matching pale blue knit scarves. One holds out an open palm, both lean in and blow together, and a spiral of glittering snowflakes rushes toward the camera. They laugh as the snow falls around them. Keep both faces the same as the photos. Soft light, gentle and cosy."
+    },
+    {
+      "label": "Variation for a small business: the winter product shot",
+      "text": "Vertical 9:16 video, about 8 seconds, using my product photo. The product sits on a white surface in a black-and-white winter scene with soft falling snow. The product keeps its true colours and is the only thing in colour. A gentle gust of sparkling snowflakes swirls in from the side, circles the product once and settles around it like a frame. Slow camera push-in. Clean, calm, no logos or text added."
+    }
+  ],
+  "tips": [
+    "Ask for 'the only colour in the frame' to keep the black-and-white look clean. If other colours creep in, say it again at the end of the prompt.",
+    "Pick one accent colour and stick to it. Icy blue is the trend, but a red or green sweater works for a holiday twist.",
+    "If the snowflakes look like dust, add 'larger, glittering six-sided snowflakes catching the light'.",
+    "Only use your own photo, or a friend's who has agreed."
+  ],
+  "tags": ["winter", "portrait", "image-to-video", "christmas", "business"]
+}

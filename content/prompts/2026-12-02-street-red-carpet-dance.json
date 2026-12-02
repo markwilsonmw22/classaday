@@ -1,0 +1,40 @@
+{
+  "slug": "street-red-carpet-dance",
+  "title": "Street red carpet: your friend rolls it out, you step on and dance like a star",
+  "published": "2026-12-02T00:45:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "A hype-friend clip from two photos: on a busy street, your friend unrolls a short red carpet at your feet and you step on with a cocky little dance.",
+  "why": "Remake the Trend lists \"Red Carpet Dance\" as hot, with 87 creators posting AI versions on TikTok in the seven days to November 30, 2026. It traces it to a video template posted November 7 that passed 270,000 plays. Our pet red carpet and rope couple packs are about arriving; this one is you dancing on a carpet your friend rolls out in the street.",
+  "steps": [
+    "Pick two clear, full-body photos: one of you, one of the friend who rolls out the carpet. Get their OK first.",
+    "Use the main prompt in an image-to-video tool that takes two people. Vertical 9:16, about 10 seconds.",
+    "If the dance gets messy, ask for fewer moves: step on, one spin, one low pose.",
+    "Add an upbeat track in the app and post it with a caption like \"My friend is my biggest fan.\""
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the roll-out and dance",
+      "text": "Vertical 9:16 video, about 10 seconds, using the two photos I've shared. A busy city sidewalk at golden hour, people walking past in the background. My friend kneels and rolls out a short red carpet right in front of my feet with a big sweep of the arm. I step onto it with a confident grin, lift one knee, do a quick spin and finish in a low, cool pose. My friend stands back, clapping and cheering me on. Keep both faces exactly like the photos. Warm light, fun and cheeky, one shot, no text."
+    },
+    {
+      "label": "Variation: winter street version",
+      "text": "Vertical 9:16 video, about 10 seconds, using the two photos I've shared. A snowy downtown street at dusk with holiday lights in the shop windows. My friend in a puffy coat unrolls a short red carpet across the snow in front of me. I step on in my winter boots and toque, do a little shoulder shimmy and a spin, then strike a pose with my arms out. My friend pretends to take photos with their phone and cheers. Keep both faces the same as the photos. Playful and cosy."
+    },
+    {
+      "label": "Variation: solo, the carpet rolls itself",
+      "text": "Vertical 9:16 video, about 8 seconds, using my photo. A quiet city street at golden hour. A short red carpet unrolls on its own and stops right at my feet. I look down, look at the camera with raised eyebrows, then step on and do a smooth little dance: knee lift, spin, low pose. A few people walking by stop and clap. Keep my face the same as my photo. Fun, one shot."
+    },
+    {
+      "label": "Variation for a small business: welcome to our grand opening",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo. The sidewalk outside a small, bright shopfront with a plain sign and no logos. I unroll a short red carpet from the door to the sidewalk with a big sweep of my arm, then bow and wave the camera inside like a VIP guest has arrived. I finish with a little spin in the doorway. Keep my face the same as my photo. Warm, welcoming, cheerful."
+    }
+  ],
+  "tips": [
+    "The joke is the hype friend. Ask for them to clap, cheer or pretend to take photos while you dance.",
+    "Keep the carpet short, about two metres. A long carpet makes the AI lose the timing.",
+    "Ask for 'one shot, no cuts' so the roll-out and the dance happen in one smooth take.",
+    "Use only photos of you and a friend who has said yes to being in it."
+  ],
+  "tags": ["video", "dance", "friends", "funny", "business"]
+}
