@@ -1,0 +1,40 @@
+{
+  "slug": "big-chop-bob-reveal",
+  "title": "The big chop: you snip off your long hair and shake out a sleek bob",
+  "published": "2026-12-02T18:43:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "One photo becomes a 10-second clip: you cut your long hair at the jaw, the lengths fall away, and you shake out a fresh chin-length bob.",
+  "why": "Remake the Trend added \"Haircut Transformation\" on November 22, 2026, after Spanish how-to posts took off on TikTok from November 17; one passed 560,000 plays by November 19. It counts 28 creators posting AI versions in the seven days to November 30. Our pet haircut pack gives your pet a wild trim; this one is your own big-chop moment, without touching real scissors.",
+  "steps": [
+    "Pick a clear photo of yourself with your hair down, face to the camera, in good light.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and about 10 seconds. Make three or four takes.",
+    "Keep the take where your face stays the same and the new bob looks natural. Add a caption like \"Should I actually do it?\""
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the big chop",
+      "text": "Vertical 9:16 video, about 10 seconds. The person from my photo stands in a bright, simple room, facing the camera. They hold silver scissors in one hand and a lock of their long hair at jaw level in the other. They cut straight through, and the long piece drops out of frame. They do the same on the other side. Then they shake their head, and their hair falls into a sleek, chin-length bob with a clean edge. They run their fingers through it and smile at the camera. Medium close-up, steady camera. Keep their face, skin, hair colour and clothes exactly the same as the photo. Only the hair length changes. Soft daylight, natural look."
+    },
+    {
+      "label": "Variation: bangs too",
+      "text": "Vertical 9:16 video, about 10 seconds. The person from my photo sits in front of a bathroom mirror, seen from the side. They lift their long hair, snip it at the jaw on both sides, then trim a straight fringe across their forehead. They shake their head and turn to the camera with a short bob and fresh bangs, eyebrows raised as if to say \"well?\" Keep their face and hair colour the same as the photo. Warm indoor light."
+    },
+    {
+      "label": "Variation: holiday party chop",
+      "text": "Vertical 9:16 video, about 10 seconds. The person from my photo stands by a window with snow falling outside and small warm lights on the sill. They cut their long hair at the jaw on both sides, then shake it out into a glossy, chin-length bob. They clip in a small sparkly hair pin, turn side to side, and grin at the camera. Keep their face, hair colour and clothes the same as the photo. Cosy winter light."
+    },
+    {
+      "label": "Variation for a small business: the salon \"thinking about it?\" post",
+      "text": "Vertical 9:16 video, about 10 seconds. The stylist from my photo stands in a bright, clean salon beside an empty styling chair. They hold up a long lock of their own hair at jaw level with silver scissors, snip it, and shake out a neat chin-length bob. They point at the empty chair and smile at the camera. Keep their face, hair colour and outfit the same as the photo. No text, no logos added."
+    }
+  ],
+  "tips": [
+    "Say \"only the hair length changes\" in the prompt. Without it, some tools change your face or hair colour too.",
+    "If the cut hair floats or vanishes, add \"the cut hair falls to the floor\" to the prompt.",
+    "Salons: label it as an AI clip. Never post it as a real client's result or as proof of your work.",
+    "Want to try a real bob? Show the clip to your stylist as a starting point, not a promise of how it will turn out."
+  ],
+  "tags": ["video", "image-to-video", "hair", "transformation", "business"]
+}

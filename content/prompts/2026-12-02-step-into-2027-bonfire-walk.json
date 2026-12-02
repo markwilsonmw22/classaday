@@ -1,0 +1,40 @@
+{
+  "slug": "step-into-2027-bonfire-walk",
+  "title": "Step into 2027: you light up 2026 and walk away as the new year glows gold",
+  "published": "2026-12-02T18:43:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "One photo becomes a 10-second new-year clip: giant 2026 numbers go up like a bonfire, you stroll toward the camera, and a golden 2027 lights up behind you.",
+  "why": "Remake the Trend added \"Step Into 2027\" on December 1, 2026. It says the trend spread on TikTok in the last week of November, with one post passing 340,000 plays on November 28 and a French version passing 397,000 on November 29, and counts 14 creators posting AI versions in the seven days to December 1. Our Peak 2027 pack is a quiet number swap on a summit; this one is the cool walk-away, with fireworks.",
+  "steps": [
+    "Pick one clear, full-body photo of yourself. Dressy or winter clothes both work.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and about 10 seconds. Make three or four takes.",
+    "Keep the take where the numbers read clearly as 2026, then 2027. Save it for the last days of December or post it now."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the walk-away",
+      "text": "Vertical 9:16 video, about 10 seconds. At night on a wide, empty road, four giant wooden numbers reading 2026 stand behind the person from my photo. The person touches a small torch to the base of the numbers, and they catch fire like a festive bonfire. The person turns and walks calmly toward the camera, not looking back, while the flames glow behind them. The 2026 numbers sink into the fire, fireworks burst in the sky, and a tall, glowing golden 2027 lights up in the same spot. Low camera, slow pull back as they walk. Keep their face, hair and clothes the same as the photo. Cinematic, warm orange and gold light. The numbers must read 2026 at the start and 2027 at the end."
+    },
+    {
+      "label": "Variation: Canadian winter version",
+      "text": "Vertical 9:16 video, about 10 seconds. On a snowy field at night, with pine trees all around, four giant wooden numbers reading 2026 stand behind the person from my photo, who wears a warm winter coat and toque. The numbers catch fire like a winter bonfire, sparks rising into the cold air. The person walks toward the camera through the snow with a small smile. The 2026 fades into the flames, fireworks light the sky, and a glowing golden 2027 appears behind them. Keep their face and clothes the same as the photo. The numbers must read clearly."
+    },
+    {
+      "label": "Variation: two of you",
+      "text": "Vertical 9:16 video, about 10 seconds. At night on an empty road, giant wooden numbers reading 2026 glow like a bonfire behind the two people from my photos. They walk side by side toward the camera, then link arms. Fireworks burst overhead and a golden 2027 lights up where the 2026 stood. Low camera, slow pull back. Keep both faces and outfits the same as the photos. The numbers must read clearly."
+    },
+    {
+      "label": "Variation for a small business: the year-end thank you",
+      "text": "Vertical 9:16 video, about 10 seconds. The owner from my photo stands at night in front of their shopfront. Behind them in the street, giant glowing numbers reading 2026 fade out in a shower of golden sparks, fireworks burst, and a bright golden 2027 lights up. The owner walks toward the camera holding the product from my second photo, [describe it], and smiles. Keep the person and product the same as the photos. No text, no logos added."
+    }
+  ],
+  "tips": [
+    "AI often scrambles numbers. Say the exact digits twice in the prompt and keep only the take where they read right.",
+    "Add your caption, like \"Bonne année 2027\" or \"See you in 2027\", in your editing app. Text made by the video tool can come out garbled.",
+    "If the person looks back at the fire, add \"they never turn around\" to the prompt.",
+    "This is a make-believe scene. Don't try it with real fire, and keep real bonfires to safe, permitted spots."
+  ],
+  "tags": ["video", "image-to-video", "new-year", "cinematic", "business"]
+}
