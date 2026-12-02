@@ -1,0 +1,52 @@
+{
+  "slug": "welcome-december-window-frame",
+  "title": "Welcome December window: your portrait in a snowy frame of pine and little lights",
+  "published": "2026-12-02T12:50:00Z",
+  "kind": "video",
+  "tools": [
+    "ChatGPT",
+    "Gemini",
+    "Kling",
+    "Veo",
+    "Runway"
+  ],
+  "summary": "Put your photo in a snowy December greeting frame: an open window edged with pine, tiny lights and small signs, with warm golden light sweeping across you.",
+  "why": "AI Trend Club lists \"Bienvenido Diciembre\" as a trend from a TikTok posted November 28, 2026, with about 1.1 million views and 22,800 likes when it checked on December 1. It is a 7-second vertical clip: a portrait sits in an open window framed by evergreen branches and small lights, under a \"Welcome December\" greeting, while golden light moves across it. Our balloon-letter pack spells out the month in a studio; this one is a cosy winter frame, and we've added an English and a French greeting for Canada.",
+  "steps": [
+    "Pick a clear photo of yourself from the chest up, facing the camera. Soft, even light works best.",
+    "Make the still first with the frame prompt in ChatGPT or Gemini. Choose your greeting: English, French or both.",
+    "Use the video prompt in an image-to-video tool with that still as the first frame. Vertical 9:16, about 7 seconds.",
+    "Post it on December 1st or any day this week with a short caption, like \"Hello, December. Be kind to me.\""
+  ],
+  "prompts": [
+    {
+      "label": "Photo prompt: the December window frame",
+      "text": "Turn my photo into a vertical 9:16 December greeting card. Keep my face exactly the same. I appear inside an open wooden window in the centre of the frame, lit warmly from inside. Around the window, snowy pine branches, pine cones and red berries form a thick border, wrapped in strings of tiny warm-white lights. Two small hand-painted wooden signs hang from the branches. Across the top, in soft gold script, the words \"Welcome December\". Light snow falls outside. Cosy, gentle, festive, no logos."
+    },
+    {
+      "label": "Video prompt: the golden light sweep",
+      "text": "Vertical 9:16 video, about 7 seconds, starting from my December window portrait. The frame stays still. Snow falls softly past the window. A slow band of warm golden light sweeps from left to right across my portrait, then the tiny lights around the frame twinkle one by one. I blink and give a small, warm smile at the end. Keep my face the same as my photo. Calm, sparkly, one shot, keep the greeting text as it is."
+    },
+    {
+      "label": "Variation: bilingual greeting for Canada",
+      "text": "Same snowy December window frame as before, vertical 9:16, with my photo in the centre and my face unchanged. Put two lines of soft gold script across the top: \"Welcome December\" and below it \"Bienvenue décembre\". Add a few red maple-leaf shaped ornaments tucked into the pine branches. Tiny warm lights, gentle snowfall, cosy and bright, no logos."
+    },
+    {
+      "label": "Variation for a small business: the December hello post",
+      "text": "Vertical 9:16 December greeting card using my product or shop photo. The product sits in an open wooden window in the centre, lit warmly from inside. Snowy pine branches, red berries and tiny warm-white lights frame the window. One small wooden sign hangs from a branch with the words \"Open all December\". Across the top in soft gold script: \"Welcome December\". Light snow falls. Keep the product's true colours and shape. No other text or logos."
+    }
+  ],
+  "tips": [
+    "Put the exact greeting in quotation marks in the prompt. If the letters come out wrong, ask for shorter text or fewer words.",
+    "Keep the window in the centre and say 'the frame stays still' in the video prompt, so only the light and snow move.",
+    "Save the still too. It works as a profile picture or a story post for the whole month.",
+    "Only use your own photo, or a photo of family or friends who have agreed."
+  ],
+  "tags": [
+    "december",
+    "holiday",
+    "portrait",
+    "image-to-video",
+    "business"
+  ]
+}

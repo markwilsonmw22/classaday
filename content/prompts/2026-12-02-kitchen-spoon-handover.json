@@ -1,0 +1,51 @@
+{
+  "slug": "kitchen-spoon-handover",
+  "title": "Kitchen handover: you walk in, take the spoon from your mum, and let her sit down",
+  "published": "2026-12-02T12:50:00Z",
+  "kind": "video",
+  "tools": [
+    "Kling",
+    "Veo",
+    "Runway",
+    "Sora"
+  ],
+  "summary": "Two family photos become a 9-second thank-you: your mum is stirring the pot, you walk in, take the spoon and let her rest, and she looks up, moved.",
+  "why": "Jump on the Trend added \"Yaye Kitchen Helper\" on November 30, 2026. \"Yaye\" is the Wolof word for mother, and the sound is a Senegalese song: one post on it from November 21 had 1.6 million views, and the kitchen-helper clip was posted November 26. In it, a mother stirs a pot, her daughter walks in, takes the spoon and lets her sit, and the mother looks up close to tears. Our mom outfit-swap pack is a joke; this one is a quiet thank-you, which suits the holidays.",
+  "steps": [
+    "Ask your mum (or another family member) if she's happy to be in it. Then pick one clear photo of each of you.",
+    "Use the main prompt in an image-to-video tool with both photos. Vertical 9:16, about 9 seconds.",
+    "Add a gentle song and a short caption, like \"Your turn to sit down.\"",
+    "Show her the clip first, then post it only if she says yes."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the spoon handover",
+      "text": "Vertical 9:16 video, about 9 seconds, using the two photos I've shared. A warm, sunlit home kitchen with a big pot on the stove. My mum, in a colourful patterned dress and gold bangles, stands stirring the pot with a wooden spoon. I walk in from the side in a bright outfit, rest one hand gently on her shoulder and take the spoon from her. She smiles and sits down on a chair beside the stove, looking up at me. Close-up: I smile down at the pot as I stir. Final close-up: my mum looks up at me, lips pressed together, eyes shining, touched. Keep both faces the same as the photos. Soft, warm, loving."
+    },
+    {
+      "label": "Variation: holiday dinner edition",
+      "text": "Vertical 9:16 video, about 9 seconds, using the two photos I've shared. A cosy kitchen on a snowy evening, string lights in the window and a holiday dinner on the go. My parent stands at the stove in a festive apron, stirring gravy. I come in, kiss the top of their head, take the whisk and point to the chair. They laugh, sit down and put their feet up. Close-up of me stirring and smiling. Final close-up of my parent watching me, proud and a little teary. Keep both faces the same as the photos. Warm and gentle."
+    },
+    {
+      "label": "Variation: grandparent and grandchild",
+      "text": "Vertical 9:16 video, about 9 seconds, using the two photos I've shared. A bright kitchen with flour on the counter and a pot steaming. My grandparent stirs slowly with a wooden spoon. I step in, wrap an arm around their shoulders and take over the stirring. They sit at the kitchen table and watch me cook their recipe. Close-up: I taste from the spoon and give a thumbs-up. Final close-up: my grandparent smiles, eyes shining. Keep both faces the same as the photos. Tender, homey."
+    },
+    {
+      "label": "Variation for a small business: passing on the recipe",
+      "text": "Vertical 9:16 video, about 9 seconds, using the two photos I've shared. A small restaurant kitchen, clean and warm, a big pot on the stove. The founder stirs the house recipe with a wooden spoon. A younger cook walks in, puts a hand on the founder's shoulder and takes the spoon. The founder steps back and nods, smiling. Close-up of the young cook stirring carefully. Final close-up of the founder looking on, proud. Keep both faces the same as the photos. No logos or text."
+    }
+  ],
+  "tips": [
+    "Describe each person's clothes in the prompt so the tool doesn't mix them up.",
+    "The ending is the whole point. Ask for two short close-ups, yours then hers, so the emotion lands.",
+    "Keep it quiet: a soft song works better than a loud beat.",
+    "Only use photos of family members who have agreed, and show them before you post."
+  ],
+  "tags": [
+    "family",
+    "holiday",
+    "cooking",
+    "image-to-video",
+    "business"
+  ]
+}

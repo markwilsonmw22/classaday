@@ -1,0 +1,51 @@
+{
+  "slug": "ball-spin-head-bonk",
+  "title": "Ball-spin bonk: you spin a soccer ball on one finger, and a second ball lands on your head",
+  "published": "2026-12-02T12:50:00Z",
+  "kind": "video",
+  "tools": [
+    "Kling",
+    "Veo",
+    "Runway",
+    "Sora"
+  ],
+  "summary": "One photo becomes a 15-second sporty gag: you show off a ball spinning on your fingertip, a friend kicks up a second ball, and it bonks you on the head.",
+  "why": "Jump on the Trend added \"Beat It Soccer Fail\" on November 30, 2026, with solo and friend versions. It traces it to a TikTok posted November 23 by a creator in Korea. In one take in a sunny car park, a person spins a ball on one finger, a friend kicks a second ball up beside it, it floats in slow motion, then drops on the spinner's head while the friend laughs. We don't have a soccer or ball-trick pack yet.",
+  "steps": [
+    "Pick a full-body photo of yourself standing, with space around you. Add a friend's photo if they've agreed to be in it.",
+    "Use the main prompt in an image-to-video tool. Vertical 9:16, about 10 to 15 seconds, one continuous shot.",
+    "Add a fast, upbeat track and a short caption, like \"Practised this for three weeks.\"",
+    "Make the business version if you sell sports gear, run a team or coach kids."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the fingertip bonk",
+      "text": "Vertical 9:16 video, about 12 seconds, one continuous shot, from my photo. A sunny car park in front of a tall green hedge and a beige brick wall. I stand facing the camera, one arm out to the side, proudly spinning a white soccer ball on one fingertip. From the left, a friend dribbles a second ball and pops it up into the air behind me. It slows down and floats right next to my spinning ball. My mouth drops open. The ball drops gently onto the top of my head with a soft bonk. I bend over laughing, holding my head, while my friend laughs behind one hand. Keep my face the same as my photo. Playful, harmless, no injury."
+    },
+    {
+      "label": "Variation: two friends, both in the shot",
+      "text": "Vertical 9:16 video, about 12 seconds, one shot, using the two photos I've shared. A school field on a bright fall day. The first friend spins a ball on one finger and grins at the camera. The second friend sneaks up and juggles a ball twice, then pops it high. Slow motion as it hangs in the air beside the spinning ball. Both friends look up. The ball taps the first friend lightly on the head and bounces away. Both burst out laughing and high-five. Keep both faces the same as the photos. Light, silly, friendly."
+    },
+    {
+      "label": "Variation: winter edition",
+      "text": "Vertical 9:16 video, about 10 seconds, one shot, from my photo. A snowy park with a frozen pond behind. I wear a toque and puffy jacket and spin a red ball on one mitten-covered finger, looking very proud. A snowball arcs in from the side, floats in slow motion next to the spinning ball, then lands softly on my toque with a puff of snow. I freeze, then laugh and brush it off. Keep my face the same as my photo. Fun, gentle, no injury."
+    },
+    {
+      "label": "Variation for a small business: the coach's blooper",
+      "text": "Vertical 9:16 video, about 10 seconds, one shot, from my photo. An indoor sports field with clean turf. I wear a plain team jacket and a whistle and spin a ball on one finger, smiling at the camera like a pro. A young player off-screen pops a second ball up. It floats in slow motion, then taps me gently on the head. I laugh, point at the player and give a thumbs-up. Keep my face the same. Warm, funny, no logos or text."
+    }
+  ],
+  "tips": [
+    "Ask for 'one continuous shot' so the gag plays out in one go, like the original.",
+    "Write 'soft bonk' and 'no injury' to keep the hit light and funny.",
+    "If the ball won't stay on your finger, say 'the ball spins steadily, balanced on the tip of my index finger'.",
+    "Only use photos of people who have agreed to be in it."
+  ],
+  "tags": [
+    "sports",
+    "comedy",
+    "friends",
+    "image-to-video",
+    "business"
+  ]
+}
