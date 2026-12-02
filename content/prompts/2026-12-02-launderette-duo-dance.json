@@ -1,0 +1,40 @@
+{
+  "slug": "launderette-duo-dance",
+  "title": "Launderette duo dance: you and a friend by the washers, small moves, one big dip",
+  "published": "2026-12-02T06:41:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "Two photos, one smooth dance: you and a friend stand still by the washing machines, then hit small hand moves, shoulder bounces and a low dip together.",
+  "why": "Remake the Trend reports 52 creators posting AI versions of the \"Liberian Girl Dance\" on TikTok in the seven days to November 30, 2026, with photo templates starting November 25. It says the trend is still growing. The dance is set to a soft instrumental, and the AI version puts two friends in a bright launderette.",
+  "steps": [
+    "Pick two clear, full-body photos: one of you and one of a friend. Get their OK first.",
+    "Use the main prompt in an image-to-video tool that takes two people. Vertical 9:16, about 10 seconds.",
+    "If the two of you move out of sync, ask for \"the same moves at the same time\" and fewer steps.",
+    "Add a soft, smooth instrumental in the app and post it with a caption like \"Laundry day hits different.\""
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the launderette dance",
+      "text": "Vertical 9:16 video, about 10 seconds, using the two photos I've shared. A bright, clean launderette with a row of front-loading washing machines behind us. My friend and I stand side by side, still and calm. Then we start on the beat together: small, smooth hand rolls, a few easy shoulder bounces, both hands come up in front of our faces, then we dip low at the same time. We rise back up laughing and give a loose arm wave. Keep both faces exactly like the photos. Same moves at the same time, smooth and relaxed, one shot, no text."
+    },
+    {
+      "label": "Variation: winter laundry day",
+      "text": "Vertical 9:16 video, about 10 seconds, using the two photos I've shared. A cosy corner launderette at night, snow falling outside the big front window, warm lights inside. We're in toques and big sweaters with a laundry basket at our feet. We do the same smooth routine side by side: hand rolls, shoulder bounces, hands up over our faces, a low dip, then we come up laughing. Keep both faces the same as the photos. Soft, cosy and fun."
+    },
+    {
+      "label": "Variation: solo with a dancing laundry basket",
+      "text": "Vertical 9:16 video, about 8 seconds, using my photo. A bright launderette with washing machines spinning. I stand next to a laundry basket. I do small, smooth hand moves and shoulder bounces, then dip low with my hands in front of my face. A sock pops out of the basket and bounces along with me. I come back up laughing. Keep my face the same as my photo. Light and playful, one shot."
+    },
+    {
+      "label": "Variation for a small business: our team on laundry day",
+      "text": "Vertical 9:16 video, about 10 seconds, using the two photos I've shared. A tidy back room of a small shop with a washer, folded towels and aprons on hooks, no logos. Two of us in matching aprons do the same smooth routine side by side: hand rolls, shoulder bounces, a low dip together, then we stand up and hold up a neat stack of clean towels to the camera. Keep both faces the same as the photos. Friendly and upbeat. Leave space at the top for my own text."
+    }
+  ],
+  "tips": [
+    "The charm is how small the moves are. Ask for \"smooth and relaxed\", not big or fast.",
+    "Say \"same moves at the same time\" so the two of you stay in sync.",
+    "Full-body photos help the AI get the dip right.",
+    "Use only photos of you and a friend who has said yes to being in it."
+  ],
+  "tags": ["video", "dance", "friends", "business"]
+}

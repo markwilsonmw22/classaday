@@ -1,0 +1,40 @@
+{
+  "slug": "kung-fu-roast-turkey",
+  "title": "Kung fu turkey: you go to carve the roast, and it jumps up and shows off its moves",
+  "published": "2026-12-02T06:40:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "A silly dinner-table clip from one photo: you lift the carving knife, the roast turkey leaps off the platter and does kung fu until you back away.",
+  "why": "Remake the Trend lists \"Kung Fu Turkey\" as hot, with 77 creators posting AI versions on TikTok in the seven days to November 30, 2026, and an early version posted November 23. It started around US Thanksgiving, so this pack adds a holiday dinner twist for Christmas and winter feasts.",
+  "steps": [
+    "Pick one clear, waist-up photo of yourself. A friend or your pet can join if they've said yes.",
+    "Paste the main prompt into an image-to-video tool. Vertical 9:16, about 10 seconds.",
+    "If the moves get messy, ask for fewer: one jump, two kicks, one pose.",
+    "Add a fast, funny track in the app and post it with a caption like \"Dinner had other plans.\""
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the turkey fights back",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo. A cosy dining room with a long table, candles and a golden roast turkey on a platter. I stand at the head of the table and lift a carving fork with a proud smile. Suddenly the roast turkey springs up off the platter, lands on the table in a kung fu stance and does a quick flurry of cartoon kicks and wing chops in the air. I lean back with wide eyes and hold my hands up. The turkey finishes with a calm bow and a cool pose. Keep my face the same as my photo. Slapstick and playful, nobody gets hurt, one shot, no text."
+    },
+    {
+      "label": "Variation: Christmas dinner with a friend",
+      "text": "Vertical 9:16 video, about 10 seconds, using the two photos I've shared. A festive dining table with a lit Christmas tree, string lights and paper crowns. My friend and I both reach for the roast turkey at the same time. It leaps up, spins in mid-air and lands in a martial arts pose between us, then shows off a few fast kicks. We both freeze, look at each other, then slowly sit back down and pass the potatoes instead. Keep both faces the same as the photos. Funny, cosy, cartoonish, no one gets hit."
+    },
+    {
+      "label": "Variation: your pet versus the turkey",
+      "text": "Vertical 9:16 video, about 8 seconds, using a photo of my pet. A kitchen counter with a roast turkey on a tray. My pet creeps up and sniffs it. The turkey hops up and does a quick kung fu move in the air. My pet jumps back, then copies the same pose. They both bow to each other. Keep my pet's fur, markings and face exactly like the photo. Playful and cute, one shot."
+    },
+    {
+      "label": "Variation for a small business: holiday dinner orders",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo. A bright, tidy restaurant kitchen with no logos. I'm in an apron, about to slice a roast turkey on the pass. The turkey springs up, does a quick kung fu routine and lands in a pose on a stack of takeout boxes. I laugh, point at the camera and give a thumbs up. Keep my face the same as my photo. Warm, cheerful and fun. Leave clear space at the top for my own text about holiday dinner orders."
+    }
+  ],
+  "tips": [
+    "Say \"nobody gets hurt\" and \"cartoonish\". The joke is the turkey showing off, not a real fight.",
+    "Keep the moves short. Ten seconds is enough for one jump, a few kicks and a bow.",
+    "Ask for the turkey to look like a real golden roast so the surprise lands.",
+    "Use only your own photo, or friends and pets whose owners have said yes."
+  ],
+  "tags": ["video", "funny", "christmas", "food", "business"]
+}
