@@ -1,0 +1,40 @@
+{
+  "slug": "my-kind-of-christmas-tree",
+  "title": "My kind of Christmas tree: your favourite things hung as ornaments",
+  "published": "2026-12-03T00:42:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Upload photos of the things you love most and AI hangs them on a festive tree graphic as cut-out ornaments, ready for your story or feed.",
+  "why": "New Engen's Instagram trends list, updated December 1, 2026, includes \"My Kind of Christmas Tree\": a tree graphic decorated with cut-out photos of favourite products instead of ornaments, usually six to ten of them. AI image tools can build the whole graphic from your own photos. Our holiday wish list pack makes a flat board; this one is shaped like a tree.",
+  "steps": [
+    "Take or gather 6 to 10 clear photos of your favourite things: snacks, books, mugs, plants, gadgets. Plain backgrounds help.",
+    "Upload them all to one chat with your image tool and paste the main prompt.",
+    "Check every item looks like your real photo. If one changes, ask the tool to fix just that item.",
+    "Post it as a story or a feed post with a caption like \"This is my kind of Christmas tree\"."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: favourite things tree",
+      "text": "Use the photos I uploaded. Cut out each item cleanly from its background and keep it exactly as it looks in my photo: same shape, colours and details. Make a vertical 4:5 holiday graphic with a simple, flat, bright green Christmas tree in the middle on a soft cream background. Hang each item on the tree like an ornament, with a thin gold string and a small gold cap on top. Spread them evenly from top to bottom, bigger items near the base. Add a gold star on top, a few small white snowflakes in the background and a soft shadow under each item. At the top, write \"My kind of Christmas tree\" in a clean, rounded font. No other text, no logos added."
+    },
+    {
+      "label": "Variation: my 2026 in ornaments",
+      "text": "Use the photos I uploaded. Turn each photo into a round glass ornament with the photo showing inside it, like a little snow globe ball, keeping the photo's people and places exactly the same. Hang them with thin red ribbons on a tall, dark green pine tree with warm white lights, in a cosy living room at night. Vertical 4:5. At the top, write \"My 2026, one ornament at a time\" in a simple serif font. No other text, no logos."
+    },
+    {
+      "label": "Variation: my pet's kind of tree",
+      "text": "Use the photos I uploaded of my pet's favourite things: toys, treats, a bed, a ball. Cut each one out and keep it exactly as it looks. Hang them as ornaments on a cheerful flat-style Christmas tree on a pale blue background. Put my pet from the last photo sitting under the tree, looking up at it, with their face and markings exactly the same. Vertical 4:5. Write \"[Pet's name]'s kind of Christmas tree\" at the top in a playful rounded font. No logos."
+    },
+    {
+      "label": "Variation for a small business: the shop tree",
+      "text": "Use the product photos I uploaded. Cut out each product cleanly and keep it exactly as in my photos: same shape, colours, packaging and labels. Hang them as ornaments on a flat, modern Christmas tree in [your brand colour] on a soft off-white background, with thin gold strings and a star on top. Leave clear space at the bottom. At the top, write \"Our kind of Christmas tree\". At the bottom, write \"[Your shop name]\" in small, clean letters. No other text, no prices, no extra logos."
+    }
+  ],
+  "tips": [
+    "Gemini and ChatGPT can both take several photos at once. If a tool drops items, try 6 photos first, then add more.",
+    "Ask the tool to \"keep each item exactly as in my photo\". Otherwise it may redraw your things as generic versions.",
+    "Use only your own photos, not pictures copied from other shops or websites.",
+    "Shops: show only products you really sell, and keep colours true so the post matches what people get."
+  ],
+  "tags": ["christmas", "holiday", "favourites", "graphic", "business"]
+}

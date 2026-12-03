@@ -1,0 +1,40 @@
+{
+  "slug": "eyes-profile-lips-triptych",
+  "title": "Eyes, profile, lips: your three-panel close-up in green cinema light",
+  "published": "2026-12-03T00:42:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "One selfie becomes a tall three-panel collage: a close-up of your eyes, your side profile, then your lips, all lit in moody green film light.",
+  "why": "Virlo's TikTok trend tracker, updated December 2, 2026, lists a three-panel face collage as a fresh format: 145 creators posting it in the last seven days, all new this week, first seen November 6. Creators use an AI template to turn one portrait into a vertical collage of an eye close-up, a side profile and the lips, with green cinematic lighting.",
+  "steps": [
+    "Pick a sharp, well-lit photo of your face. Front-on or slightly turned works best.",
+    "Paste the main prompt into your image tool with your photo.",
+    "Check all three panels still look like you, especially the eyes and nose line. Try again if one panel drifts.",
+    "Post it as one tall image, or crop the panels into a three-slide carousel. Say it's made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: green cinema triptych",
+      "text": "Use the person in this photo. Keep their face, skin tone, eye colour, nose, lips and features exactly the same in every panel. Make one vertical 9:16 image split into three equal horizontal panels stacked on top of each other, with thin black gaps between them. Top panel: an extreme close-up of their eyes, looking straight into the lens. Middle panel: a clean side profile of their face, facing left, from forehead to chin. Bottom panel: an extreme close-up of their lips, slightly parted, calm expression. Light every panel the same way: deep green shadows, soft green-tinted key light from one side, a faint warm edge light, like a still from a moody night film. Fine film grain, shallow depth of field, real skin texture. No text, no logos."
+    },
+    {
+      "label": "Variation: holiday red glow",
+      "text": "Use the person in this photo and keep their features exactly the same in every panel. Make one vertical 9:16 image in three stacked panels with thin black gaps. Top: close-up of their eyes, with small out-of-focus warm lights reflected in them. Middle: their side profile against a dark background with blurred red and gold lights. Bottom: close-up of their lips with a soft smile. Lighting: deep red shadows and a warm amber key light, like a winter night by a window. Light film grain. No text, no logos."
+    },
+    {
+      "label": "Variation: black and white with one green note",
+      "text": "Use the person in this photo and keep their features exactly the same. One vertical 9:16 image in three stacked panels with thin white gaps: eyes close-up on top, side profile in the middle, lips close-up at the bottom. Make all three panels high-contrast black and white, with deep shadows and one hard side light. Keep only the irises a soft green. Fine grain, sharp detail, calm expression. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the makeup artist's look card",
+      "text": "Use the person in this photo, who agreed to be shown. Keep their face and features exactly the same, and keep the makeup in the photo as it is. One vertical 9:16 image in three stacked panels with thin black gaps: top, a close-up of the eye makeup; middle, a side profile showing the cheek and brow; bottom, a close-up of the lip colour. Soft green-tinted cinematic light with a clean warm highlight so the colours still read true. Real skin texture, no smoothing. No text, no logos."
+    }
+  ],
+  "tips": [
+    "Write \"keep features exactly the same in every panel\". Without it, the profile panel often looks like a different person.",
+    "If the panels come out uneven, ask for \"three equal panels, same width, same height\".",
+    "The green light can change your skin colour a lot. Add \"natural skin tone under the green light\" if it looks off.",
+    "Makeup artists: only use photos of clients who said yes, and label it as an AI edit, not as untouched work."
+  ],
+  "tags": ["selfie", "collage", "portrait", "cinematic", "business"]
+}
