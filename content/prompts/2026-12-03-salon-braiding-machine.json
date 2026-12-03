@@ -1,0 +1,40 @@
+{
+  "slug": "salon-braiding-machine",
+  "title": "Braiding machine: one pass at the salon and your hair is in neat rows",
+  "published": "2026-12-03T06:38:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "You sit in a salon chair, a stylist lowers a chunky made-up machine onto your loose hair, and it glides back leaving neat braids behind it.",
+  "why": "Jump on the Trend added \"Hair Braiding Machine\" on December 1, 2026. It traces it to a TikTok posted September 28 that had 6.6 million views and about 110,000 likes when it checked on December 1, and says the clip spread as a one-photo AI template in late November. A stylist lowers a grey machine with teeth and spools onto a client's loose hair, and rows of braids appear as it slides back.",
+  "steps": [
+    "Pick a clear photo of yourself with your hair loose and your face in view.",
+    "Upload it to an image-to-video tool with the main prompt. Set vertical 9:16, about 10 seconds.",
+    "If your hair changes colour or length, add \"keep my hair colour and length the same\" and try again.",
+    "Keep it nearly silent or add a soft whirring sound, and caption it like \"The salon of the future\"."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the braiding machine",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo as the person in the chair. I sit in a bright, modern salon chair with my hair loose and parted in the middle. A stylist in a black tank top, seen only from the shoulders down, lowers a chunky grey machine onto the top of my head. It has small teeth underneath and little thread spools on top. The machine slowly glides from my forehead to the back of my head, and neat straight-back braids appear in rows behind it. Quick cuts: from above, from the side, from behind, then the finished braids hanging down my back as I turn and smile. Keep my face, hair colour and length the same. Calm, almost silent, playful. No text, no logos."
+    },
+    {
+      "label": "Variation: festive braids",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo as the person in the chair. Same salon and chunky grey braiding machine. As it glides back over my head, it leaves neat braids with tiny gold beads and a thin red ribbon woven in. Small twinkling lights in the salon mirror. I turn my head side to side to show them off and grin at the camera. Keep my face and hair colour the same. Festive, playful, no text."
+    },
+    {
+      "label": "Variation: the machine tries on my pet",
+      "text": "Vertical 9:16 video, about 8 seconds, using my pet's photo. My pet sits in a tiny salon chair with a towel around its neck. A stylist lowers a small grey braiding machine onto my pet's head. The machine glides back, and my pet's fur pops up into one tiny, neat braid on top. My pet looks at the mirror, unimpressed. Keep my pet's face, fur and markings the same. Funny, gentle, no text."
+    },
+    {
+      "label": "Variation for a small business: a salon joke post",
+      "text": "Vertical 9:16 video, about 10 seconds. Inside a bright, tidy salon. A stylist, seen from the shoulders down, holds up a chunky grey braiding machine with spools on top, looks at it, then sets it down on the counter and picks up a comb instead. Cut to the stylist's hands braiding a client's hair by hand, close up and careful, then the finished braids. Warm light, friendly feeling. No faces, no text, no logos."
+    }
+  ],
+  "tips": [
+    "The machine is made up. It's a joke about the future, so don't caption it as a real product.",
+    "Salons: the hand-braiding version is a fun way to show real skill. Use footage of your own work for the last shot if you can.",
+    "Say \"keep my hair colour and length the same\". Some tools change your hair before the machine even starts.",
+    "Use only your own photo, or someone who has said yes."
+  ],
+  "tags": ["video", "image-to-video", "hair", "funny", "business"]
+}

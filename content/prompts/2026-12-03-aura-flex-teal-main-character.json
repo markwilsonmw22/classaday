@@ -1,0 +1,40 @@
+{
+  "slug": "aura-flex-teal-main-character",
+  "title": "Aura flex: six quick shots, all grey except your outfit",
+  "published": "2026-12-03T06:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway", "ChatGPT", "Gemini"],
+  "summary": "A five-second main-character edit: you by a fence, on a sofa, at a desk and on a staircase, graded almost black and white so only your outfit keeps its colour.",
+  "why": "Jump on the Trend added \"Aura Flex\" on December 1, 2026. The earliest copy it found was a TikTok posted November 28, and one version from November 29 had about 120,600 views and 11,600 likes when it checked on December 1. The AI clip is six quick shots of one person in a teal outfit, graded nearly black and white with only the outfit in colour.",
+  "steps": [
+    "Pick one clear photo of yourself, full body or waist up, in an outfit with one strong colour.",
+    "Use the first prompt in ChatGPT or Gemini to make a moody, almost grey still of you where only your outfit keeps its colour.",
+    "Upload that still to an image-to-video tool with the video prompt. Set vertical 9:16, about 5 to 8 seconds. If your tool can't cut between shots, make each shot as its own short clip and join them in your editor.",
+    "Add a slow, confident beat and keep the caption short, like \"Aura check\"."
+  ],
+  "prompts": [
+    {
+      "label": "Step 1 image: colour-pop still",
+      "text": "Using my photo, make a vertical 9:16 cinematic still of me walking past a white wooden ranch fence, with a dark jacket slung over one shoulder. Grade the whole image almost black and white, soft and moody, but keep my outfit in its real, rich colour so it is the only colour in the frame. Shallow depth of field, soft daylight, film grain. Keep my face, hair and body exactly the same as in my photo. No text, no logos."
+    },
+    {
+      "label": "Step 2 video: the six-shot flex",
+      "text": "Vertical 9:16 video, about 6 seconds, using my image as the first frame. Six quick cuts, about one second each: 1) I walk past the white fence with the jacket over my shoulder. 2) Close-up as I glance down. 3) Side profile as I turn my head. 4) I lean back on a brown leather sofa in front of a brick wall with bookshelves. 5) At a desk in a dark blazer, I give a small smirk. 6) At the foot of a curved staircase, one hand on my hip, the other arm stretched out. Everything is graded almost black and white except my outfit, which stays in its real colour. Calm, confident, cinematic. Keep my face the same in every shot. No text."
+    },
+    {
+      "label": "Variation: winter aura",
+      "text": "Vertical 9:16 video, about 6 seconds, using my image as the first frame. Six quick cuts: I walk down a snowy street with my scarf blowing, a close-up as snow lands on my lashes, a side profile under a street lamp, I lean on a wooden railing, I sip from a mug by a frosted window, and I stop on stone steps with one hand in my pocket and look back at the camera. Graded almost black and white, except my coat, which keeps its real colour. Soft snowfall, slow and confident. Keep my face the same. No text."
+    },
+    {
+      "label": "Variation for a small business: product aura",
+      "text": "Vertical 9:16 video, about 6 seconds, using my product photo as the first frame. Six quick cuts: the product on a wooden fence post in soft daylight, a close-up of its texture, a slow turn showing its side, the product on a leather sofa arm, on a desk beside a notebook, and finally on the bottom step of a curved staircase. Grade everything almost black and white except the product, which keeps its real colours exactly. Calm, premium feeling. Keep the product's shape, colours and label exactly the same. No text, no extra logos."
+    }
+  ],
+  "tips": [
+    "Wear one bold colour. Teal, red or yellow pops best against the grey.",
+    "Say \"the only colour in the frame\" in your prompt. Otherwise the tool may leave the background in colour too.",
+    "Many tools make one shot at a time. Six short clips joined in your editor look just as good.",
+    "Use only your own photo, or a friend who has said yes."
+  ],
+  "tags": ["video", "image-to-video", "cinematic", "colour-pop", "business"]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "pet-leads-kitten-parade",
+  "title": "Kitten parade: your pet walks upright to the camera, and a line of kittens follows",
+  "published": "2026-12-03T06:39:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway", "ChatGPT", "Gemini"],
+  "summary": "On a quiet road at night, your pet strolls up to a low camera on its back legs, and a parade of fluffy kittens marches past behind them.",
+  "why": "Jump on the Trend added \"Kitten Parade\" on December 1, 2026, with your pet in the lead. It traces it to a TikTok posted November 5 that had 1.5 million views and 185,000 likes when it checked on December 2. In one low, 12-second take, a fluffy kitten walks upright toward the camera, and a line of kittens follows it past the lens to a fast dance track.",
+  "steps": [
+    "Pick one clear photo of your pet, face and body in view.",
+    "Use the first prompt in ChatGPT or Gemini to place your pet at the front of a line of kittens on a night road.",
+    "Upload that image to an image-to-video tool with the video prompt. Set vertical 9:16, about 10 to 12 seconds.",
+    "Add a fast, bouncy dance track and a caption like \"Who let the parade out?\""
+  ],
+  "prompts": [
+    {
+      "label": "Step 1 image: pet at the front of the line",
+      "text": "Using the photo of my pet, make a vertical 9:16 image from a very low camera on a quiet road at night, with a plain concrete wall along one side and soft street lamp light. My pet stands up on its back legs at the front, front paws held up near its chin, looking at the camera. Behind my pet is a long line of fluffy kittens, cream, grey and ginger, also standing on their back legs, waiting their turn. Keep my pet's face, fur colour and markings exactly the same. No text, no logos."
+    },
+    {
+      "label": "Step 2 video: the parade",
+      "text": "Vertical 9:16 video, about 12 seconds, one continuous shot, using my image as the first frame. The camera stays low and still. My pet walks upright straight toward the camera with little bouncy steps, front paws at its chin, and passes the lens. The kittens follow one by one, each with its own little strut, one wearing tiny round glasses. When the road is empty, one small white kitten pops right up to the lens and licks its nose. Cute, playful, smooth motion. Keep my pet's look the same. No text."
+    },
+    {
+      "label": "Variation: holiday parade",
+      "text": "Vertical 9:16 video, about 12 seconds, one continuous low shot, using my image as the first frame. A snowy sidewalk at night with strings of warm lights on a fence. My pet leads the parade on its back legs wearing a small red scarf. Behind come kittens in tiny knit hats, one carrying a little candy cane. They march past the camera one by one. At the end, the last kitten stops, sneezes at a snowflake, and hurries after the others. Cosy, festive, no text."
+    },
+    {
+      "label": "Variation for a small business: the shop parade",
+      "text": "Vertical 9:16 video, about 12 seconds, one continuous low shot. Inside a tidy shop after closing, warm lights on. A fluffy kitten walks upright toward the camera carrying a small paper bag in our shop colours. A line of kittens follows, each carrying one tiny item: a candle, a mug, a wrapped gift, a plant. They march past the lens one by one toward the door. Cute and cheerful. Leave room at the top for our own text. No logos."
+    }
+  ],
+  "tips": [
+    "A low camera is what makes it work. Say \"very low camera, at kitten height\" in the prompt.",
+    "Dogs, rabbits and other pets work too. Swap \"kittens\" for puppies or bunnies to match your pet.",
+    "Making the first image keeps your pet's face right in the video. Fix the still before you animate it.",
+    "This is AI only. Never make a real pet stand or walk on its back legs."
+  ],
+  "tags": ["pets", "video", "image-to-video", "cute", "business"]
+}
