@@ -1,0 +1,40 @@
+{
+  "slug": "gemini-live-holiday-helper",
+  "title": "Talk me through it: Gemini Live as your holiday helper on camera",
+  "published": "2026-12-03T12:40:00Z",
+  "kind": "voice",
+  "tools": ["Gemini", "Google Translate"],
+  "summary": "Point your phone at the wrapping, the tree or the recipe and talk to Gemini Live out loud. It sees what you see and answers as you go.",
+  "why": "Google announced Gemini 4 Live on December 2, 2026. The Decoder reports it is in the Gemini app now and starts replying in about 0.39 seconds, over three times faster than before. Google also described a mode that speaks up when your camera view changes, though reports don't confirm it's in the app yet. Google also released Gemini 4 Live Translate the same day, rolling out worldwide in the Google Translate app for more than 70 languages.",
+  "steps": [
+    "Open the Gemini app and tap the Live button. Turn on the camera, or share your screen if you're working on your phone.",
+    "Prop your phone up so it can see your hands and the table. Good light helps it see small things.",
+    "Say one of the prompts below out loud, in your own words. Talk to it like a friend in the room, and interrupt when you need to.",
+    "For a call with family who speak another language, open Google Translate instead, start a live conversation and put in headphones."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: wrapping coach",
+      "text": "I'm wrapping an awkward gift and I'm going to show it to you now. Look at the shape and the paper I have. Tell me how big to cut the paper, then walk me through it one fold at a time. Wait for me to finish each step before you give me the next one. If you see a gap or a crooked edge, tell me right away."
+    },
+    {
+      "label": "Variation: tree and table check",
+      "text": "I'm going to slowly walk my camera around my Christmas tree. Tell me where the lights look thin or bunched up, and which ornaments to move so the colours are spread out. Keep it short, one fix at a time. Then I'll show you my table and you can tell me if the centrepiece is too tall to see over."
+    },
+    {
+      "label": "Variation: cook along with grandma's recipe",
+      "text": "I'm holding up my grandma's handwritten recipe card. Read it back to me so I know you have it right, and point out anything that's hard to read. Then cook with me: give me one step at a time, and when I show you the pan or the dough, tell me if it looks ready. Use cups and spoons, not grams."
+    },
+    {
+      "label": "Variation for a small business: window display walk-through",
+      "text": "I run a small shop and I'm showing you my front window display. Look at it the way someone walking past on the sidewalk would. Tell me the first thing your eye goes to, what feels cluttered, and two small changes I could make in ten minutes to make the holiday items stand out. Be honest and keep it quick."
+    }
+  ],
+  "tips": [
+    "Ask for one step at a time and say \"wait for me\". It keeps the chat from racing ahead of your hands.",
+    "Check anything that matters, like cooking times or food safety, against the recipe or the package. Gemini can be wrong about what it sees.",
+    "Live Translate works best with headphones on, so your phone doesn't pick up its own voice.",
+    "Don't point the camera at other people's faces, screens or mail without asking first."
+  ],
+  "tags": ["gemini", "voice", "holiday", "how-to", "business"]
+}
