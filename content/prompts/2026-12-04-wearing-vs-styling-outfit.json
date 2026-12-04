@@ -1,0 +1,40 @@
+{
+  "slug": "wearing-vs-styling-outfit",
+  "title": "\"Wearing vs styling\": one plain outfit, then the fully styled version",
+  "published": "2026-12-04T00:37:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Show your basic outfit as \"Wearing\", then cut on the beat to the same outfit with layers and accessories as \"Styling\". AI helps you plan the styled look.",
+  "why": "Virlo's TikTok trend tracker, checked on December 3, 2026, lists \"Wearing vs Styling\" as a fresh outfit format: 118 creators posted it in the past week, up from 43 the week before, and the videos it scanned had about 550 million views. You show a basic outfit with the text \"Wearing vs\", then cut on the beat to the same outfit fully accessorized, labelled \"Styling\".",
+  "steps": [
+    "Take a full-length photo of your plain outfit against a simple wall, in good light. Then lay out the extra pieces you own: scarves, belts, jackets, jewellery, hats, bags.",
+    "Upload the outfit photo and a photo of your extra pieces, and use the main prompt. Ask for a preview image if you want to see the look first.",
+    "Film yourself in the plain outfit with \"Wearing vs\" on screen. Put on the styled pieces and film again from the same spot with \"Styling\" on screen.",
+    "Cut between the two clips on the beat of the trending sound."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: style it from my own closet",
+      "text": "The first photo is my plain outfit. The second photo shows extra pieces I already own. Style this outfit for a winter day out using only pieces from the second photo. Pick 3 to 5 pieces and tell me how to wear each one: tucked or untucked, how to tie the scarf, where the belt goes, which jewellery. Explain in one line why it works. Then make a full-length preview image of me in the styled outfit, keeping my face, body and the original outfit the same."
+    },
+    {
+      "label": "Variation: three levels of styling",
+      "text": "Here is my plain outfit. Show me three ways to style it, from easy to bold. Level 1: one added piece. Level 2: three pieces. Level 3: fully layered for a night out in the cold. List the pieces for each level, using common items most people own. Keep it practical for a Canadian winter: warm, but still looks styled."
+    },
+    {
+      "label": "Variation: flat lay before and after",
+      "text": "Make two images side by side, vertical 9:16 each. Left: a flat lay on a light wooden floor of a plain white tee, straight-leg blue jeans and white sneakers, labelled \"Wearing\". Right: the same three pieces with a camel wool coat, a chunky knit scarf, a brown belt, small gold hoop earrings and a leather crossbody bag added, labelled \"Styling\". Soft daylight from a window, clean and simple. No logos or brand names on anything."
+    },
+    {
+      "label": "Variation for a small business: boutique styling post",
+      "text": "I run a small clothing shop. Here is a photo of one basic piece we sell. Suggest two styled looks built around it, using other kinds of items a small boutique would carry: layers, scarves, belts, jewellery, bags. For each look, list the pieces and write a short \"Wearing vs Styling\" caption under 20 words. Keep it friendly and honest, with no price claims or fake urgency."
+    }
+  ],
+  "tips": [
+    "Film both clips from the same spot with the same light, so the change is the only thing that moves.",
+    "Style with clothes you really own. If you use an AI preview image, use it to plan, not as the final video.",
+    "Ask the AI to stick to pieces in your photo, or it may suggest things you'd have to buy.",
+    "Keep the first look truly plain. The bigger the jump, the better the cut lands."
+  ],
+  "tags": ["fashion", "outfits", "styling", "before-after", "business"]
+}

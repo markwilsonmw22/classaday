@@ -1,0 +1,40 @@
+{
+  "slug": "genie-four-wishes-glow-up",
+  "title": "\"You have 4 wishes\": the genie glow-up montage, Wish 1 to Wish 4",
+  "published": "2026-12-04T00:37:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "CapCut"],
+  "summary": "A magic lamp says you have four wishes. On the beat, your real glow-up photos appear, labelled Wish 1 to Wish 4. AI makes the lamp intro card.",
+  "why": "Virlo's TikTok trend tracker, checked on December 3, 2026, lists \"Genie you have 4 wishes glow up\" as a fresh trend: 146 creators posted it in the past week, up from 2 the week before, with about 58 million views across the videos it scanned. The format opens on a genie line, \"You have 4 wishes\", then cuts on the beat to glow-up photos labelled Wish 1 to Wish 4.",
+  "steps": [
+    "Pick four real photos that show your change over time: a new haircut, a skill, a fitness goal, a style. Put them in order from oldest to newest.",
+    "Use the main prompt to make a magic lamp intro card. Upload a photo of yourself if you want to appear in it.",
+    "In CapCut or your app's editor, put the intro card first with the text \"You have 4 wishes\", then cut to each photo on the beat. Label them Wish 1, Wish 2, Wish 3, Wish 4.",
+    "Use the trending sound from the app's sound library, and keep the whole clip under 15 seconds."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: magic lamp intro card",
+      "text": "Make a vertical 9:16 image. A small, old brass oil lamp sits on a dark wooden table. Thin swirls of glowing violet and gold smoke rise from the spout and curl into the words \"You have 4 wishes\" in a soft, hand-lettered style. Warm candlelight from the side, deep shadows, a few floating sparkles. Leave the bottom third fairly plain so text fits there. No characters, no faces, no logos."
+    },
+    {
+      "label": "Variation: you holding the lamp",
+      "text": "Use my uploaded photo. Keep my face, hair and skin tone exactly as they are. Show me holding a small brass oil lamp in both hands, looking surprised as glowing gold and violet smoke rises out of it and spells \"You have 4 wishes\" above my head. Dim room, warm lamp light on my face, a few sparkles. Vertical 9:16. Keep it realistic, not cartoon."
+    },
+    {
+      "label": "Variation: pick and caption my four wishes",
+      "text": "I'm making a \"You have 4 wishes\" glow-up video for TikTok. Here are the changes I could show: [list 5 to 8 changes, with roughly when each photo was taken]. Pick the four that tell the clearest story from start to finish and put them in order. For each one, write a short label under 5 words to go after \"Wish 1\", \"Wish 2\" and so on. Keep it light and a bit funny. Then suggest one short caption for the post."
+    },
+    {
+      "label": "Variation for a small business: four wishes for the shop",
+      "text": "I run a small business and want to do the \"You have 4 wishes\" trend with real photos of how we've grown. Here are moments I have photos of: [for example: first market table, first shop sign, new kitchen, team photo]. Put four of them in order and write a short label for each, under 5 words, after \"Wish 1\" to \"Wish 4\". End with a one-line thank-you to our customers. Keep it warm and honest, with no sales claims."
+    }
+  ],
+  "tips": [
+    "Use real photos for the four wishes. Only the lamp intro card is made with AI, so the glow-up stays honest.",
+    "Make the last wish the biggest change, or a funny twist, so people watch to the end.",
+    "Line up each cut with a beat. Tap along to the sound once before you start editing.",
+    "Only include other people's photos if they have agreed to be in your video."
+  ],
+  "tags": ["glow-up", "montage", "tiktok", "image", "business"]
+}
