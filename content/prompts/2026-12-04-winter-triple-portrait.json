@@ -1,0 +1,40 @@
+{
+  "slug": "winter-triple-portrait",
+  "title": "Winter triple portrait: you in the sky, in the snow, and walking home",
+  "published": "2026-12-04T06:38:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Runway"],
+  "summary": "One selfie becomes a snowy poster with three of you: a glowing face in the sky, a close-up holding a snowflake, and a tiny you walking to a lit village.",
+  "why": "A template tracker logged a TikTok template on November 21, 2026 that turns one photo into a snowy three-in-one portrait, with how-to posts the same day and a Spanish-language hashtag for it the next day. It's often called the ice queen or winter triple portrait.",
+  "steps": [
+    "Pick a clear, front-facing photo of yourself in soft light, with your hair visible.",
+    "Paste the main prompt into ChatGPT or Gemini with your photo attached. Ask for a tall 9:16 image.",
+    "If your face changes too much, ask it to keep your face, hair and skin tone exactly as in the photo.",
+    "To make it move, put the finished image into an image-to-video tool with the motion prompt."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: three of me in one winter scene",
+      "text": "Using my photo, make a tall 9:16 winter poster that shows me three times. At the top, my face is huge and soft in the night sky, turned three-quarters, glowing faintly like moonlight. In the middle, me from the waist up in a white coat with a fluffy collar and white gloves, holding a small glowing snowflake just above my open palm. At the bottom, a small version of me seen from behind, walking down a snowy path toward a village with warm lit windows. Deep blue night, gentle snow falling everywhere, silver and pale gold light. Keep my face, hair and skin tone exactly like my photo."
+    },
+    {
+      "label": "Variation: cosy cabin version",
+      "text": "Use the same three-part layout with my photo: my face large and faint in a starry sky, me in the middle in a chunky cream knit sweater and scarf holding a mug with steam curling up, and a small me at the bottom walking toward a log cabin with a glowing window. Soft snowfall, warm amber light against blue snow. Keep my face exactly like my photo."
+    },
+    {
+      "label": "Motion prompt for image-to-video",
+      "text": "Slow push-in from the bottom of the frame to the top. Snow keeps falling. The small figure takes a few steps toward the village, the snowflake in the palm sparkles and turns slowly, and the face in the sky blinks once and softly smiles. Calm, quiet, five seconds."
+    },
+    {
+      "label": "Variation for a small business: winter window poster",
+      "text": "Make a tall 9:16 winter poster for my candle shop using the photo of me. At the top, my face faint in the night sky. In the middle, me in a white coat holding one of our glowing candles in both hands. At the bottom, a small me walking toward a snowy main street with one warmly lit shop window. Leave clear space near the bottom for the words \"Open late all December\". Keep my face exactly like my photo."
+    }
+  ],
+  "tips": [
+    "A plain background in your photo gives cleaner edges on the big sky face.",
+    "If the three versions of you look like different people, ask it to redo only the one that's off.",
+    "Ask for the face in the sky to be faint and see-through, or it can look heavy and cover the stars.",
+    "Only use your own photo, or a friend's with their okay. Don't make one of anyone who hasn't agreed."
+  ],
+  "tags": ["winter", "portrait", "christmas", "image-to-video", "business"]
+}

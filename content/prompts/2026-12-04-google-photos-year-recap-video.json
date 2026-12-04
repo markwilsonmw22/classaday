@@ -1,0 +1,40 @@
+{
+  "slug": "google-photos-year-recap-video",
+  "title": "Describe it, get your year: a beat-synced 2026 recap in Google Photos",
+  "published": "2026-12-04T06:37:00Z",
+  "kind": "video",
+  "tools": ["Google Photos"],
+  "summary": "Type what kind of year-end video you want, let Google Photos pull the clips, then pick a song and let the cuts snap to the beat.",
+  "why": "On December 1, 2026, 9to5Google reported an upgraded Video maker in Google Photos, announced with the December Android Drop. You describe the video you want, it finds matching photos and clips, and smart beat-matching snaps them to your song. Year-recap videos with one clip per month are also on December 2026 TikTok trend lists.",
+  "steps": [
+    "Update Google Photos, then open Video maker. If you can't see it yet, the update may still be reaching your phone.",
+    "Type one of the descriptions below in your own words. Be specific about people, places and months.",
+    "Go through the suggested photos and clips. Untick anything blurry, private or with people who haven't said yes.",
+    "Pick a song, let beat-matching set the cuts, then fix the title and export a vertical version for Reels or TikTok."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: my 2026 in one minute",
+      "text": "Make a short video of my year, from January to December 2026. Pick one or two of the best moments from each month, in order. Favour clips with movement, laughing and big views over screenshots and receipts. Keep it upbeat and about one minute long."
+    },
+    {
+      "label": "Variation: a random day in every month",
+      "text": "Find one ordinary, everyday clip from each month of 2026: coffee in the morning, a walk, cooking, the drive to work. Skip the big events. Put them in order from January to December so it feels like a calm, cosy look back at normal life."
+    },
+    {
+      "label": "Variation: family or pet year",
+      "text": "Make a video of my dog's year in 2026. Use photos and clips where the dog is the main subject: walks, snow, naps, birthdays and the beach. Start with the oldest and end with the newest. Make it feel happy and a little silly."
+    },
+    {
+      "label": "Variation for a small business: our year behind the counter",
+      "text": "Make a year-in-review video for my small bakery for 2026. Use photos and clips of baking, the display case, the shop window in each season, and market days. Leave out photos where customers' faces are clear. Keep it warm and about 45 seconds long."
+    }
+  ],
+  "tips": [
+    "Add a title per month yourself if the auto titles are vague. A plain \"March\" on screen helps people follow along.",
+    "Swap the song and watch the cuts re-sync. A slower song makes the year feel calmer, a faster one makes it feel packed.",
+    "Only post friends, family or customers who have agreed to be in it. Blur or cut anyone who hasn't.",
+    "If a song is from the app's library, check it's allowed where you post, especially for a business account."
+  ],
+  "tags": ["year-in-review", "video", "google-photos", "montage", "business"]
+}
