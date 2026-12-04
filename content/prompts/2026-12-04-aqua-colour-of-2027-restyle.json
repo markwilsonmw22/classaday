@@ -1,0 +1,40 @@
+{
+  "slug": "aqua-colour-of-2027-restyle",
+  "title": "Aqua for 2027: restyle your photo, room or product in the new colour of the year",
+  "published": "2026-12-04T18:38:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "A bright blue-green aqua was just named the colour of 2027. Try it on your outfit, your room or your product in one prompt.",
+  "why": "A major colour forecasting company named a bright, sea-water aqua as its colour of the year for 2027, reported by FashionUnited on December 1, 2026. SocialBee's Instagram trends post, updated December 3, lists it as a trend and suggests aqua mood boards and products that match the shade.",
+  "steps": [
+    "Pick a clear photo: you in an outfit, a corner of your room, or one product on a plain table. If other people are in it, ask them first.",
+    "Paste the main prompt (or a variation) into ChatGPT or Gemini with your photo.",
+    "If the aqua comes out too green or too blue, say so in plain words: \"a bit more blue, like shallow sea water\".",
+    "Post the before and after side by side and say it's made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: your outfit in aqua",
+      "text": "Use this photo of me. Keep my face, hair, pose and body exactly the same. Change my outfit to a fresh look in bright blue-green aqua, the colour of shallow sea water on a sunny day. Mix textures: a soft knit, a light flowing layer, and one shiny accent with a chrome or pearly finish. Put me against a clean white wall with soft daylight. Vertical 4:5. No logos or brand names."
+    },
+    {
+      "label": "Variation: aqua room refresh",
+      "text": "Use this photo of my room. Keep the layout, windows and furniture shapes the same. Restyle it around bright blue-green aqua: one aqua accent wall or rug, aqua cushions and a throw, a glass vase with a sea-glass tint, and a few white and sand-coloured pieces to keep it calm. Natural winter daylight. Make it look like a real home, not a showroom. No logos or brand names."
+    },
+    {
+      "label": "Variation: aqua mood board",
+      "text": "Make a square mood board for the colour aqua: a bright blue-green like clear sea water. Nine tiles in a 3 by 3 grid: rippling water, a sea-glass pebble, a soft knit sweater, a glazed ceramic mug, a frosted window, a chrome detail catching light, a summer pool from above, an aqua flower, and a plain colour swatch. Clean white borders between tiles. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: aqua product shot",
+      "text": "Use this photo of my product. Keep the product exactly the same, including its shape, colours and label. Place it on a smooth aqua background, a bright blue-green like shallow sea water, with soft rippling light reflections across the surface and a few drops of water beside it. Clean, bright studio light and a soft shadow. Square format. Then write a short caption under 25 words inviting people to see what's new for 2027."
+    }
+  ],
+  "tips": [
+    "Describe the colour, don't just name it. \"Blue-green like shallow sea water\" works better than \"aqua\" alone.",
+    "Aqua looks best next to white, sand and soft grey. Add one of those so the image doesn't feel flat.",
+    "For a product, always check the label and shape weren't changed before you post.",
+    "Planning a real refresh? Use the room version to test colours before you buy paint."
+  ],
+  "tags": ["colour", "2027", "fashion", "home", "business"]
+}

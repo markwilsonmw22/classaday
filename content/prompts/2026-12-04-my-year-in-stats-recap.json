@@ -1,0 +1,40 @@
+{
+  "slug": "my-year-in-stats-recap",
+  "title": "My year in stats: your own 2026 recap with top fives and funny numbers",
+  "published": "2026-12-04T18:38:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Turn your real 2026 into a bright, swipeable recap: top fives, silly numbers and one big word for the year. AI writes it, you check it.",
+  "why": "SocialBee's Instagram trends post, updated December 3, 2026, lists recap posts styled like a music app's year-end wrap-up as a trend: bright graphics, personal stats and funny rankings about things other than music. It's different from our year montage packs: this one is about numbers and rankings, not photos.",
+  "steps": [
+    "Jot down a few real things from your year: places you went, things you made, your most-used emoji, how many books or walks or coffees.",
+    "Paste the main prompt into ChatGPT, Gemini or Claude, with your notes where it says [my notes].",
+    "Check every number. If you don't know one, take it out or call it a guess.",
+    "Use the slide prompt to make bright cards, or put the text on your own photos in any free design app."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: write my recap",
+      "text": "Help me make a fun year-in-review recap of my 2026 for a 6-slide Instagram carousel. Use only what's in my notes. Don't invent numbers. If a slide needs a number I didn't give, write [?] so I can fill it in. Slides: 1) a cover line, 2) my top 5 of something from my notes, 3) one big number with a funny comment, 4) my 'most-played' habit of the year, 5) a surprise stat, 6) my word for 2026 and one line about 2027. Keep each slide under 20 words. Playful and warm, not braggy. My notes: [my notes]"
+    },
+    {
+      "label": "Variation: make the slide cards",
+      "text": "Make a vertical 4:5 graphic slide for a year-in-review carousel. Bold, playful layout: a bright background in two clashing colours (for example hot pink and lime), big chunky numbers, and wavy shapes around the edges. Text on the slide, spelled exactly: \"[slide text]\". Make the text large, clear and easy to read on a phone. No logos or brand names."
+    },
+    {
+      "label": "Variation: my pet's year",
+      "text": "Write a funny 5-slide year-in-review recap from my pet's point of view. Use only these real facts: [pet's name, what it loves, its habits, any big moments this year]. Include a top 3, one dramatic number (use [?] if I didn't give it), and the pet's 'personality of the year'. Under 20 words per slide."
+    },
+    {
+      "label": "Variation for a small business: our year, in numbers",
+      "text": "Help me write a 6-slide year-in-review carousel for my small business, a [type of business]. Use only the real facts below; don't invent numbers. Write [?] where a number is missing. Slides: a thank-you cover, our top 3 most-loved items or services, one fun number (like coffees poured or orders packed), a favourite moment, a behind-the-scenes stat, and a thank-you to our customers with a hint of what's coming in 2027. Under 20 words per slide. Our facts: [facts]"
+    }
+  ],
+  "tips": [
+    "Small, oddly specific numbers are funnier than big ones. \"14 lost toques\" beats \"lots of hats\".",
+    "Image tools often misspell text. Check every slide, or add the words yourself after.",
+    "Don't name a real app or copy its look. Make the style your own colours.",
+    "For a business, only post numbers you can back up. A fun real number beats a big guess."
+  ],
+  "tags": ["year-in-review", "carousel", "instagram", "pets", "business"]
+}

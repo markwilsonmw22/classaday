@@ -1,0 +1,40 @@
+{
+  "slug": "when-life-gives-you-carousel",
+  "title": "\"When life gives you…\": the swipe carousel that ends with a surprise",
+  "published": "2026-12-04T18:38:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Show the ingredients or parts one slide at a time, then reveal what they make on the last slide. AI plans it and makes matching images.",
+  "why": "SocialBee's Instagram trends post lists \"When life gives you…\" in its November 26, 2026 update: a carousel that builds on the old saying, showing the parts first and saving the surprising result for the last slide. It suggests showing the ingredients or materials behind something you make.",
+  "steps": [
+    "Pick something you make: a recipe, a craft, a holiday gift, an outfit. List its 3 to 6 main parts.",
+    "Use the planning prompt to write the slide captions and pick a fun twist for the end.",
+    "Take real photos of each part, or use the image prompt to make a matching set. Keep the same background and light on every slide.",
+    "Post them in order. The finished thing goes last, so people have to swipe."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: plan the carousel",
+      "text": "Help me plan a 'When life gives you…' Instagram carousel. The finished thing is: [what I made]. Its main parts are: [parts]. Write 5 to 7 slides. Slide 1 starts 'When life gives you…' with the first part. Each middle slide adds one part with a short, playful line under 10 words. The last slide reveals the finished thing with a satisfying payoff line. Keep it warm and a little funny. Then suggest one caption under 20 words."
+    },
+    {
+      "label": "Variation: matching ingredient shots",
+      "text": "Make a square overhead photo of [one ingredient or part, for example a bowl of flour] in the centre of a light wooden table. Soft morning window light from the left, a linen cloth in one corner, a few crumbs or scraps scattered naturally. Lots of empty space at the top for a caption. Realistic, cosy, slightly warm. No text, no logos. Keep this same table, light and angle for every slide in the set."
+    },
+    {
+      "label": "Variation: the holiday version",
+      "text": "Help me write a festive 'When life gives you…' carousel for the holidays. The finished thing is: [for example, a gingerbread house, a wreath, a homemade gift]. Its parts are: [parts]. 5 to 7 slides, under 10 words each, cosy and a little silly, with the big reveal on the last slide. Add one caption under 20 words."
+    },
+    {
+      "label": "Variation for a small business: from parts to product",
+      "text": "Help me write a 'When life gives you…' carousel for my small business, a [type of business]. Our product is [product], made from [real materials or ingredients]. 6 slides: start with the first material, add one per slide with a short line about why we chose it, and reveal the finished product on the last slide with a friendly line. Only use facts I gave you. Under 12 words per slide, plus a caption under 25 words."
+    }
+  ],
+  "tips": [
+    "Same background, same angle, same light on every slide. That's what makes it feel planned.",
+    "Real photos of your real parts work best. Use AI images only to fill a gap, and say so.",
+    "Keep the reveal hidden. Don't show the finished thing as your first slide or cover.",
+    "Short lines land better. One idea per slide."
+  ],
+  "tags": ["carousel", "instagram", "recipe", "crafts", "business"]
+}
