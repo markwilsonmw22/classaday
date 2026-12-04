@@ -1,0 +1,40 @@
+{
+  "slug": "ugly-sweater-day-portrait",
+  "title": "Ugly sweater day: you, your crew or your pet in the loudest knit in town",
+  "published": "2026-12-04T12:38:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Put yourself, your family or your pet in a gloriously over-the-top holiday sweater for Ugly Christmas Sweater Day on Friday, December 18.",
+  "why": "National Ugly Christmas Sweater Day falls on the third Friday of December, which is Friday, December 18, 2026, according to National Today and the National Day Calendar. Lots of offices and schools hold sweater days that week. We didn't find view counts for a specific AI sweater trend this year, so this is a seasonal pack, not a viral one. It's different from our bright sweater portrait pack: this one is about loud, silly holiday knits.",
+  "steps": [
+    "Pick a clear photo of you, your family or your pet, facing the camera. Ask anyone in the photo if they're happy for you to use it.",
+    "Paste the main prompt into ChatGPT or Gemini with your photo. Swap in your own sweater ideas: your hobby, your pet, your town.",
+    "If you want words on the sweater, keep them to one or two short words and check the spelling.",
+    "Post it on the 18th or use it as your work chat photo for the week, and say it's made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the loudest sweater",
+      "text": "Use this photo of me. Make a vertical 4:5 portrait. I'm wearing the most over-the-top holiday sweater ever knitted: chunky red and green wool, a big reindeer on the front with a fluffy pompom nose, rows of snowflakes and zigzags, little bells sewn on the cuffs, and a tiny string of real lights woven through it. I'm standing in front of a decorated tree in a cosy living room, giving a proud, cheesy thumbs up. Bright, slightly flash-lit home photo look. Keep my face, hair and body the same as the photo. No logos or brand names."
+    },
+    {
+      "label": "Variation: matching family sweaters",
+      "text": "Use this photo of my family. Make a horizontal group portrait. Everyone wears a matching ugly holiday sweater in navy and white: knitted moose, pine trees and snowflakes, with a fluffy white trim at the hem. Each sweater has one silly extra: a pompom, a felt carrot, a jingle bell, a tiny scarf. We stand close together on a snowy front porch with a wreath on the door, laughing. Keep everyone's faces the same as the photo. Warm, natural light. No logos or brand names."
+    },
+    {
+      "label": "Variation: your pet",
+      "text": "Use this photo of my pet. Make a square portrait of my pet wearing a tiny, ridiculous knitted holiday sweater: green with red stripes, a felt gingerbread cookie on the back, a little white pompom on each side. My pet sits on a plaid blanket by a fireplace, looking very serious about it. Soft, warm light. Keep my pet's face, fur and markings the same as the photo. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the shop sweater",
+      "text": "Design a flat, front-view image of an ugly holiday sweater themed around my small business, a [type of business, for example a bakery]. Knit it in two or three cheerful colours. Use simple knitted icons of things from my work, for example rolling pins, loaves and steam swirls, mixed with snowflakes and a zigzag border. Add a fluffy trim and one funny 3D extra sewn on. Plain light background. No logos or brand names. Then write a short, friendly post caption under 25 words inviting people to show us their sweaters on December 18."
+    }
+  ],
+  "tips": [
+    "Be specific. \"Reindeer with a pompom nose\" beats \"ugly sweater\".",
+    "Knitted text often comes out misspelled. Skip words, or add them yourself after.",
+    "For a sweater-day contest at work, have everyone use the same prompt with their own photo.",
+    "Like the design? Use it to plan a real DIY sweater with a thrift-store find and a glue gun."
+  ],
+  "tags": ["christmas", "holiday", "family", "pets", "business"]
+}

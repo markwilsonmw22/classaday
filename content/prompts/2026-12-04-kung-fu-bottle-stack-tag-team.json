@@ -1,0 +1,40 @@
+{
+  "slug": "kung-fu-bottle-stack-tag-team",
+  "title": "Kung fu bottle stack: take turns adding a bottle, strike a pose, hope it stands",
+  "published": "2026-12-04T12:37:00Z",
+  "kind": "video",
+  "tools": ["Veo", "Kling", "Sora", "Runway"],
+  "summary": "Turn a photo of you and your people into the tag-team bottle stack: each of you adds a water bottle, strikes a kung fu pose, and the tower wobbles.",
+  "why": "New Engen's weekly TikTok trends roundup, updated December 1, 2026, lists the Kung Fu Fighting bottle stack: couples, roommates and families take turns adding a water bottle to a growing stack and striking a kung fu pose until it stands or topples. It suggests brands stack their own products. We didn't find view counts, so we're only saying it made this week's list.",
+  "steps": [
+    "Pick a clear photo of you with one to three friends or family members, all facing the camera. Ask everyone in it if they're happy for you to use it.",
+    "Upload the photo to your video tool and paste the main prompt. Make a few versions and keep the one where hands and bottles look right.",
+    "Add the trending kung fu disco sound inside TikTok or Reels, and line up each pose with a beat.",
+    "Turn on the app's AI-generated content label before you post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the tag-team stack",
+      "text": "Use this photo of me and my friends. Vertical 9:16 video, about 8 seconds, in a bright home kitchen. A kitchen table sits between us with one plastic water bottle standing on it. We take turns: one person steps in, carefully lays a water bottle on top of the stack, then jumps back into a funny kung fu pose with one knee up and both hands out. The next person does the same. The stack gets taller and wobbles more each time. On the last bottle everyone freezes, holding their pose, staring at the tower. It stays up, and we all cheer. Keep everyone's faces, hair and clothes the same as the photo. Steady phone camera at chest height. Playful, real-life look. No text, no logos on the bottles."
+    },
+    {
+      "label": "Variation: the topple ending",
+      "text": "Use this photo of me and my partner. Vertical 9:16 video, about 8 seconds, in a cosy living room with a coffee table. We take turns stacking plastic water bottles on the table. After each bottle we leap back into a dramatic kung fu pose, slow and serious. The tower gets tall and leans. My partner adds the last bottle, strikes the biggest pose, and the whole stack tips over and rolls across the rug. We both drop the pose and laugh. Keep our faces the same as the photo. Handheld phone look, warm evening light. No text, no logos."
+    },
+    {
+      "label": "Variation: winter cabin family edition",
+      "text": "Use this photo of my family. Vertical 9:16 video, about 8 seconds, inside a log cabin with snow outside the window and a wood stove glowing. Everyone wears thick wool socks and knit sweaters. One by one, each person adds a water bottle to a stack on a wooden table, then strikes a playful kung fu pose: a crane stance, a low lunge, a chopping hand. The kids' poses are the most serious. The stack holds, and everyone high-fives. Keep everyone's faces the same as the photo. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: stack the product",
+      "text": "Use this photo of my team and this photo of our product. Vertical 9:16 video, about 8 seconds, on the counter of our small shop. Each team member steps in, sets one of our products carefully on top of a growing stack, then jumps back into a playful kung fu pose. The stack gets taller and wobbles. The last person adds the final piece, everyone freezes, and it stays standing. Keep the product's shape, colours and packaging the same as the photo, and keep everyone's faces the same. Bright, friendly shop lighting. No extra text."
+    }
+  ],
+  "tips": [
+    "Fewer people means fewer mistakes. Two or three is the sweet spot for AI video.",
+    "Plain bottles work best. Ask for no labels so the AI doesn't invent fake logos.",
+    "Want the real thing? Film it yourself with real bottles and use the AI clip as a fun bonus version.",
+    "For a business, only stack sturdy, sealed products, and keep the claims out of the caption."
+  ],
+  "tags": ["challenge", "friends", "family", "comedy", "business"]
+}
