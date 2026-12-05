@@ -1,0 +1,40 @@
+{
+  "slug": "brr-basket-cosy-gift-plan",
+  "title": "Brr basket: plan a cosy winter gift, film it item by item, hand it over",
+  "published": "2026-12-05T06:37:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Let AI plan a winter gift basket on your budget, write the little note, and give you a shot list for the item-by-item video.",
+  "why": "SocialPilot's December 2026 TikTok trends page lists \"Brr Basket\" gifting, with top videos posted after November 8: people build a winter gift basket one item at a time on camera, then hand it over. Qué! (December 1, 2026) counts about 39,500 videos on the hashtag.",
+  "steps": [
+    "Fill in the main prompt with who the basket is for, what they love and your budget. Ask for cheaper swaps if the total runs high.",
+    "Shop the list. Lay the items out in the order the AI suggests, so the video builds from small to big.",
+    "Use the shot-list prompt, then film one short clip per item going into the basket. End on the hand-over.",
+    "Tuck in the card from the note prompt. Post the video once the basket has been given, so you don't spoil the surprise."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: plan the basket",
+      "text": "Help me plan a 'brr basket', a cosy winter gift basket. It's for my [who, for example sister, best friend, coworker]. They love [three things they like] and they don't like [anything to avoid]. My budget is $[amount] in Canada. Suggest 8 to 10 small items that keep someone warm and happy in winter, like socks, a mug, a hot drink mix, a snack, lip balm or a candle. For each item give a rough price, and say if it's easy to find at a dollar store, grocery store or pharmacy. Keep the total under my budget and suggest 2 cheaper swaps. Put the items in the order I should add them to the basket so it builds to the best one last."
+    },
+    {
+      "label": "Variation: the shot list for the video",
+      "text": "I'm filming a 'brr basket' video where I add one item at a time to a winter gift basket, then give it away. Here are my items in order: [list]. Write a shot list of 1 to 2 seconds per item, with a simple camera angle for each (top-down, side, close-up). Add a short on-screen caption of 2 to 4 words for each item, warm and a little funny. Finish with an idea for the hand-over shot that doesn't need to show the other person's face if they'd rather not be filmed."
+    },
+    {
+      "label": "Variation: the card that goes inside",
+      "text": "Write three short notes for a winter gift basket card, each under 40 words. It's for my [who]. One sweet, one funny, one simple. Mention one real thing about them: [a detail, for example 'always cold at the hockey rink' or 'drinks tea all day']. No clichés about Christmas magic."
+    },
+    {
+      "label": "Variation for a small business: a ready-made brr basket",
+      "text": "I run a small [type of business] in [town]. I want to sell a ready-made 'brr basket' this December using only things we already carry: [list of products and prices]. Suggest 3 basket sizes (small, medium, large) with what goes in each and a fair price that still covers the basket and wrapping. Then write a short Instagram caption for each size, under 30 words, with no fake urgency and no made-up reviews."
+    }
+  ],
+  "tips": [
+    "Ask the person if they're okay being in the video before you post. A hands-only hand-over works great too.",
+    "Shoot all the item clips in the same spot and light, so the video feels smooth.",
+    "Small, useful things beat one big item. Warm socks and a good hot chocolate always land.",
+    "Check prices yourself. AI price guesses are rough, so treat them as a starting point."
+  ],
+  "tags": ["gift-ideas", "holiday", "winter", "tiktok", "business"]
+}

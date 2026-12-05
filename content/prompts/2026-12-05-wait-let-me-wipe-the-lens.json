@@ -1,0 +1,40 @@
+{
+  "slug": "wait-let-me-wipe-the-lens",
+  "title": "\"Wait, let me wipe the lens\": the blurry before that turns crisp and finished",
+  "published": "2026-12-05T06:37:00Z",
+  "kind": "video",
+  "tools": ["Gemini", "ChatGPT", "Kling", "Runway"],
+  "summary": "Start on a blurry before, pretend to wipe the camera, and cut to a sharp, finished after. Use AI to make the after or to stitch the two shots.",
+  "why": "SocialPilot's December 2026 TikTok trends page and Qué!'s December 1, 2026 roundup both list \"Wait, let me wipe the lens\": a blurry before, a fake lens wipe, then a cut to the clear after, used for haircuts, plated food and stocked shelves. It's a new twist on our hand-flip reveal pack: no flip, just blur to sharp.",
+  "steps": [
+    "Take a plain before photo or clip: messy hair, an empty plate, a bare shelf or a cluttered desk.",
+    "Use the image prompt to make a finished after from that same photo, or take a real after photo yourself.",
+    "Give both photos to an image-to-video tool that takes a start and end frame, with the video prompt. Or film the wipe for real with a cloth and cut to your after.",
+    "Add the text \"wait, let me wipe the lens\" on the blurry part, and label the post as made with AI if the after is AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: make the after",
+      "text": "Edit this photo into a finished 'after' version for a before-and-after video. Keep the same camera angle, framing, room and lighting so the two shots line up. Change only this: [what changes, for example 'the hair is freshly cut and styled', 'the plate is now full of a neat homemade pasta dish', 'the shelf is neatly stocked with jars']. Make it crisp, bright and in sharp focus. If there's a person, keep their face exactly the same. No text, no logos."
+    },
+    {
+      "label": "Variation: the wipe transition video",
+      "text": "Make a 4-second vertical video from these two frames. Start on the first image, heavily blurred and a little foggy, as if the phone lens is smudged. At 1.5 seconds, a hand holding a soft grey cloth wipes across the lens from left to right, close to the camera. As the cloth passes, the scene turns crisp and becomes the second image. Hold on the sharp after for the last 2 seconds with a tiny slow push-in. Handheld phone feel, natural daylight, no text."
+    },
+    {
+      "label": "Variation: on-screen captions",
+      "text": "Write 5 short on-screen text ideas for a 'wait, let me wipe the lens' reveal video. My before is [before] and my after is [after]. Each idea has two parts: a line for the blurry start (under 6 words) and a line for the sharp reveal (under 6 words). Keep them playful and honest, nothing that overpromises."
+    },
+    {
+      "label": "Variation for a small business: the clean reveal",
+      "text": "Edit this photo of my [shop shelf, salon chair, café counter, workbench] into the finished version for a 'wait, let me wipe the lens' reveal. Keep the same angle, space and light. Show it [stocked, styled, plated or finished] the way it really looks on a good day, using only products we sell: [list]. No new logos, no signs with text, no extra products we don't carry."
+    }
+  ],
+  "tips": [
+    "Line up the before and after from the exact same spot. A phone on a stack of books works as a tripod.",
+    "Blur the before on purpose with the video tool or an editing app, so the sharp after hits harder.",
+    "Keep the wipe quick. One pass of the cloth is enough.",
+    "For a business, the after should be real. Show what customers will actually get."
+  ],
+  "tags": ["video", "transition", "before-after", "image-to-video", "business"]
+}
