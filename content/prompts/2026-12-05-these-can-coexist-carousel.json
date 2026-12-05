@@ -1,0 +1,40 @@
+{
+  "slug": "these-can-coexist-carousel",
+  "title": "\"These can coexist btw\": the split-screen carousel for two things that are both true",
+  "published": "2026-12-05T01:05:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Pair two feelings or habits that seem to clash, side by side, slide after slide. AI helps you find the pairs and make matching split-screen images.",
+  "why": "SocialBee's Instagram trends post lists \"These can coexist btw\" in its November 26, 2026 update: a split-screen carousel that puts two things that seem to contradict each other side by side to show both can be true, like loving your job and still counting down to the weekend.",
+  "steps": [
+    "Use the main prompt to brainstorm pairs from your own life: two things that sound like they shouldn't go together but both fit you.",
+    "Pick your 4 to 6 favourite pairs. Keep each side to a few words.",
+    "Make one split-screen image per pair with the image prompt, or put two of your own photos side by side. Keep the same style on every slide.",
+    "Start with a cover slide that says \"These can coexist btw\", then post the pairs in order."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: find your pairs",
+      "text": "Help me make a 'These can coexist btw' Instagram carousel about me. Here are a few things about my life: [hobbies, job, habits, quirks]. Suggest 10 pairs of things that seem to clash but are both true for someone like me, for example 'loves a 5 a.m. run' and 'still hits snooze three times'. Keep each side under 6 words. Make them warm and a little funny, never mean. Then pick the 5 strongest pairs and put them in a good order, ending on the most relatable one."
+    },
+    {
+      "label": "Variation: matching split-screen slide",
+      "text": "Make a square image split down the middle by a thin white line. Left half: [first thing, for example a tidy desk with a planner and a coffee]. Right half: [second thing, for example the same person's messy couch with snacks and a blanket]. Both halves share the same soft daylight, calm muted colours and the same camera angle, so they feel like a matching pair. Leave a clear band across the top for a short label on each side. No text, no logos, no people's faces."
+    },
+    {
+      "label": "Variation: the cosy cover slide",
+      "text": "Make a square cover image for an Instagram carousel: a calm lake at dusk with soft pink and lavender sky, a few small hand-drawn yellow stars scattered across it like doodles. Gentle film grain. Leave a wide empty space in the middle for the words \"These can coexist btw\". No text in the image, no logos."
+    },
+    {
+      "label": "Variation for a small business: the myths we hear",
+      "text": "Help me write a 'These can coexist btw' carousel for my small business, a [type of business]. Our customers often think two things can't go together, like [for example 'handmade' and 'affordable', or 'quick service' and 'friendly chat']. Suggest 6 honest pairs that are true for us, based only on these facts: [facts about the business]. Under 6 words per side. Then write one caption under 25 words that invites people to add their own pair in the comments."
+    }
+  ],
+  "tips": [
+    "The joke works best when both sides are clearly you. Real habits beat clever lines.",
+    "Use the same layout, colours and font on every slide so the swipe feels smooth.",
+    "End with a slide that asks people to share their own pair. It gets comments.",
+    "Keep it light. Skip pairs about other people unless they've said it's okay."
+  ],
+  "tags": ["carousel", "instagram", "relatable", "split-screen", "business"]
+}
