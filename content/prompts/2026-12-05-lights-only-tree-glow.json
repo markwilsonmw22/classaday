@@ -1,0 +1,40 @@
+{
+  "slug": "lights-only-tree-glow",
+  "title": "Lights only: dim the room so just your tree glows",
+  "published": "2026-12-05T18:45:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Film your tree in the dark with the exposure turned down so only the lights shine, or have AI relight a too-bright photo into the same soft glow.",
+  "why": "SocialPilot's Instagram Reels trends list for December 2 to 10, 2026 marks a \"Christmas tree filming hack\" as rising, with 52 of its top 60 Reels posted in the past week. People turn the room lights off, tap the screen and drag the exposure down so only the tree lights glow, and shops use the same trick for jewellery and dining rooms.",
+  "steps": [
+    "For video: turn off the room lights and leave only the tree lights on. Open your camera in video mode, tap the tree, then slide the exposure down until the room goes dark and the lights look crisp.",
+    "Film a slow push-in or a pan along the branches. Keep your phone steady against a chair or shelf.",
+    "Already have a photo that looks flat or too bright? Upload it with the main prompt below and let AI darken the room around the lights.",
+    "Post it as your December opener or a cosy \"tree is up\" post. Use the business prompt for a display or product shot."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: relight my tree photo",
+      "text": "Edit my photo of a Christmas tree so it looks like it was shot in a dark room with the camera exposure turned down. Make the room deep and dim, almost black at the edges. Keep every string light glowing warm and crisp, with a soft halo around each bulb. Let the lights gently catch the nearest ornaments, ribbon and branches. Keep the tree, the ornaments and the layout exactly as they are. Don't add new decorations, people, text or snow. Natural colours, no heavy filter, slight phone-camera grain."
+    },
+    {
+      "label": "Variation: me by the glowing tree",
+      "text": "Using my photo, relight the scene as if every room light is off and only the Christmas tree lights are on. Keep my face, hair, clothes and pose exactly the same. Let the warm light from the tree fall softly on one side of my face, with the rest of the room in deep shadow. Tiny out-of-focus light dots in the background. Calm, cosy, real-looking, like a quiet night in. No added objects or text."
+    },
+    {
+      "label": "Variation: the window from outside",
+      "text": "Turn my photo of our front window into a night scene from the street. The house and yard are dark blue and quiet. Only the tree lights inside the window glow, warm and golden, with a soft reflection on the glass. Keep the window shape, the tree and the house the same as in my photo. Light snow on the ground if there is already snow in my photo; otherwise leave the ground as it is."
+    },
+    {
+      "label": "Variation for a small business: lights-only display",
+      "text": "Edit my photo of [our shop window / jewellery tray / set dining table] so it looks like the room lights are off and only the string lights and candles are glowing. Keep every product exactly as it is: same shapes, colours, labels and number of items. Let the warm light catch the edges of the products so they sparkle softly. Deep, dim background. Leave a clear dark space at the top for my own text. Don't add products, prices or logos."
+    }
+  ],
+  "tips": [
+    "Filming it yourself always looks best. Turn the exposure down slowly; stop as soon as the bulbs look sharp, not blown out.",
+    "Warm white lights give the softest glow. If your lights blink, set them to steady before you film.",
+    "If AI changes your ornaments or adds new ones, say \"keep every decoration exactly as in my photo\" and try again.",
+    "For shops: show your real products only, so what people see is what they'll get."
+  ],
+  "tags": ["christmas", "holiday", "lights", "low-light", "business"]
+}

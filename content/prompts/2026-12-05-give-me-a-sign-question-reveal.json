@@ -1,0 +1,40 @@
+{
+  "slug": "give-me-a-sign-question-reveal",
+  "title": "\"Give me a sign\": ask a question on screen, then reveal the answer",
+  "published": "2026-12-05T18:50:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Open with a question you're stuck on, pause, then reveal the answer as your sign. AI writes the question, the reveal and a caption that fits your clip.",
+  "why": "SocialPilot's Instagram Reels trends list for December 2 to 10, 2026 includes \"Give Me a Sign\", a playful, hopeful original audio with about 89K Reels. Creators pose a question on screen, then reveal the answer, often a booking prompt, a discount code or a donation link.",
+  "steps": [
+    "Pick one real question you or your followers are asking this month. Keep it short enough to read in two seconds.",
+    "Use the main prompt to get the question line, the reveal line and a caption.",
+    "Film two calm clips: one where you look up or wait for a sign, one where the answer appears (a ticket, a calendar, a product, a view). Put the question on the first clip and the answer on the second.",
+    "Search \"Give me a sign\" in Reels audio and add it. Keep the whole video under 10 seconds."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: question and reveal",
+      "text": "I'm making a short 'Give me a sign' Reel. It has two on-screen text cards: a question I'm stuck on, then the answer revealed as my sign. My topic: [for example, should I sign up for the winter run / should I finally start the pottery class / should I book the trip home]. Write 5 options. For each, give a question under 10 words and a reveal under 8 words that answers it in a warm, funny or hopeful way. Then write one short caption that invites people to comment their own question. Plain English, Canadian spelling, no hashtags in the text cards."
+    },
+    {
+      "label": "Variation: a sign for your followers",
+      "text": "Write 6 'Give me a sign' text-card pairs for my followers, who are mostly [describe them, e.g. busy parents, students in exams, people starting a new year of running]. Each pair is a question they might be asking this December and a kind, encouraging answer. Questions under 10 words, answers under 8 words. No promises about money, health or results. Friendly and light."
+    },
+    {
+      "label": "Variation: turn the answer into a mini series",
+      "text": "I want to post 'Give me a sign' Reels once a week until New Year's. My niche is [your niche]. Suggest 4 weekly themes that suit December and early January, and for each one give the question card, the answer card and one simple shot I can film at home to go with it."
+    },
+    {
+      "label": "Variation for a small business: the booking or offer reveal",
+      "text": "I run [business] in [city]. Write 4 'Give me a sign' text-card pairs for a Reel. The question is something a customer might ask themselves (for example, 'Should I book my holiday hair appointment?'). The answer reveals our real offer: [describe the real offer, e.g. open spots on Dec 18 and 19, or 10% off with code SIGN10 until Dec 15]. Questions under 10 words, answers under 10 words. Then write a caption that repeats the real details clearly and says how to book or buy. Use only the details I give you. No fake urgency, no made-up 'only 2 left' claims."
+    }
+  ],
+  "tips": [
+    "One question per video. If it takes more than two seconds to read, cut it down.",
+    "Leave a short beat between the question and the answer so the reveal lands.",
+    "Ask people to comment their own question. It gives you ideas for the next video.",
+    "For businesses: only reveal offers and dates that are real, and put the end date in the caption."
+  ],
+  "tags": ["text", "reels", "instagram", "reveal", "business"]
+}
