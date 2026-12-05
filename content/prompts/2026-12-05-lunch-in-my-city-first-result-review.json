@@ -1,0 +1,40 @@
+{
+  "slug": "lunch-in-my-city-first-result-review",
+  "title": "Lunch in my city: try the first result, then give it an honest review",
+  "published": "2026-12-05T12:45:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Search \"lunch in\" your city, go to the first spot that comes up, and use AI to turn your own notes into a short, fair review video script and rating card.",
+  "why": "SocialPilot's December 2026 TikTok trends page (published December 1) and Qué!'s December 1, 2026 roundup both list \"Lunch in my city\": people search \"lunch in\" their city, go to the first result and review it. SocialPilot says creators kept posting new city editions weekly through November, and that TikTok's related #MustEatInMyCity challenge for local food spots is live now.",
+  "steps": [
+    "Search \"lunch in [your city]\" on TikTok and pick the first place that shows up. Go there and pay for your own meal.",
+    "While you eat, jot quick notes on your phone: what you ordered, the price, the wait, the best bite and one thing you'd change.",
+    "Paste your notes into the script prompt. Film the outside, your order arriving and your first bite, then read the script over the clips.",
+    "Make the rating card with the second prompt, tag the location, and use #lunchinmycity."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: notes to a 30-second review script",
+      "text": "I'm making a 'lunch in my city' video. I searched 'lunch in [city]', went to the first result and ate there today. Here are my own notes: [paste your notes: place, what you ordered, price, wait time, best part, what could be better]. Turn them into a 30-second voiceover script. Open with a hook under 8 words. Then say what I ordered and what it cost, the best thing about it, one fair point that could be better, and a final score out of 10. Use only what's in my notes. Don't add dishes, prices or claims I didn't mention. Friendly, casual, short sentences. Canadian spelling."
+    },
+    {
+      "label": "Variation: the on-screen rating card",
+      "text": "Using my notes below, write the text for a simple on-screen rating card for my lunch review video. Include: the place name, the neighbourhood, what I ordered, the price I paid, and scores out of 10 for taste, value, portion and vibe, plus an overall score. Add one line under 10 words that sums it up. Keep my scores exactly as I gave them. Notes: [paste notes and your scores]."
+    },
+    {
+      "label": "Variation: plan a whole series",
+      "text": "I want to turn 'lunch in my city' into a weekly series for [city]. Suggest 6 episode ideas, each with a simple rule for picking the spot (for example: first result, first result under $15, first result within walking distance of a transit stop, first result open after 2 pm). For each one, give a short title and a hook line. I'll still visit every place myself and pay for my own food."
+    },
+    {
+      "label": "Variation for a small business: get found in the trend",
+      "text": "I run [restaurant, café or food truck] in [neighbourhood, city]. Write 3 short TikTok captions for a video of our real lunch menu. Each one must include the words 'lunch in [city]', our area, our 2 best lunch dishes [list with real prices] and our lunch hours [hours]. Then write a short, friendly message I can send to a local food creator inviting them to come try our lunch, saying clearly that the meal is on us so they can mention it in their video. No made-up quotes, ratings or customer numbers."
+    }
+  ],
+  "tips": [
+    "Give AI your own notes. If it adds a dish or a price you didn't mention, take it out.",
+    "Be fair. One honest \"could be better\" point makes the praise easier to trust.",
+    "If a meal was free or gifted, say so in the video and the caption.",
+    "For restaurants: put \"lunch\" and your city name in the caption and tag your location, so people searching can find you."
+  ],
+  "tags": ["food", "local", "review", "series", "business"]
+}
