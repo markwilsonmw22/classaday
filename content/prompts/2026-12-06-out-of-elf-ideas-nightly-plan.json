@@ -1,0 +1,40 @@
+{
+  "slug": "out-of-elf-ideas-nightly-plan",
+  "title": "Out of elf ideas? Plan every night until Christmas in one go",
+  "published": "2026-12-06T12:45:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Let AI plan quick nightly scenes for your family's little toy elf, using what's already in your house, plus the tiny notes it leaves behind.",
+  "why": "SocialPilot's December 2026 TikTok trends page lists daily elf setups and \"Day 1 of 24\" advent posts as a cultural moment that started December 1 and runs every day until Christmas. Parents are a week in, which is usually when the ideas run dry.",
+  "steps": [
+    "Fill in the main prompt with your kids' ages, what they love, and how many minutes you have each night. Ask for more 'two-minute' nights if the plan looks like too much work.",
+    "Copy the plan into your phone's notes. Check the next night's items before bed, so you're not hunting for tape at 11 p.m.",
+    "Use the note prompt for nights when the elf leaves a message. Print it small or write it out by hand.",
+    "If you post, film the scene in the morning light and keep your kids' faces out unless your family is fine with it."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: plan the nights",
+      "text": "Our family has a little toy elf that moves to a new spot every night in December. We've done [number] nights so far and I'm out of ideas. Plan the nights from [date] to December 24. My kids are [ages] and they love [three things, for example hockey, dinosaurs, baking]. I have about [5 / 10 / 15] minutes each night. Use only things most Canadian homes already have, like tape, paper, toilet paper, mittens, cereal, toy cars and stuffed animals. Make most nights quick, with one bigger 'wow' night each week. For each night give: a short name, the setup in 2 or 3 steps, what you need, and the time it takes. No food waste, nothing breakable, nothing a toddler could choke on, and no messes that need more than 5 minutes to clean up."
+    },
+    {
+      "label": "Variation: the note the elf leaves",
+      "text": "Write 5 short notes from our family's little toy elf, each under 30 words, for my kids aged [ages]. Use simple words they can read or I can read aloud. One note praises something kind they did this week: [what they did]. One is a silly joke. One sets a small challenge for the day, like making their bed or helping set the table. Two are about counting down to Christmas. Keep it gentle: no threats about Santa and no 'naughty list' pressure."
+    },
+    {
+      "label": "Variation: a picture of the scene before you build it",
+      "text": "Create a cosy, realistic photo of a small felt toy elf doll with a red outfit and a pointed hat, sitting [where, for example inside the cereal cupboard / on the bathroom counter / at the edge of the bathtub] doing [the scene, for example fishing for goldfish crackers with a candy-cane rod]. Warm morning light, a slightly messy real family home, shallow depth of field. The elf is an original design, not a character from any book or film. No people in the shot."
+    },
+    {
+      "label": "Variation for a small business: the shop elf",
+      "text": "I run a small [type of business] in [town]. I want a little toy elf to 'visit' the shop each day until Christmas for our Instagram stories. Plan [number] days of quick scenes using our own products and the shop itself: [list a few products and spots]. Each scene should take under 10 minutes to set up and be safe to leave out during opening hours. Write a one-line story caption for each day, warm and a little funny, with no fake urgency and no made-up sale claims."
+    }
+  ],
+  "tips": [
+    "Ask for the plan as a checklist with 'what you need' first, so you can grab everything at once on the weekend.",
+    "Keep a few 'emergency' nights ready for when you forget. A two-minute scene still counts.",
+    "Check every idea yourself for safety with your own kids and pets. AI can miss things like small parts or slippery floors.",
+    "Use your own toy elf, or a plain felt one, in posts. Don't put a store-bought character's name or logo in a business post."
+  ],
+  "tags": ["christmas", "holiday", "family", "kids", "business"]
+}

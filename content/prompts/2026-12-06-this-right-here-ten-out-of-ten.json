@@ -1,0 +1,40 @@
+{
+  "slug": "this-right-here-ten-out-of-ten",
+  "title": "\"This right here? 10/10\": one thing you love, one honest rating",
+  "published": "2026-12-06T12:46:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Pick one thing you truly love, hold it up to the camera and rate it 10/10. AI helps you choose the item, write the line and plan a short series.",
+  "why": "SocialPilot's Instagram Reels trends page (updated December 2, 2026) lists \"This Right Here? 10/10\" as a trending format for December: creators show a single item and rate it 10/10 to an original audio.",
+  "steps": [
+    "Use the main prompt to pick the one thing you'll rate. It works best when the item is small, everyday and something you really use.",
+    "Film a close-up: hold the item up, point at it, then show your on-screen text. Keep it under 7 seconds.",
+    "Add the caption from the prompt. Say in one line why it earns the 10.",
+    "Turn it into a series with the weekly prompt if people respond. One item per post keeps it simple."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: pick the item and write the line",
+      "text": "I'm making a short 'This right here? 10/10' video, where I hold up one thing I love and rate it 10/10. Here are a few things I use all the time: [list 5 to 8 things, for example my winter boots, a mug, a hot sauce, a snow brush, a library card]. Help me pick the best one for a 7-second video. Then write: a 3 to 6 word on-screen line, one short caption under 25 words that says why it's a 10 in plain words, and a simple idea for the close-up shot. Keep it honest and a little funny. No made-up facts about the item."
+    },
+    {
+      "label": "Variation: a week of 10/10s",
+      "text": "Plan 7 'This right here? 10/10' posts for me, one a day. I'm [a little about you, for example a student in Winnipeg / a parent of two / a nurse on night shifts]. Mix it up: one food, one winter essential, one small free thing, one place in my town, one habit, one gift idea, and one surprise. For each give the item, a 3 to 6 word on-screen line, and a one-line reason. Only suggest kinds of things; I'll fill in the real ones I actually own or use."
+    },
+    {
+      "label": "Variation: the gift guide twist",
+      "text": "Write 5 short 'This right here? 10/10' captions for a holiday gift-idea series. Each one is for a gift I've given or used myself: [list the gifts]. For each, add who it's good for and a rough price range in Canadian dollars. Under 25 words each. Keep it real: if something has a downside, mention it in a few words."
+    },
+    {
+      "label": "Variation for a small business: staff pick of the week",
+      "text": "I run a small [type of business] in [town]. I want to post a weekly 'This right here? 10/10' video where someone on our team holds up their honest favourite product. Here are a few items and who picked them: [list]. For each, write a 3 to 6 word on-screen line and a caption under 30 words in that person's own voice, saying why they use it. Make it clear it's a staff pick, not a customer review. No fake urgency, no sale claims we haven't set."
+    }
+  ],
+  "tips": [
+    "Only rate things you've actually used. The trend works because it feels like a real friend's tip.",
+    "Fill the frame with the item and use daylight from a window. A plain background makes it pop.",
+    "If you run a business, label staff picks as staff picks. Never present them as customer reviews.",
+    "Point at the item when the rating appears on screen. That little beat is what makes the format land."
+  ],
+  "tags": ["reels", "instagram", "favourites", "gift-ideas", "business"]
+}
