@@ -1,0 +1,40 @@
+{
+  "slug": "my-moon-my-meow-cat-montage",
+  "title": "\"My Moon My Meow\": your cat's moonlit montage",
+  "published": "2026-12-06T00:42:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Veo"],
+  "summary": "The couple trend, but starring your cat. Make your cat photos match under soft moonlight, add a tiny moving clip, and post with the meowing sound.",
+  "why": "Virlo's trend page (updated December 5, 2026) tracks \"My Moon My Meow\": a montage of your cat set to a high-pitched meowing cover of the song from the couple trend. It counts 430 creators in the last 7 days and about 70.5M views, with posting peaking on November 29. It's the pet twist on our \"My Moon My Maaaa\" couple pack.",
+  "steps": [
+    "Pick 3 to 6 photos or short clips of your cat. Mix a close-up, a sleepy shot and one silly one.",
+    "Use the main prompt to give the photos the same soft moonlit look, so the montage feels like one set.",
+    "Turn your best photo into a short moving clip with the video prompt, and put it last.",
+    "Put it all together in your phone's video editor, add the meowing sound, and keep each shot short so the cuts land on the beat."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: make your cat photos match",
+      "text": "I'm attaching photos of my cat. Keep my cat exactly as it is: same face, fur colour, markings, eye colour and size. Don't change its body or add anything to it. Give every photo the same dreamy night look: deep blue tones, soft silver moonlight from one side, a gentle glow on the fur and a little film grain. Keep the real background but make it darker and softer. Crop each one to vertical 9:16 with the cat centred. No text, no other animals, no people. Return each photo as its own image."
+    },
+    {
+      "label": "Video prompt: one still photo comes to life",
+      "text": "Use this photo of my cat as the first frame. Keep the cat exactly as it looks. Over 5 seconds, the cat slowly turns its head toward a big, soft full moon in a window behind it, blinks once, then looks back at the camera with half-closed, happy eyes. Its whiskers twitch a little. The camera pushes in very slowly. Deep blue night light, a soft silver glow on the fur, calm and dreamy. Vertical 9:16. No text, no sound, no extra animals or people."
+    },
+    {
+      "label": "Variation: two pets, one moon",
+      "text": "I'm attaching two photos: my cat first, then my other pet. Keep both animals exactly as they are. Put them side by side on a cosy windowsill at night, both looking up at a large full moon, as if it's one real photo. Soft silver moonlight, deep blue room, a warm lamp glow at the edge. Vertical 9:16, both pets clearly visible. No text, no people, no extra animals."
+    },
+    {
+      "label": "Variation for a small business: our shop cat",
+      "text": "I run [cat café / pet shop / grooming salon]. I'm attaching photos of [our shop cat / a client's cat, with the owner's okay]. Keep the cat exactly as it is. Give each photo a soft moonlit night look in deep blue and silver, and keep a hint of the shop in the background so people know where it is. Vertical 9:16. No text, no logos, no people. Then write five short, playful on-screen captions for a cat montage in this trend, plus one friendly closing line inviting people to visit."
+    }
+  ],
+  "tips": [
+    "Your real clips do the heavy lifting. Use AI to make them match, not to change your cat.",
+    "Put the cutest or funniest shot on the highest meow. That's the moment people rewatch.",
+    "Grooming a client's pet? Ask the owner before you post it.",
+    "Say in your caption if you used AI on the photos."
+  ],
+  "tags": ["pets", "cat", "montage", "video", "business"]
+}
