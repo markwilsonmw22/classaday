@@ -1,0 +1,40 @@
+{
+  "slug": "slow-motion-calm-in-the-chaos",
+  "title": "Calm in the chaos: the slow-motion shot that circles you while everything goes wild",
+  "published": "2026-12-06T18:38:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "You stand still and sing along, all soft and sincere, while the camera slowly circles you and kids, pets or coworkers cause harmless chaos all around.",
+  "why": "Virlo marks the slow-motion \"I'm With You\" trend as fresh on TikTok as of December 6, 2026, with posts up more than 70 times from the week before. New Engen's December 2026 roundup describes it as a sincere, slowed lip-sync while kids, pets or coworkers move around in the background. In Virlo's description, the camera circles you in slow motion to capture a chaotic moment.",
+  "steps": [
+    "Pick one clear photo of yourself. A calm face with soft eyes works best.",
+    "Use the main prompt in an image-to-video tool. Vertical 9:16, about 10 seconds.",
+    "If the whole scene goes slow, ask for \"me in slow motion, the background at normal speed\", or the reverse if you like that better.",
+    "Add a soft, emotional ballad in the app (the trend uses a 2000s pop-rock ballad) and caption the chaos, like \"Me at the family dinner when the toddler gets the gravy\"."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: holiday kitchen chaos",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo. A busy family kitchen during a holiday dinner. I stand in the middle, perfectly still, eyes soft, singing along to a slow ballad with a dreamy, sincere face. The camera slowly circles all the way around me in smooth slow motion. Around me, everything is chaos in a harmless way: a dog runs past with a tea towel, a kid waves a wooden spoon, flour puffs into the air, someone drops a pile of oven mitts, a pot lid spins on the counter. Nobody gets hurt. Keep my face exactly like my photo. Warm light, cinematic, one continuous shot, no text."
+    },
+    {
+      "label": "Variation: the mall in December",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo. A crowded shopping centre in December, big holiday lights overhead. I stand still in the middle with a single shopping bag, singing along softly with a calm, sincere face. The camera circles me slowly in slow motion. Around me, shoppers rush past with bags and wrapping paper rolls, a kid on a parent's shoulders points at the lights, a stroller weaves by. Keep my face the same as my photo. Soft focus on the crowd, me sharp and peaceful. One continuous shot."
+    },
+    {
+      "label": "Variation: my pets run the house",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo and the photos of my pets I've shared. A cosy living room. I sit still on the couch, mug in hand, singing along with my eyes half closed. The camera slowly circles me in slow motion. Around me, my pets cause gentle chaos: one bats an ornament off the tree, one chases a ball of yarn, a cushion slides off the couch. Keep my face and my pets' looks the same as the photos. Funny and sweet, one shot."
+    },
+    {
+      "label": "Variation for a small business: the lunch rush",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo. A small café at the lunch rush, no logos. I stand behind the counter in my apron, perfectly calm, singing along with a soft, dreamy face. The camera circles me slowly in slow motion. Around me, the team moves fast: cups slide down the counter, the milk steamer puffs, a tray of muffins goes by, the door opens and closes with customers. Everyone is smiling and busy. Keep my face the same as my photo. Warm, cinematic, with space at the top for my own text."
+    }
+  ],
+  "tips": [
+    "The funny part is the contrast. Ask for \"me perfectly still and calm\" and \"chaos all around\".",
+    "Keep the chaos harmless: spills, pets, flour and busy crowds, never anyone getting hurt.",
+    "If the circle feels too fast, ask for \"a slow half circle\" instead of a full one.",
+    "If real family or coworkers' photos go in, ask them first. Otherwise let the AI invent the background people."
+  ],
+  "tags": ["video", "slow-motion", "holiday", "funny", "business"]
+}

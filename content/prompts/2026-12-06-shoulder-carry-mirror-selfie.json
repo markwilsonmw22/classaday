@@ -1,0 +1,40 @@
+{
+  "slug": "shoulder-carry-mirror-selfie",
+  "title": "Shoulder carry mirror selfie: one of you lifts, the other hangs on, phone up",
+  "published": "2026-12-06T18:38:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "Two photos, one strong-arm moment: you sling your partner or friend over one shoulder and calmly snap a mirror selfie while they hang there.",
+  "why": "Virlo lists the \"Shoulder carry mirror selfie\" as peaking on TikTok as of December 6, 2026, with 123 creators posting it in the last seven days and more than 900 videos so far. In each one, a person carries a partner or friend over one shoulder while taking a mirror selfie to the same rhythmic sound. The AI version lets you join in without anyone actually being lifted.",
+  "steps": [
+    "Pick two clear, full-body photos: one of you and one of your partner or friend. Get their OK first.",
+    "Use the main prompt in an image-to-video tool that takes two people. Vertical 9:16, about 8 seconds.",
+    "If the carry looks odd, say which person does the lifting and which shoulder, and ask for fewer moves.",
+    "Add a rhythmic sound in the app and post with a caption like \"Mirror check. Both of us.\""
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the mirror carry",
+      "text": "Vertical 9:16 video, about 8 seconds, using the two photos I've shared. A bright bedroom with a tall full-length mirror. We see everything in the mirror's reflection. I stand in front of the mirror with my friend slung gently over my left shoulder, their legs in front and their arms hanging down my back. I hold my phone up in my right hand and take a mirror selfie with a calm, straight face. My friend lifts their head, grins at the mirror and gives a little wave. I do a small bounce on the beat and they laugh. Keep both faces exactly like the photos. Safe, playful and light, one shot, no text."
+    },
+    {
+      "label": "Variation: winter hallway",
+      "text": "Vertical 9:16 video, about 8 seconds, using the two photos I've shared. A cosy front hallway with a big mirror, boots on a mat and coats on hooks. We're both in winter coats and toques, snow on our shoulders. I carry my friend over one shoulder like a sack of groceries and hold my phone up for a mirror selfie, looking totally unbothered. They hang there, pull off their mitten and wave it at the mirror. Keep both faces the same as the photos. Funny and warm, one shot."
+    },
+    {
+      "label": "Variation: swap and repeat",
+      "text": "Vertical 9:16 video, about 10 seconds, using the two photos I've shared. A tidy bedroom with a full-length mirror. First half: I carry my friend over one shoulder and take a calm mirror selfie. Quick cut on the beat. Second half: same mirror, same pose, but now my friend is carrying me and taking the selfie, with the same straight face. Keep both faces the same as the photos. Smooth, playful and in time with the music."
+    },
+    {
+      "label": "Variation for a small business: carrying the big order",
+      "text": "Vertical 9:16 video, about 8 seconds, using my photo. The back room of a small shop with a tall mirror on the wall, shelves of boxes behind, no logos. I carry a huge, soft, wrapped parcel over one shoulder the way people carry a friend in this trend. I hold my phone up for a mirror selfie with a calm face. The parcel has a big bow and a tag that's blank. I do a small bounce on the beat. Keep my face the same as my photo. Fun and friendly, with space at the top for my own text."
+    }
+  ],
+  "tips": [
+    "Let the AI do the lifting. Don't try a real shoulder carry unless you've both done it safely before.",
+    "Name who lifts and which shoulder. Vague prompts often blend the two people together.",
+    "The joke is the calm face. Ask for \"straight face, unbothered\" for the person holding the phone.",
+    "Use only photos of people who have said yes to being in it."
+  ],
+  "tags": ["video", "couples", "friends", "mirror-selfie", "business"]
+}
