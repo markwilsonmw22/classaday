@@ -1,0 +1,40 @@
+{
+  "slug": "tries-to-act-nonchalant-throwback",
+  "title": "\"Tries to act nonchalant\": cool today, then the old clip of you going all in",
+  "published": "2026-12-07T18:37:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Show yourself acting calm and cool today, then cut to an old clip of you being wildly, happily over the top. AI helps you pick the pair and write the text.",
+  "why": "NewEngen's December 2026 TikTok trends report (published December 1, updated December 4) lists \"Tries to act nonchalant\": creators show someone acting cool now, then cut to old footage of them going all in, with on-screen text. Our earlier then-and-now packs were about glow-ups, places and skills; this one is about the joke of the cool act versus the real, enthusiastic you.",
+  "steps": [
+    "Find an old clip or photo of you going all in: dancing at a party, screaming at a game, opening a gift, singing in the car. Use real footage you're happy to share.",
+    "Film a short new clip of you today doing the same kind of thing, but very calm: a small nod, arms crossed, a tiny smile.",
+    "Paste the main prompt into ChatGPT, Gemini or Claude with a line about each clip. Pick your favourite on-screen text.",
+    "Post the calm clip first with the text, then cut to the old clip on the beat. Choose a sound from the app's library so the music is licensed."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: on-screen text",
+      "text": "I'm making a short funny video. First clip: me today, acting calm and cool about [thing, for example my team scoring a goal]. Second clip: an old video of me years ago going completely over the top about the same kind of thing: [describe the old clip]. Write 8 options for the on-screen text on the first clip, under 10 words each, in the style \"Me trying to act nonchalant about...\". Then write 4 short lines I could add on the second clip, like a caption that gives the game away. Keep it warm and self-teasing, never mean. Plain English, Canadian spelling."
+    },
+    {
+      "label": "Variation: find your best pair",
+      "text": "Help me pick the funniest pair for a \"tries to act nonchalant\" video. Here are old clips or photos I have of me being very excited: [list them, with the year]. For each one, suggest a calm modern clip I could film to match it, where to stand and what small calm action to do, so the cut between the two is as funny as possible. Then rank the pairs from strongest to weakest and say why in one line each."
+    },
+    {
+      "label": "Variation: clean up an old photo",
+      "text": "I'm attaching an old, faded photo of me. Restore it gently: fix the fading, scratches, dust and a little blur. Keep my face, expression, clothes, the place and everything in it exactly the same. Do not add or remove anything, and keep it looking like a real photo from that year. No text."
+    },
+    {
+      "label": "Variation: small business",
+      "text": "I run [type of business]. I want a \"tries to act nonchalant\" video: first a calm clip of me or my team today reacting to [a big order, a five-star moment, a busy holiday rush], then real old footage of us going wild over our first ever sale or opening day: [describe the old clip]. Write 6 on-screen text options for the calm clip, under 10 words each, and a 2-sentence caption that thanks our customers and ends with a friendly question. Keep it honest: no made-up numbers or claims. Plain English, Canadian spelling."
+    }
+  ],
+  "tips": [
+    "The bigger the gap between calm now and wild then, the bigger the laugh. Keep the calm clip really still.",
+    "Only use old clips of other people if they agree to be in it.",
+    "Put the text on the calm clip and let the old clip play with no text for a beat, so the reveal lands.",
+    "No old footage? Skip the trend or use an old photo. Don't make a fake throwback."
+  ],
+  "tags": ["then-and-now", "funny", "tiktok", "throwback", "business"]
+}
