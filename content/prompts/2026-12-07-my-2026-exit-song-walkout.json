@@ -1,0 +1,40 @@
+{
+  "slug": "my-2026-exit-song-walkout",
+  "title": "\"My 2026 exit song\": you walk out of the year toward a glowing exit sign",
+  "published": "2026-12-07T06:36:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Turn your photo into a moody walk-out shot under a red exit sign, then post it with the song that sums up your year.",
+  "why": "The year-end exit song format that ran last December is back for 2026. A trend page from MakeViral (a template site, so treat its numbers with care) reports creators posting their 2026 exit songs from around November 30, many with a photo of themselves from behind, one hand in a peace sign, walking toward a red exit sign, and how-to videos appearing on December 4.",
+  "steps": [
+    "Pick a photo of you standing or walking, full body or from the waist up. A photo from behind works best, but a side or front photo is fine.",
+    "Paste the main prompt with your photo into ChatGPT or Gemini. Ask for a tall 9:16 image.",
+    "Add the words \"MY 2026 EXIT SONG\" yourself in your phone's editor, or try the text variation.",
+    "Post it as a photo or a short clip with the song that best sums up your year. Choose a song from your app's sound library so the music is licensed."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the walk-out shot",
+      "text": "I'm attaching a photo of me. Keep my body shape, hair, skin tone and clothes the same. Show me from behind, walking away from the camera down a long, dim hallway. One arm is raised over my shoulder, making a peace sign. At the end of the hallway is a door with a glowing red EXIT sign above it. The red light spills across the floor and walls and makes a soft rim light around me. The rest of the scene is dark and moody, with a little haze in the air. Slight film grain, like a still from a movie. Tall 9:16 format. No other people, no logos, no extra text besides the word EXIT on the sign."
+    },
+    {
+      "label": "Variation: with the title in the picture",
+      "text": "Use the same scene: me from behind, walking down a dark hallway toward a door with a glowing red EXIT sign, one hand up in a peace sign, red light around me, soft haze, film grain, tall 9:16. Add the words \"MY 2026 EXIT SONG\" in clean, white, bold capital letters across the upper third of the image. Spell them exactly like that. No other text and no logos."
+    },
+    {
+      "label": "Variation: winter night exit",
+      "text": "I'm attaching a photo of me. Keep my body shape, hair, skin tone and clothes the same, and add a warm winter coat and toque. Show me from behind, walking across a snowy parking lot at night toward a side door with a glowing red EXIT sign. Light snow is falling, and the red glow lights up the snowflakes and the path in front of me. One hand is raised in a peace sign. Quiet, cinematic, a little grainy. Tall 9:16 format. No other people, no logos."
+    },
+    {
+      "label": "Variation for a small business: closing out the year",
+      "text": "I run [business type] in [city]. I'm attaching a photo of [me / our team, all of whom agreed / our shop]. Keep everyone's faces and the real shop details the same. Show [me / us] from behind, walking toward the back door of our [shop / studio / kitchen] at closing time. A glowing red EXIT sign is above the door, and the lights in the room are off except for its red glow and a few warm lamps. One hand is raised in a peace sign. Calm, cinematic, slight film grain, tall 9:16 format. No logos, no prices, no extra text."
+    }
+  ],
+  "tips": [
+    "A photo taken from behind gives the best result, because the AI doesn't have to guess your face.",
+    "AI often misspells words. Ask for the picture with no title, then type it on yourself.",
+    "For a business post, say in the caption what the year meant for you and thank your customers. Keep it honest.",
+    "Say in your caption if you used AI to make the picture."
+  ],
+  "tags": ["year-in-review", "new-year", "music", "image", "business"]
+}
