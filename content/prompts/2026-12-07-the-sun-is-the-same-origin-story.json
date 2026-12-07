@@ -1,0 +1,40 @@
+{
+  "slug": "the-sun-is-the-same-origin-story",
+  "title": "\"The sun is the same\": then-and-now photos that show how your passion became your work",
+  "published": "2026-12-07T12:37:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Pair old photos of you with new ones to show how a childhood love turned into what you do now. AI helps you pick the pairs and write the lines.",
+  "why": "Later's Instagram Reels trend list for December 4, 2026 includes \"The sun is the same\": creators pair throwback photos with recent ones to show how their passions, skills or dreams became their current work, set to a slow 1970s rock track. It suits founders, creators and service businesses as an origin story. Our earlier then-and-now packs compared faces and places; this one is about where your work came from.",
+  "steps": [
+    "Find 3 to 5 old photos of you doing something you loved as a kid or teen: drawing, baking, fixing bikes, playing shop. Ask family to dig through albums if you need to.",
+    "Take or find a recent photo for each one that matches it: same kind of moment, now as your job or main hobby. Try to copy the pose or angle.",
+    "Paste the main prompt into ChatGPT, Gemini or Claude with a short note about each pair. It will suggest the order and a short on-screen line for each.",
+    "In your video app, show each old photo, then its new match, with the line on screen. Pick a slow, reflective song from the app's sound library so the music is licensed."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: pairs and on-screen lines",
+      "text": "I'm making a short then-and-now video that shows how something I loved as a kid became what I do today. Here are my photo pairs: [Pair 1: old photo of ___ / new photo of ___]. [Pair 2: ...]. [Pair 3: ...]. Put the pairs in the order that tells the clearest story, ending on the strongest one. For each pair, write one short on-screen line for the old photo and one for the new photo. Keep each line under 8 words. Make them warm and a little funny, not boastful. Then suggest one opening line and one closing line. Use plain English and Canadian spelling."
+    },
+    {
+      "label": "Variation: clean up a faded old photo",
+      "text": "I'm attaching an old, faded photo of me as a child. Restore it gently: fix the colour fade, scratches, dust and blur. Keep my face, hair, clothes, the room and everything in it exactly as they are. Don't add or remove anything, don't change my expression, and don't make it look modern. Keep a soft, natural film look. Same size and framing as the original."
+    },
+    {
+      "label": "Variation: caption and hook ideas",
+      "text": "I'm posting a then-and-now video about how my childhood love of [hobby] turned into [my job / my side business / my main hobby]. Write 5 short hook lines for the first second of the video, under 7 words each. Then write a 2-sentence caption that tells the story honestly and ends with a friendly question for viewers about what they loved as kids. No hashtags, no emojis."
+    },
+    {
+      "label": "Variation for a small business: our origin story",
+      "text": "I run [business type] in [city]. I'm making a short then-and-now video to show how the business started. Here is what I have: [old photos, e.g. me at the kitchen table with my first batch, the first market stall, the empty shop on day one] and [new photos, e.g. the shop today, the team (all agreed to be shown), a busy morning]. Put them in pairs and in story order. Write one short on-screen line for each photo, under 8 words. Keep it honest: no sales numbers, customer counts or claims I can't back up. End with a simple thank-you line to our customers."
+    }
+  ],
+  "tips": [
+    "Matching the pose or angle in the new photo makes the cut feel satisfying. Hold your phone where the old camera was.",
+    "Three strong pairs beat six weak ones. Keep the video under 20 seconds.",
+    "Only show friends, family or staff who have said yes to being in it.",
+    "If you restore an old photo with AI, compare it with the original and say in your caption that it was cleaned up."
+  ],
+  "tags": ["then-and-now", "origin-story", "nostalgia", "reels", "business"]
+}
