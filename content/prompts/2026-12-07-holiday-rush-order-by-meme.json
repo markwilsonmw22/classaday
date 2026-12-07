@@ -1,0 +1,40 @@
+{
+  "slug": "holiday-rush-order-by-meme",
+  "title": "Holiday rush meme: a funny clip about the chaos that ends with your real \"order by\" date",
+  "published": "2026-12-07T00:39:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Small business owners joke about the December rush, then end with a clear reminder to book or order. AI writes the captions, shots and final card.",
+  "why": "SocialPilot's TikTok trends list for December 1 to 10, 2026 includes the \"Holiday-Rush Meme\": a quick, relatable clip about small-business holiday chaos that ends with a booking or order reminder. In Canada, timing is real: Canada Post's November 12 release lists December 10 as the last day for Regular Parcel shipping across the country.",
+  "steps": [
+    "Check your real dates first: your last booking slot, your last order day, and your carrier's cutoff for where you ship.",
+    "Use the main prompt to get a few meme captions and an ending card with your real date.",
+    "Film one short, funny clip of the rush: a stack of boxes, a full calendar, you running between tables. Your phone's video editor or a meme template works fine.",
+    "Put the caption on top, end on the reminder card, and post. Repeat with a new joke as each deadline gets closer."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: meme captions plus the reminder",
+      "text": "I run [business type, e.g. a home bakery / a dog grooming shop / an online candle shop] in [city], Canada. I want a short, funny meme video about the December rush. Write 8 on-screen captions in the style of 'Small business owners right now:' or 'Me trying to fit everyone in before Christmas:'. Each one under 12 words. Keep the joke on me and my day, never on customers. Then write one closing text card that says, plainly: [your real deadline, e.g. 'Last day to order for Christmas pickup: December 19']. Plain English, Canadian spelling."
+    },
+    {
+      "label": "Variation: shot ideas for the clip",
+      "text": "I'm filming a 6 to 8 second funny 'holiday rush' clip for my [business type]. I'll film on my phone, alone, in my [shop / kitchen / studio]. Give me 6 simple shot ideas that show the busy season in a playful way, using things I already have (boxes, tape, a calendar, an oven timer, a stack of orders). For each, say what to film in one sentence and which caption from a meme would suit it."
+    },
+    {
+      "label": "Variation: a countdown series with real dates",
+      "text": "Here are my real December dates: [list them, e.g. last shipping day across Canada Dec 10, last local delivery Dec 20, last pickup Dec 23]. Plan 4 short holiday-rush meme posts, one before each date. For each post, give a funny caption (under 12 words), a simple shot to film, and an end card that states the date clearly. Use only the dates I gave you. No fake urgency like 'only 2 left' unless I tell you it's true."
+    },
+    {
+      "label": "Variation: a calm 'we're full' update",
+      "text": "My [salon / grooming shop / studio] is fully booked until [date]. Write 4 light, funny captions for a short clip that shares this without sounding stressed or rude. Then write a friendly end card that says what people can still do: [e.g. join the waitlist, buy a gift card, book for January]. Keep it kind and honest."
+    }
+  ],
+  "tips": [
+    "Only use dates and offers that are true. Check your carrier's current cutoffs before you post.",
+    "Laugh at your own chaos, not at customers. That's what makes it relatable.",
+    "Put the date on screen for at least two seconds so people can read it.",
+    "Pin the post with your final cutoff so new visitors see it first."
+  ],
+  "tags": ["holiday", "small-business", "meme", "christmas", "business"]
+}

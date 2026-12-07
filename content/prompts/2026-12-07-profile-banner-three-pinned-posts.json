@@ -1,0 +1,40 @@
+{
+  "slug": "profile-banner-three-pinned-posts",
+  "title": "Profile banner: one wide picture split across your three pinned posts",
+  "published": "2026-12-07T00:38:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Make one wide banner image with AI, cut it into three tall pieces, and pin them so your profile's top row reads as one picture.",
+  "why": "SocialPilot's TikTok trends list for December 1 to 10, 2026 shows #tiktokbanner as rising, with creators showing off profile banners. GridStats' guide (updated November 29, 2026) explains the usual method: three pinned posts that line up as one image. It found no official banner setting in TikTok's help pages.",
+  "steps": [
+    "Use the main prompt to make one wide image with three clear sections. Keep the important parts (faces, words) away from the top and bottom edges.",
+    "Cut it into three equal tall pieces. Any free photo-split or grid app does this, or ask ChatGPT to split the image for you.",
+    "Post each piece as its own post (a short clip with that piece as the cover works too). Post the right piece first, then the middle, then the left.",
+    "Pin all three. Check your profile and re-pin if the order looks wrong. Order can vary, so always check."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: your personal banner",
+      "text": "I'm attaching a photo of me. Keep my face, hair and skin tone exactly as they are. Make one very wide image, 3 times as wide as a tall phone screen (3240 x 1920 pixels). It must look like one continuous scene that can be cut into three equal vertical strips. Put me in the middle strip, from the chest up, looking at the camera. Fill the left and right strips with things that show what I post about: [your topics, e.g. hiking trails, my dog, home baking]. Soft, clean light and a simple colour palette of [two or three colours]. Keep faces and key objects in the middle part of the height, away from the top and bottom 15%. No text, no logos, no borders."
+    },
+    {
+      "label": "Variation: big name across all three",
+      "text": "Make one wide image, 3240 x 1920 pixels, that will be cut into three equal vertical strips and shown side by side. Spell [YOUR NAME or 3-letter word] in large, bold letters across the middle of the image, so roughly one-third of the word sits in each strip. Background: [describe it, e.g. a snowy forest at dusk with warm cabin lights]. Make sure no letter is cut in half at the two strip edges, at about 1080 and 2160 pixels across. Keep the letters in the middle part of the height. High contrast so it's easy to read when small. No logos."
+    },
+    {
+      "label": "Variation: winter holiday version",
+      "text": "I'm attaching a photo of me. Keep my face, hair and skin tone exactly as they are. Make one wide 3240 x 1920 pixel winter scene that can be cut into three equal vertical strips. Left strip: a snowy street with soft string lights. Middle strip: me in a cosy knit sweater, smiling, holding a warm drink. Right strip: a window with a lit tree and falling snow. Warm, soft light and gentle film grain. Keep my face in the middle part of the height. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: shop banner",
+      "text": "I run [business type] in [city]. I'm attaching photos of [our shop / our products / our team, all of whom agreed]. Make one wide 3240 x 1920 pixel image that can be cut into three equal vertical strips. Left strip: [our best product]. Middle strip: [our shopfront or team]. Right strip: [a second product or our workspace]. Use our colours: [colours]. Keep everything true to the photos. Don't invent products or add awards, ratings or prices. Keep the main subjects in the middle part of the height. No text, no logos (I'll add our name myself)."
+    }
+  ],
+  "tips": [
+    "Ask for the image without text, then add your words in your phone's editor. AI often misspells words.",
+    "Look at it shrunk down before you post. Your profile shows each piece small, so bold shapes beat fine detail.",
+    "Your profile crops the top and bottom of each post. Keep faces in the middle so nothing important gets cut off.",
+    "Say in your caption if you used AI to make the picture."
+  ],
+  "tags": ["profile", "banner", "tiktok", "how-to", "business"]
+}
