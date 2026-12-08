@@ -1,0 +1,40 @@
+{
+  "slug": "santa-crane-chimney-delivery",
+  "title": "Santa's hardest delivery: a crane lowers your giant gift onto the chimney",
+  "published": "2026-12-08T00:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "ChatGPT"],
+  "summary": "Santa guides a crane as it lowers a huge wrapped gift (your pet, your product, your dream thing) onto a snowy chimney. One photo, ten seconds.",
+  "why": "MakeViral's trend page says this Instagram reel format was posted on December 5, 2026 and had about 8.86 million plays by December 6. In it, a crane lowers an oversized gift onto a snowy rooftop chimney while Santa waves it down. It also tracks fast copies the same week, including a helicopter version. None of our holiday packs has a rooftop delivery yet.",
+  "steps": [
+    "Pick your gift: a photo of your pet, your product, a wrapped box, or something you're saving up for. Use your own photo, not someone else's.",
+    "Make the starting frame with the first prompt in ChatGPT or Gemini, or skip it and upload your photo straight to the video tool.",
+    "Use the video prompt in an image-to-video tool. Ask for a vertical 9:16 clip about 10 seconds long.",
+    "Add a short caption like \"Santa said it'll fit\" and your favourite holiday sound."
+  ],
+  "prompts": [
+    {
+      "label": "Starting frame (image)",
+      "text": "Use my photo as the gift. Show it giant-sized, wrapped with thick red ribbon tied in a big bow, hanging from the hook of a tall yellow construction crane. It's dangling above the snowy roof of a cosy two-storey house at dusk, right over a brick chimney with smoke curling out. Santa in a classic red suit stands on the roof beside the chimney, one arm raised to guide it down. Soft snow is falling, warm lights glow in the windows, and the sky is deep blue. Wide shot from street level, looking up. Realistic, cinematic, vertical 9:16."
+    },
+    {
+      "label": "Main video prompt (image-to-video)",
+      "text": "The crane slowly lowers the huge ribbon-wrapped gift toward the chimney. Santa waves it in with both hands, leans to check the gap, then gives a thumbs-up as the gift wobbles and lands neatly on top of the chimney with a soft puff of snow. Snow keeps falling. The camera starts wide from the street and pushes gently upward. Keep the gift looking exactly like my photo. Smooth, realistic motion, about 10 seconds, vertical."
+    },
+    {
+      "label": "Variation: helicopter drop",
+      "text": "Same snowy rooftop at dusk, but a red helicopter hovers above with its lights blinking and lowers my giant gift on a long cable. Santa holds his hat against the wind from the blades, points left, then right, then cheers as the gift settles onto the chimney. Snow swirls in the downdraft. Camera slowly circles the roof. About 12 seconds, vertical, realistic."
+    },
+    {
+      "label": "Variation: small business delivery",
+      "text": "Use my product photo as the gift. Show it giant-sized with a red ribbon, lowered by a crane onto a snowy chimney while Santa guides it down and then reads a large gift tag that says \"[your shop name]\". Plain, readable lettering on the tag. Cosy winter town in the background, warm window lights. About 10 seconds, vertical. Keep the product's shape and colours exactly as in my photo, with no extra logos or text."
+    }
+  ],
+  "tips": [
+    "A photo with a plain background works best. The tool can cut out the gift more cleanly.",
+    "If the gift changes shape mid-clip, regenerate with \"keep the gift exactly the same\" near the start of the prompt.",
+    "Pets look funniest sitting calmly in a giant gift box rather than hanging on their own.",
+    "Skip real car badges and brand logos. Describe the colour and shape instead."
+  ],
+  "tags": ["christmas", "santa", "image-to-video", "funny", "business"]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "shortest-day-window-time-lapse",
+  "title": "The shortest day: your window view from sunrise to dark in 8 seconds",
+  "published": "2026-12-08T00:37:00Z",
+  "kind": "video",
+  "tools": ["Veo", "Kling", "Runway", "ChatGPT"],
+  "summary": "Mark the December 21 solstice with one photo of your view: AI turns it into a quick sunrise-to-dark time-lapse, captioned with your real daylight hours.",
+  "why": "FOX 29 reports the 2026 winter solstice lands on Monday, December 21, at 3:50 p.m. EST, which is 12:50 p.m. Pacific. It's the shortest day of the year across Canada. This pack is a ready-made way to mark it, not a trend we've seen take off yet.",
+  "steps": [
+    "Take a photo out your window, off your balcony, or of your shop front, in daylight.",
+    "Look up your city's sunrise and sunset times for December 21. Only use real numbers.",
+    "Use the main prompt in an image-to-video tool to make the time-lapse.",
+    "Add your caption (for example, \"Under 9 hours of daylight in [your city] today\", using your real numbers) and post it on the day."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt (image-to-video)",
+      "text": "Turn my photo into a smooth time-lapse of one short winter day. Start in pale blue pre-dawn light, then a low golden sun rises at the edge of the frame and crosses the sky in a short, low arc. Shadows stretch long across the snow. The light turns pink and orange, the sun sets early, and the scene drops into deep blue night as windows and streetlights switch on one by one. Keep the camera locked and everything in my photo the same, only the light and sky change. 8 seconds, vertical 9:16."
+    },
+    {
+      "label": "Variation: candle on the sill",
+      "text": "Same time-lapse of my window view, from sunrise to night. In the foreground on the windowsill, a single candle in a glass jar is unlit during the day. As the sky goes dark it lights itself with a soft flicker, and its warm glow reflects in the glass. Calm, quiet mood. Locked-off camera. 8 seconds, vertical."
+    },
+    {
+      "label": "Variation: caption ideas (text)",
+      "text": "Today is the winter solstice, the shortest day of the year. In [your city], the sun rises at [time] and sets at [time]. Write 6 short, upbeat captions (under 15 words each) for a time-lapse of my window view. Mention that the days start getting longer tomorrow. Plain English, Canadian spelling, no hashtags."
+    },
+    {
+      "label": "Variation: small business \"longest night\" hours",
+      "text": "Turn my photo of my shop front into a time-lapse from a snowy winter morning to dark. As night falls, the window lights glow warm and a hand-lettered sign in the window becomes readable: \"Open late tonight: [your real hours]\". Locked camera, only the light changes. 8 seconds, vertical."
+    }
+  ],
+  "tips": [
+    "A photo with lots of sky gives the AI room to move the sun.",
+    "Check that nothing in your view moves or melts strangely. If it does, add \"keep every building and tree exactly the same\".",
+    "Post close to 3:50 p.m. Eastern (12:50 p.m. Pacific) if you want to land right on the solstice moment.",
+    "Only share opening hours you'll really keep."
+  ],
+  "tags": ["winter", "solstice", "image-to-video", "time-lapse", "business"]
+}

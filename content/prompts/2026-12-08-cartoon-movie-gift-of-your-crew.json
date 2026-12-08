@@ -1,0 +1,40 @@
+{
+  "slug": "cartoon-movie-gift-of-your-crew",
+  "title": "Your crew as a cartoon movie scene: a 15-second video gift",
+  "published": "2026-12-08T00:37:00Z",
+  "kind": "video",
+  "tools": ["Higgsfield", "Kling", "ChatGPT", "Gemini"],
+  "summary": "Turn photos of your family or friends, plus a photo of a place you love, into a short animated cartoon scene you can send as a holiday gift.",
+  "why": "Higgsfield launched Isekai on December 3, 2026: a video model that turns up to four people's photos and an optional location photo into a 10, 15 or 30 second cartoon video. Higgsfield pitches it as a personal gift for birthdays, anniversaries and holiday greetings. Our earlier cartoon packs star one person; this one puts your whole group in your own real place.",
+  "steps": [
+    "Get a clear, front-facing photo of each person (up to four), and ask them first. Add one photo of a place that matters: your kitchen, the cottage dock, your street.",
+    "In Higgsfield, pick a scene from the Isekai menu and drop each photo into a character slot. In other tools, make a cartoon still first with the image prompt, then animate it.",
+    "Use the video prompt to describe the action. Keep it to one simple moment.",
+    "Send it privately as a gift, or post it with everyone's okay."
+  ],
+  "prompts": [
+    {
+      "label": "Cartoon still of the group (image)",
+      "text": "Turn the people in these photos into a warm, hand-drawn style 2D cartoon. Soft rounded shapes, big expressive eyes, clean outlines, gentle painted shading. Keep each person recognisable: hair, glasses, skin tone, smile. Put them together in the place shown in my location photo, redrawn in the same cartoon style, on a snowy evening with warm lights. Everyone is laughing and leaning in together. No text, no logos. Vertical 9:16."
+    },
+    {
+      "label": "Main video prompt (animate the still)",
+      "text": "Animate this cartoon scene like a short holiday movie moment. Snow drifts past the window. One person carries in a tray of hot chocolate, trips on the rug, and everyone dives to catch the mugs. They catch them all, freeze, then burst out laughing and clink mugs. Bouncy, playful cartoon motion with squash and stretch. Camera stays wide, then slowly pushes in on the group. 15 seconds, vertical."
+    },
+    {
+      "label": "Variation: friends' road trip",
+      "text": "Cartoon version of my friends in these photos squeezed into a small old car, driving down a snowy country road past pine trees at sunset. They sing along, one person waves an arm out the window, the car hits a bump and everyone bounces in their seats. Hand-drawn 2D style, warm colours, playful motion. 10 seconds, vertical."
+    },
+    {
+      "label": "Variation: small business thank-you",
+      "text": "Turn my team's photos and a photo of our shop into a cartoon scene. The team stands behind the counter as the door opens, snow blows in, and they all wave and throw a handful of paper snowflakes in the air. A hand-drawn banner across the top says \"Thank you for a great year\". Warm, hand-drawn 2D style, bouncy motion. 10 seconds, vertical."
+    }
+  ],
+  "tips": [
+    "Only use photos of people who said yes. Kids' photos stay in private messages.",
+    "One clear action reads better than a busy story in 15 seconds.",
+    "Describe the look you want (soft shapes, big eyes, painted shading) instead of naming a studio or show.",
+    "If a face drifts, use a sharper, better-lit photo for that person and regenerate."
+  ],
+  "tags": ["cartoon", "image-to-video", "family", "gift-ideas", "business"]
+}
