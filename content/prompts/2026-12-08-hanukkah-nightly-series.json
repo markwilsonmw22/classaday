@@ -1,0 +1,40 @@
+{
+  "slug": "hanukkah-nightly-series",
+  "title": "Night by night: plan a short Hanukkah post for each night that's left",
+  "published": "2026-12-08T18:38:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Use AI to plan a small nightly Hanukkah series, a lighting, a recipe, a gift idea, and write the short caption for each night.",
+  "why": "SocialPilot's TikTok trend list, updated December 8, 2026, lists Hanukkah (sundown December 4 to nightfall December 12) as a cultural moment this week, with menorah lightings, recipes and nightly gift ideas posted as an eight-night series, and #hanukkah rising. Our earlier Hanukkah pack was a single greeting card; this one is a nightly series for the nights still to come.",
+  "steps": [
+    "Tell the AI which night you're starting from and what your family really does.",
+    "Pick one idea per night. Keep each one small: one clip or one photo.",
+    "Film it on the night, by candlelight if you can, and add the caption from the plan.",
+    "Number your posts (\"Night 5 of 8\") so people can follow along."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: plan the nights I have left",
+      "text": "I want to post a short Hanukkah series, one post per night. I'm starting on night [number] of 8. Our family usually [list what you really do: foods, games, songs, traditions]. Give me one simple post idea per night for the nights that are left. Mix it up: a candle lighting moment, a recipe, a small gift idea, a game, something kind for someone else. One line per idea, plus a short warm caption under 20 words. Respectful, friendly tone. Don't explain the holiday unless I ask."
+    },
+    {
+      "label": "Variation: one recipe, one clip",
+      "text": "I'm making [latkes / sufganiyot / another family dish] tonight. Turn my recipe below into a 6-shot plan for a 20-second video: one line per shot, from ingredients to the first bite. Then write a 2-line caption. Keep my recipe exactly as written; don't change amounts. Recipe: [paste your recipe]."
+    },
+    {
+      "label": "Variation: small gifts for each night",
+      "text": "Suggest 8 small, low-cost Hanukkah gift ideas for [who: kids, a partner, coworkers], one per night. Mix homemade, experiences and small treats. One line each, plus a 1-line note I could write on the tag. No brand names."
+    },
+    {
+      "label": "Variation: small business nightly post",
+      "text": "I run [type of business] in [town]. Write 4 short Hanukkah posts, one for each of the last 4 nights, that wish our community well and share something real we offer: [list real products, hours or events]. Warm, simple tone, under 40 words each. No sales pressure, no made-up deals."
+    }
+  ],
+  "tips": [
+    "Never leave lit candles unattended while you're filming. Set up the shot first, then light.",
+    "Candlelight is dim. Turn off overhead lights, hold the phone steady and tap to focus on the flames.",
+    "Started late? That's fine. \"Night 5 of 8\" is still a series.",
+    "Ask family members before you post them, and keep kids' faces out if they'd rather."
+  ],
+  "tags": ["hanukkah", "holiday", "family", "series", "business"]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "christmas-nails-try-on",
+  "title": "Christmas nails try-on: see holiday designs on your own hand before you book",
+  "published": "2026-12-08T18:36:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Snap your hand, let AI paint five holiday nail designs on it, then post the lineup and ask followers to pick your next set.",
+  "why": "SocialPilot's TikTok trend list, updated December 8, 2026, has #christmasnails as a peaking hashtag this week. This pack uses AI image editing to try designs on your own hand first, so you can show options and let people vote.",
+  "steps": [
+    "Take a clear photo of your hand on a plain table in daylight, fingers slightly apart.",
+    "Upload it with the main prompt and ask for one design at a time, so each one stays neat.",
+    "Put your favourites side by side in a carousel or a quick 5-second slideshow.",
+    "Ask followers to vote in the comments, then show your real set in the last slide once it's done."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: try a holiday design on my hand",
+      "text": "Edit this photo of my hand. Keep my hand, skin, rings and the background exactly the same. Only change my nails: give them a short almond shape with a glossy deep red base, a thin gold line near the tip, and one tiny white snowflake on the ring finger. Make it look like a real salon manicure with soft daylight reflections. No extra fingers, no text."
+    },
+    {
+      "label": "Variation: five-design lineup",
+      "text": "Using this photo of my hand, make 5 separate versions with different holiday nail designs. Keep everything except the nails the same. 1: frosty pale blue with silver glitter tips. 2: forest green with a matte finish and one gold star accent. 3: candy cane red and white stripes on two nails, plain red on the rest. 4: milky white with tiny painted holly leaves. 5: deep plum chrome with a soft shine. Label each one 1 to 5 in small plain numbers in the corner."
+    },
+    {
+      "label": "Variation: match my outfit",
+      "text": "Here are two photos: my hand and the outfit I'm wearing to a holiday party. Suggest 3 nail designs that go with the outfit's colours, explain each in one short line, then edit my hand photo to show the one you like best. Keep my hand and background unchanged."
+    },
+    {
+      "label": "Variation: small business \"pick our holiday set\"",
+      "text": "I run a nail studio. Here's a photo of a plain practice hand on our counter. Show 4 holiday nail concepts on it that our team could really do: [list the colours, finishes and add-ons you offer]. Keep the counter and lighting the same. Add a small label in the corner of each image: \"Concept 1\" to \"Concept 4\". Then write a short caption asking clients to vote for the set we add to our December menu. No prices, no fake urgency."
+    }
+  ],
+  "tips": [
+    "Ask for one change at a time. Saying \"keep everything else the same\" stops the AI from redrawing your hand.",
+    "If the fingers come out odd, try again with a photo where your fingers are spread a little more.",
+    "Business owners: label AI images as concepts, and only post real photos as your finished work.",
+    "Show your nail tech the picture you picked. It's an easy way to explain what you want."
+  ],
+  "tags": ["christmas", "nails", "beauty", "try-on", "business"]
+}

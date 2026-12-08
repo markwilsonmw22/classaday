@@ -1,0 +1,40 @@
+{
+  "slug": "locked-in-winter-workout-clip",
+  "title": "\"Locked in\": a winter workout plan from AI, and the hype clip to go with it",
+  "published": "2026-12-08T18:37:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Ask AI for a short winter workout that fits your week, then film a quick \"locked in\" clip of you getting ready and doing it.",
+  "why": "SocialPilot's TikTok trend list for December 1 to 10, 2026 has a rising breathing-chant sound (\"Huss Huss Huss\", 155.5K videos) used for \"locked in\" gym and run clips. This pack has AI plan the session and the on-screen text, so the clip shows a real workout.",
+  "steps": [
+    "Tell the AI how much time you have, where you'll train and what gear you own.",
+    "Pick one session from the plan and do it this week.",
+    "Film 4 to 6 short clips: shoes on, the cold walk out, the hardest moment, the finish.",
+    "Add the trending sound in the app, plus one line of on-screen text from the caption prompt."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: my locked-in week",
+      "text": "Make me a simple 7-day winter workout plan. I have [minutes] minutes a day, I'll train [at home / at a gym / outside], and I own [list gear, or \"no gear\"]. My level is [beginner / some experience / regular]. Include 2 rest or easy days. For each day, give one line: the session name and what to do. Keep it short and realistic. Add one line reminding me to warm up, go at my own pace and stop if anything hurts."
+    },
+    {
+      "label": "Variation: snowy-day backup",
+      "text": "It's snowing and I can't get to the gym. Give me a 20-minute workout I can do in a small living room with no equipment and no jumping (I have neighbours below). List the moves with reps or times, in order, one line each. End with a 3-minute cool-down."
+    },
+    {
+      "label": "Variation: on-screen text and captions",
+      "text": "I'm posting a 10-second \"locked in\" clip of my [workout, e.g. 6 a.m. winter run]. Write 6 short on-screen text ideas, under 7 words each, that sound focused and a little funny, like \"-12 outside. Still going.\" Then write 3 one-line captions. No hashtags, no promises about results."
+    },
+    {
+      "label": "Variation: small business \"locked in\" class promo",
+      "text": "I run [gym, studio or running club] in [town]. Write a shot list for a 10-second \"locked in\" clip of our real [class or session]: 5 quick shots, each one line, showing members (who've agreed to be filmed) warming up, working hard and finishing. Then write a short caption inviting people to try a class, using only our real details: [schedule, price or free trial if you have one]. No before-and-after body claims, no fake urgency."
+    }
+  ],
+  "tips": [
+    "The clip works best when it's real. Film your actual session, not a staged one.",
+    "Cold mornings look great on camera: breath clouds, frosty shoes, a dark street with one light.",
+    "Ask before filming other people at the gym. Many gyms have rules about it.",
+    "AI plans are a starting point. If you're new or have an injury, check with a professional first."
+  ],
+  "tags": ["fitness", "locked-in", "winter", "captions", "business"]
+}
