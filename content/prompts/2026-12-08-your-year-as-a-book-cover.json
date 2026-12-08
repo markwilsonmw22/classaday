@@ -1,0 +1,40 @@
+{
+  "slug": "your-year-as-a-book-cover",
+  "title": "Your 2026 as a book: a cover and back-page blurb for the year you really had",
+  "published": "2026-12-08T06:37:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Turn your year into a pretend novel: AI writes a title and blurb from your real highlights, then designs a cover with your photo on it.",
+  "why": "Spotify's 2026 Wrapped, out on December 2, added a \"Your Year as a Book\" card that gives each listener a made-up novel title, Gulf News reports. Gizmodo notes that sharing Wrapped stats has become an annual tradition. This pack lets you make the same kind of book cover from your whole year, not just your music.",
+  "steps": [
+    "Write down 5 to 8 real moments from your year: trips, new jobs, wins, funny fails, a new pet.",
+    "Paste them into the title-and-blurb prompt and pick the title you like best.",
+    "Upload a photo of yourself (or your pet, or your shop) and use the cover prompt with your chosen title.",
+    "Post the cover and blurb as a two-slide carousel, and ask friends what their book would be called."
+  ],
+  "prompts": [
+    {
+      "label": "Step 1: title and blurb (text)",
+      "text": "Here are the real highlights of my year: [list 5 to 8 moments]. Pretend my year is a novel. Give me 5 possible book titles (2 to 5 words each, a mix of funny and heartfelt) and a short genre label for each, like \"cosy comedy\" or \"slow-burn adventure\". Then write a 60-word back-cover blurb for the title I'd most likely pick. Only use what I told you. Don't invent events. Plain English, Canadian spelling."
+    },
+    {
+      "label": "Step 2: the book cover (image)",
+      "text": "Design a paperback novel cover using the person in my photo as the main character. Keep their face, hair and features exactly the same. Title: \"[your title]\". Author line: \"by [your first name]\". Add a small genre line at the top: \"[your genre label]\". Show them in a scene that hints at the year: [one key moment, e.g. standing on a snowy dock with a suitcase]. Soft painted look, warm and cool colours, clean modern serif lettering, a slightly worn paper texture. Portrait 2:3, all text spelled exactly as written."
+    },
+    {
+      "label": "Variation: back cover with the blurb",
+      "text": "Make the matching back cover for the same book. Same colours and paper texture as the front. Put this blurb in the middle in a clear serif font: \"[paste your blurb]\". Add three tiny line drawings along the bottom that match my year: [e.g. a coffee cup, a moving box, a dog]. No barcode, no price, no reviews or quotes. Portrait 2:3."
+    },
+    {
+      "label": "Variation: small business \"Our year as a book\"",
+      "text": "Design a novel cover for my small business's year, using my photo of the shop front or products. Title: \"[your title, e.g. The Year We Doubled the Muffins]\". Author line: \"by the team at [business name]\". Show the shop as a cosy story setting with a hint of [one real milestone]. Warm, hand-painted look with clean lettering. Portrait 2:3, text spelled exactly as written. No made-up quotes, ratings or customer numbers."
+    }
+  ],
+  "tips": [
+    "Real, specific moments make the funniest titles. \"Went to Moncton twice\" beats \"travelled a lot\".",
+    "If the lettering comes out wrong, ask the AI to redo only the text and keep the picture.",
+    "Leave off fake review quotes and \"bestseller\" badges. Your year is good enough as it is.",
+    "Only put friends or family on the cover if they've said yes."
+  ],
+  "tags": ["year-in-review", "selfie", "book-cover", "carousel", "business"]
+}

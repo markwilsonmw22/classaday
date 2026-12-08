@@ -1,0 +1,40 @@
+{
+  "slug": "winter-side-quest-list",
+  "title": "Side quest of the week: AI picks a tiny adventure near you, you film it",
+  "published": "2026-12-08T06:37:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Ask AI for small, cheap winter \"side quests\" in your own area, do one, and post a short clip of the little adventure.",
+  "why": "SocialPilot's Instagram Reels trend list for December 2 to 10, 2026 has a relaxed, upbeat sound at its peak (339K Reels) that people use for \"side quest\" clips: short posts about small adventures. This pack uses AI to come up with the side quest, so you always have something to film.",
+  "steps": [
+    "Tell the AI your town or neighbourhood, your budget and how much time you have.",
+    "Pick one side quest from the list and go do it this week.",
+    "Film 4 to 6 short clips: getting ready, the trip there, the small moment, the reward.",
+    "Post it with a \"Side quest:\" caption and the chosen quest. Ask followers to suggest the next one."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: my side quest list",
+      "text": "I live in [town or neighbourhood]. Give me 10 small winter side quests I could do this week in under 2 hours, for under $[budget]. Mix it up: something outdoors, something tasty, something creative, something kind, and something a little silly. Keep each one to one line, starting with a verb. Only suggest the kinds of places most towns have (a park, a library, a bakery, a lookout). Don't name specific businesses. Tell me to check hours and weather before I go."
+    },
+    {
+      "label": "Variation: side quest dice for the whole month",
+      "text": "Make me a numbered list of 20 tiny side quests for December in [my city], each under 1 hour and free or cheap. Mark the ones that work on a snowy day with (indoor). I'll roll dice or pick a number each weekend. Short, fun lines. Canadian spelling."
+    },
+    {
+      "label": "Variation: caption and on-screen text",
+      "text": "I just did this side quest: [what you did]. Write 5 short on-screen text ideas (under 8 words each) for a 15-second clip, and 3 one-line captions. Light, cheerful tone, a bit self-aware. No hashtags."
+    },
+    {
+      "label": "Variation: small business \"side quest stop\"",
+      "text": "I run [type of business] in [town]. Write 5 friendly \"side quest\" ideas that end at my shop, like \"walk the river trail, then warm up with a hot chocolate at our counter\". Only use offers I really have: [list real offers]. Then write a short caption inviting locals to try one and tag us. No fake urgency, no made-up deals."
+    }
+  ],
+  "tips": [
+    "The smaller the quest, the better the clip. \"Find the best view of the sunset\" is plenty.",
+    "Check the weather and dress for it. Short winter days mean less light after 4 p.m.",
+    "Film your reaction at the end. That's the moment people watch for.",
+    "Don't film strangers up close without asking."
+  ],
+  "tags": ["side-quest", "winter", "local", "captions", "business"]
+}
