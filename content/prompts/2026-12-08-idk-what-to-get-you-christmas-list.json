@@ -1,0 +1,40 @@
+{
+  "slug": "idk-what-to-get-you-christmas-list",
+  "title": "\"idk what to get you for Christmas\": the not-so-subtle wish list reel",
+  "published": "2026-12-08T12:37:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Open with \"idk what to get you for Christmas\", then show the things you'd love, one quick clip each. AI helps you pick the list and write the lines.",
+  "why": "Later's Instagram Reels trends page (entry added December 4, 2026) lists \"Christmas list\": creators open with the text \"idk what to get you for Christmas\", then show their favourite things as a playful, obvious wish list. Our earlier wish list pack was a still board; this one is a quick reel with a cheeky hook.",
+  "steps": [
+    "Use the main prompt to turn your real wishes into a short, varied list of 5 to 7 items.",
+    "Film the opening: a plain shot of you shrugging or scrolling, with the text \"idk what to get you for Christmas\" on screen.",
+    "Film one 1-second clip per item: hold it, point at it, or show it on your screen. Add the short on-screen line for each.",
+    "Post it with the caption from the prompt, and send the link to the people who always ask what you want."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: build the list and the lines",
+      "text": "I'm making a short reel that opens with the text 'idk what to get you for Christmas', then cuts to the things I'd actually love, one quick clip each. Here's my rough wish list: [list 8 to 12 things, big and small, for example warm socks, a book series, a cooking class, a new mug, concert tickets]. Pick the best 5 to 7 for a fun mix of sizes and prices. Put them in an order that builds, with one funny or very small item somewhere in the middle. For each, write an on-screen line of 2 to 6 words. Then write a caption under 25 words that's playful, not pushy. Plain words only."
+    },
+    {
+      "label": "Variation: the cosy, low-cost version",
+      "text": "Help me make an 'idk what to get you for Christmas' reel where every wish costs little or nothing. I'm [a little about you, for example a student in Halifax / a new parent / someone who loves winter walks]. Suggest 7 ideas like time together, a homemade treat, a skill someone could teach me, or a small thing under $20 in Canadian dollars. For each, give a 2 to 6 word on-screen line and an idea for a simple 1-second clip I can film at home."
+    },
+    {
+      "label": "Variation: for someone else",
+      "text": "My [partner / sister / best friend] never says what they want. Help me make a funny 'idk what to get you for Christmas' reel from their side, using things they've actually mentioned or love: [list]. Write 5 to 7 on-screen lines in a warm, teasing tone, and a short caption. Keep it kind. Nothing that pokes fun at their looks, money or private life. I'll check with them before I post it."
+    },
+    {
+      "label": "Variation for a small business: the gift guide",
+      "text": "I run a small [type of business] in [town]. I want an 'idk what to get them for Christmas' reel that works as a gift guide. Here are products we really sell, with prices in Canadian dollars: [list]. Pick 5 to 7 for different people (a host, a coworker, someone who has everything, a teen, a pet owner). For each, write a 2 to 6 word on-screen line and who it's for. Then write a caption under 30 words with our real last order or pickup date: [date]. No fake urgency, no discounts we haven't set, no made-up reviews."
+    }
+  ],
+  "tips": [
+    "Keep each item on screen for about a second. The joke is how fast and obvious the hints are.",
+    "Mix big and tiny wishes. A small, silly item in the middle gets the laugh.",
+    "Use daylight and a plain background so every item reads clearly on a phone.",
+    "If you're a business, only show products you have in stock, with the prices you really charge."
+  ],
+  "tags": ["christmas", "wish-list", "reels", "gift-ideas", "business"]
+}
