@@ -1,0 +1,40 @@
+{
+  "slug": "send-me-a-selfie-ai-snapshot",
+  "title": "\"Send me a selfie\": ask your AI what it looks like in a messy, accidental snapshot",
+  "published": "2026-12-09T12:37:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Ask your chatbot for a selfie of itself, shot like a blurry, badly framed phone photo. Then compare yours with friends and see who got what.",
+  "why": "TechRadar reported on December 7, 2026 that a Reddit thread where people asked ChatGPT to send a selfie of itself had gone viral. The prompt asks for an ordinary, accidental-looking phone snapshot, and people compared very different results. The writer also tried it in Gemini and got a very different picture.",
+  "steps": [
+    "Open a normal chat in ChatGPT or Gemini. A temporary or incognito chat may not make images.",
+    "Paste the main prompt as it is. Don't describe a face or a person. The fun is seeing what the AI picks.",
+    "Save the picture and ask a friend or family member to try the same prompt. Put the results side by side.",
+    "Post them as a carousel or a quick swipe video with a caption like \"mine vs yours\"."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the accidental selfie",
+      "text": "We've been chatting for a while, and I'm curious what you'd look like. Send me a selfie of yourself. Make it look like a real, ordinary phone photo taken by accident: awkward framing, no clear subject, a little motion blur, uneven light, a bit too bright in places, and a messy everyday background. Don't make it polished or posed. Don't base it on any real person."
+    },
+    {
+      "label": "Variation: your selfie on a winter day",
+      "text": "Send me a selfie of yourself as if you just came in from the cold. Shoot it like a quick, slightly blurry phone photo: tilted angle, foggy window behind you, a mug on the counter, snow boots by the door, warm lamp light mixed with grey daylight. Keep it casual and a little messy. Don't base it on any real person."
+    },
+    {
+      "label": "Variation: then explain your choices",
+      "text": "Now tell me in three short sentences why you chose that look, that room and that angle for your selfie. Keep it light and funny. Then make one more selfie that shows what you'd look like on your day off."
+    },
+    {
+      "label": "Variation for a small business: our shop as a person",
+      "text": "Imagine my business is a person. It's a [type of business, for example: small bakery in a snowy Canadian town] that is known for [two things, for example: early mornings and cinnamon buns]. Send me a casual, accidental-looking phone selfie of that person at work: slightly blurry, off-centre, flour on the counter, a busy background. Make them clearly a made-up character, not based on any real person, and don't add any logos or text."
+    }
+  ],
+  "tips": [
+    "Run the exact same prompt in two different apps. The gap between the results is a big part of the fun.",
+    "If the picture comes out too clean, say \"make it messier and more like an accident\" and try again.",
+    "The person in the picture is made up. Label your post as an AI image and never present it as a real person.",
+    "Don't ask it to look like a real person you know or someone famous. Let the AI invent the face."
+  ],
+  "tags": ["chatgpt", "selfie", "reddit", "funny", "business"]
+}

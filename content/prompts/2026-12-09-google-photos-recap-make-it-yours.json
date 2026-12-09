@@ -1,0 +1,40 @@
+{
+  "slug": "google-photos-recap-make-it-yours",
+  "title": "Your 2026 Recap is here: tidy the reel, then write a caption that sounds like you",
+  "published": "2026-12-09T12:37:00Z",
+  "kind": "text",
+  "tools": ["Google Photos", "Gemini", "ChatGPT", "Claude", "CapCut"],
+  "summary": "Google Photos has started rolling out its 2026 Recap. Swap and hide moments, then use AI to turn your stats into a caption people will actually read.",
+  "why": "Chrome Unboxed (December 7) and Business Today (December 9, 2026) report that Google Photos' third yearly Recap is rolling out worldwide on Android and iOS. It builds a highlight reel with stats like moments captured, selfie count and who you photographed most. With Gemini features on, it adds personal captions and themed stories, such as a job you unknowingly trained for. You can swap photos, hide moments or people, change the music and send it to CapCut templates. Our earlier Google Photos pack was about the Video maker; this one is about the Recap itself.",
+  "steps": [
+    "Update Google Photos. Look for your Recap in the Memories row at the top, or under Collections. It may take a few days to reach you.",
+    "Watch it once. Swap any photo you don't love, hide moments you'd rather keep private, and remove people who didn't say yes to being in a post.",
+    "Copy your real stats into one of the prompts below and let AI write your caption or a fun title for your year.",
+    "Share the reel with your caption, or send it to a CapCut template if you want more edits first."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: caption from my real stats",
+      "text": "Write three short captions for my 2026 photo recap video. Use only these real stats and details: [paste your stats, for example: 4,212 moments, 318 selfies, most-photographed: my dog, top place: the lake]. One caption funny, one warm, one under 10 words. Canadian spelling. No hashtags except one at the end. Don't invent any numbers."
+    },
+    {
+      "label": "Variation: the job I trained for this year",
+      "text": "Based on what I photographed most this year, give me a funny made-up job title I \"accidentally trained for\" in 2026, plus a one-line job description. Here's what's in my camera roll: [list the main subjects, for example: sunsets, my cat, coffee, receipts for the car, snowbanks]. Give me five options from silly to sweet. Keep it kind, nothing mean about me or anyone else."
+    },
+    {
+      "label": "Variation: what to keep and what to cut",
+      "text": "I'm editing my yearly photo recap and it's too long. Here is a list of the moments in it, in order: [list them]. Help me choose the 12 that tell the best story of my year, with a clear start, a middle and a strong ending. Tell me which ones to cut and why in one short line each."
+    },
+    {
+      "label": "Variation for a small business: our year in photos",
+      "text": "I run a [type of business, for example: small flower shop]. Write a short, friendly caption for a year-end recap video made from our 2026 photos. Real details to use: [for example: 3 new seasonal bouquets, our first market stall, the snow day we stayed open]. Thank our customers in one line. Under 50 words. Don't make up any sales numbers or customer counts."
+    }
+  ],
+  "tips": [
+    "Check every number before you post. If the Recap shows a stat you don't want public, like who you photographed most, leave it out.",
+    "Hide photos of kids or friends who haven't agreed to be in a public post. The Recap lets you remove specific people.",
+    "Gemini captions and themes only show up if Gemini features are turned on in Google Photos, and some features depend on where you live and your account.",
+    "Write the caption yourself last. Use AI for ideas, then change a few words so it sounds like you."
+  ],
+  "tags": ["year-in-review", "google-photos", "captions", "recap", "business"]
+}
