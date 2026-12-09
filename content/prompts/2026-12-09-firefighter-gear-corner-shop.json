@@ -1,0 +1,40 @@
+{
+  "slug": "firefighter-gear-corner-shop",
+  "title": "Firefighter era: you in full turnout gear, just grabbing a drink at the corner shop",
+  "published": "2026-12-09T18:40:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Veo", "CapCut"],
+  "summary": "Turn one photo into a short clip of you in black-and-yellow fire gear, putting on the helmet and posing by the drink fridges like it's a normal day.",
+  "why": "Remake the Trend added \"Firefighter AI Photo\" on December 6, 2026. It says the photo template spread on TikTok from December 3, with two early videos passing 43,000 and 39,000 plays, and counts 85 creators posting AI versions in the seven days to December 7. The fun is the contrast: hero gear, ordinary errand.",
+  "steps": [
+    "Pick a clear photo of yourself, waist-up or full-body, with your face well lit.",
+    "Make the still first with the photo prompt in ChatGPT or Gemini.",
+    "Use the video prompt in an image-to-video tool with that still as the first frame. Vertical 9:16, about 8 seconds.",
+    "Post it with a light caption, like \"just a normal day\", and keep it clear it's a dress-up edit."
+  ],
+  "prompts": [
+    {
+      "label": "Photo prompt: the corner shop still",
+      "text": "Turn my photo into a vertical 9:16 photo. Keep my face, hair and body shape exactly the same. I'm wearing full black firefighter turnout gear with bright yellow reflective stripes on the jacket and trousers, and black boots. I hold a plain black helmet under one arm. The gear has no names, numbers, badges or logos. I stand in the aisle of a bright little corner shop, in front of glowing glass fridges full of plain single-colour cans and bottles with blank labels. Relaxed pose, slight smile, clean bright light, sharp phone-camera look."
+    },
+    {
+      "label": "Video prompt: helmet on, peace sign",
+      "text": "Vertical 9:16 video, about 8 seconds, starting from my photo. I stand in a corner shop aisle in black-and-yellow firefighter gear with the helmet under my arm. I lift the helmet, put it on and tap the top. I make a peace sign beside one eye, then drop into a casual hand-on-hip pose and give a small smile. The fridges glow behind me. Keep my face the same as the photo. Calm, casual, one shot, no names or logos on the gear, no text."
+    },
+    {
+      "label": "Variation: two friends, same shift",
+      "text": "Vertical 9:16 photo using the two photos I've shared. Two friends stand side by side in a school hallway lined with plain lockers, both in black firefighter gear with yellow reflective stripes and no names or badges. One holds the helmet on their hip, the other gives a thumbs up. Keep both faces exactly the same as the photos. Bright, friendly, everyday mood."
+    },
+    {
+      "label": "Variation for a small business: your work gear, hero style",
+      "text": "Vertical 9:16 photo using my photo. Keep my face exactly the same. I'm wearing the real work clothes of my trade, [for example: a baker's apron and cap / a plumber's coveralls / a florist's apron], shot like a bold hero poster, but standing somewhere ordinary, like a corner shop aisle with glowing fridges. Relaxed pose, slight smile, bright light. No logos or brand names."
+    }
+  ],
+  "tips": [
+    "Say \"no names, numbers, badges or logos\" so the gear stays generic and doesn't copy a real fire service.",
+    "Keep it obviously a costume edit. Don't use it to claim you work as a firefighter, or anywhere it could fool people.",
+    "If the shop looks too real, ask for \"blank labels\" on every can and bottle.",
+    "Only use your own photo, or a friend's who has agreed."
+  ],
+  "tags": ["portrait", "dress-up", "image-to-video", "funny", "business"]
+}

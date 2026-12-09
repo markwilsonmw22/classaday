@@ -1,0 +1,40 @@
+{
+  "slug": "werewolf-selfie-snowy-road",
+  "title": "Werewolf selfie: a beast leaps out on a snowy road, and you just take a picture with it",
+  "published": "2026-12-09T18:40:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "A 10-second clip from one photo: a huge wolf-creature jumps out of the snowy trees, and you calmly snap a flash selfie with it and keep walking.",
+  "why": "Remake the Trend added \"Werewolf Selfie\" on December 8, 2026. It says the format spread on TikTok from December 5 to 6, counts 61 creators posting AI versions in the seven days to December 8, and says the template sound was on more than 2,400 videos. The joke is your calm reaction, not the scare.",
+  "steps": [
+    "Pick a clear, full-body or waist-up photo of yourself in winter clothes. A well-lit face matters most.",
+    "Paste the main prompt into an image-to-video tool with your photo as the reference. Vertical 9:16, about 10 seconds.",
+    "Watch for the selfie moment. If you look scared or the creature touches you, say \"calm and smiling, the creature stays a step away\" and try again.",
+    "Add a low, spooky hum and a deadpan caption, like \"he wanted a picture too.\""
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the calm selfie",
+      "text": "Vertical 9:16 video, about 10 seconds, starring the person in my photo. Keep my face and clothes exactly the same. Night, a long snowy road lit by old street lamps, dark snowy pine trees on one side, a bright full moon in a cold blue sky. I walk slowly toward the camera. A huge shaggy black wolf-creature with glowing amber eyes leaps out of the trees and lands in the snow beside me. I stop, totally unbothered, pull out my phone, lean in and take a smiling selfie with a bright flash while the creature leans over my shoulder and growls. I lower the phone, smile, and walk on past the camera. The creature stays standing in the snow, a little confused. Cinematic, one continuous shot, playful, no blood, no text."
+    },
+    {
+      "label": "Variation: two friends, one photo",
+      "text": "Vertical 9:16 video, about 10 seconds, using the two photos I've shared. Two friends walk arm in arm down a snowy road at night under street lamps. A giant furry wolf-creature with glowing eyes jumps out of the trees in front of them. Neither one flinches. One friend holds up a phone, they both squeeze in with the creature between them, and the flash goes off. They check the photo, nod, and keep walking. Keep both faces the same as the photos. Funny, deadpan, no blood, no text."
+    },
+    {
+      "label": "Variation: your pet meets the beast",
+      "text": "Vertical 9:16 video, about 8 seconds, starring the pet in my photo. Keep its markings exactly the same. A snowy road at night with glowing street lamps. A huge, shaggy wolf-creature leaps out of the trees and lands next to my pet. My pet looks up, totally calm, and sits beside it as if posing for a photo. A camera flash lights them both. The creature tilts its head, then sits down too. Gentle, funny, no blood, no text."
+    },
+    {
+      "label": "Variation for a small business: nothing scares our regulars",
+      "text": "Vertical 9:16 video, about 10 seconds, using my photo of our shop front at night. Snow falls past the lit windows. A huge furry wolf-creature with glowing eyes leaps out of the dark and lands by the door. Our worker in a plain apron steps outside, completely calm, and hands it a warm drink in a plain paper cup. The creature sniffs it, sits down on the bench outside and sips. Cosy, funny, one shot, no logos, no blood, no text."
+    }
+  ],
+  "tips": [
+    "Keep the creature a step away and say \"no blood\". It reads as a joke, and tools are less likely to block it.",
+    "The camera flash sells the moment. Ask for \"a bright phone flash that lights up both faces\".",
+    "Only use your own photo, or a friend's who has agreed. Leave little kids out of this one, since it can still look scary.",
+    "Clips change a little each run. Make two or three and keep the one where your face matches best."
+  ],
+  "tags": ["winter", "funny", "image-to-video", "night", "business"]
+}
