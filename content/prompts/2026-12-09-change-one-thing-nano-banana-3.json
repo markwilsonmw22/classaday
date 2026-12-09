@@ -1,0 +1,40 @@
+{
+  "slug": "change-one-thing-nano-banana-3",
+  "title": "Change just one thing: tap an object and swap it, the rest stays put",
+  "published": "2026-12-09T00:50:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "Flow"],
+  "summary": "Pick one thing in your holiday photo, like the sweater, the mug or the wall, and change only that. Then cut it out as a sticker or gift tag.",
+  "why": "Google released Nano Banana 3 in the Gemini app on December 8, 2026, rolling out worldwide. TestingCatalog reports it can isolate one object with a tap, a doodle or a text prompt and change it while the rest of the scene stays the same. It can also split a photo into layers, recolour with exact colour codes and make transparent backgrounds for stickers and cutouts.",
+  "steps": [
+    "Open the Gemini app and add one of your own photos. Pick one with a clear main object, like a sweater, a mug, a door or a tree.",
+    "Tap, circle or name the one thing you want to change. Then paste one of the prompts below and fill in the brackets.",
+    "Check the result. If anything else moved, say \"undo that, change only the [object]\" and try again.",
+    "Save a few versions side by side. A before-and-after carousel or a quick swipe video shows off the swap best."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: one swap, nothing else",
+      "text": "In this photo, change only the [object, for example: my sweater]. Make it [new look, for example: a deep green knit with small white snowflakes]. Keep everything else exactly the same: my face, my hair, my pose, the light, the background and the other people. Match the new part to the room's lighting and shadows so it looks like it was always there."
+    },
+    {
+      "label": "Variation: three takes for a carousel",
+      "text": "Make three versions of this photo. In each one, change only the [object, for example: the front door wreath]. Version 1: classic red and gold. Version 2: snowy white and silver. Version 3: bright and playful with lots of colour. Keep the rest of the picture identical in all three so they line up when I swipe between them."
+    },
+    {
+      "label": "Variation: cut-out sticker or gift tag",
+      "text": "Cut out the [object or my pet] from this photo and put it on a transparent background. Add a thin white border around the edge, like a sticker. Leave a small blank space underneath for a name, so I can print it as a gift tag."
+    },
+    {
+      "label": "Variation for a small business: try a product in a new colour",
+      "text": "This is a photo of a product I sell. Change only the [part, for example: the mug's glaze] to [colour name or colour code, for example: #2F6B4F]. Keep the shape, the label, the table and the lighting the same. Then make the same change on a transparent background so I can use the product on my website."
+    }
+  ],
+  "tips": [
+    "Name the object plainly and say \"keep everything else the same\". The tighter the ask, the less the rest of the photo drifts.",
+    "Use a colour code (like #2F6B4F) when the colour has to match something real, like your shop's colours or a paint chip.",
+    "Only edit photos of yourself, or of friends and family who said yes. Don't change what a real photo shows and pass it off as real.",
+    "Features and limits depend on your plan, and Google says some products are for people 18 and up. If you don't see the new tools yet, update the app and try again in a few days."
+  ],
+  "tags": ["gemini", "photo-edit", "holiday", "stickers", "business"]
+}
