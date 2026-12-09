@@ -1,0 +1,40 @@
+{
+  "slug": "name-your-december-series",
+  "title": "Name your December: one series title, one look, a post for every day you want",
+  "published": "2026-12-09T06:55:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Give your holiday posts a catchy series name and one colour theme, then let AI plan the episodes and make a matching cover so every post looks like part of a set.",
+  "why": "Lightreel's viral UGC report, updated December 5, 2026 and covering posts from November 28 to December 5, says creators are giving December content a fixed series name with one steady look, like a pink-themed holiday series that covers beauty, outfits and shopping. The same report says episodic series that keep one title and change only the subject are spreading. Our earlier series packs were for one holiday; this one is for naming your whole month.",
+  "steps": [
+    "Pick your theme: one colour, one mood or one thing you love. Tell the AI what you post about.",
+    "Use the main prompt to get a series name and a short plan. Choose the name that sounds most like you.",
+    "Make one cover image or title card with the same colours and font, and reuse it on every post.",
+    "Post with the same opening line each time, like \"Episode 4 of [series name]\", so people know to look for the next one."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: name it and plan it",
+      "text": "I want to post a holiday series this December with one catchy name and one look. I usually post about [your topics, for example: outfits, baking and my dog]. My favourite colour or mood for this month is [colour or mood, for example: soft pink, cosy and a bit silly]. Give me 8 possible series names: short, playful, easy to say out loud, and not the name of any real brand, show or song. Then pick your top 3 and, for each one, plan [number] episodes: one line per episode with the idea and a hook for the first 2 seconds. Keep the ideas simple enough to film with my phone at home."
+    },
+    {
+      "label": "Variation: series cover and title card",
+      "text": "Make a square title card for my holiday series called \"[series name]\". Use a [colour] colour scheme with soft winter light, a little sparkle and plenty of empty space. Put the series name in big, rounded, friendly letters in the middle, and leave a clean strip along the bottom where I can type \"Episode [number]\" each time. No logos, no people, no other words."
+    },
+    {
+      "label": "Variation: same opening every time",
+      "text": "My December series is called \"[series name]\" and it's about [topic]. Write 3 short opening lines I can say or put on screen at the start of every episode, under 12 words each, with a blank for the episode number. Then write a matching sign-off line that invites people to come back for the next one. Friendly, not pushy."
+    },
+    {
+      "label": "Variation for a small business: a December series for the shop",
+      "text": "I run [type of business] in [town]. Help me name a December series for our social posts, with one colour theme that fits our shop: [describe your shop's colours or style]. Suggest 6 names, then plan 10 short episodes using only what we really offer: [list real products, services, events and holiday hours]. Mix behind-the-scenes, a staff pick, a how-to and a thank-you to customers. One line each. No made-up deals, prices or claims."
+    }
+  ],
+  "tips": [
+    "Keep the name short. If you can't say it in one breath, it won't stick.",
+    "One colour does most of the work. Wear it, put it in the background or add it as a border, and the posts will look like a set.",
+    "Post fewer episodes, but post them on a steady schedule. Three a week you can keep up beats a daily plan you drop.",
+    "Search the name before you use it, so you're not borrowing a brand's or another creator's series title."
+  ],
+  "tags": ["december", "holiday", "series", "planning", "business"]
+}
