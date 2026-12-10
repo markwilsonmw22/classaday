@@ -1,0 +1,36 @@
+{
+  "slug": "i-got-so-mad-tiny-rage",
+  "title": "\"I got so mad I…\": the tiny, silly revenge for the smallest annoyance",
+  "published": "2026-12-10T06:40:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Finish the line \"I got so mad I…\" with the most harmless, over-the-top-for-no-reason reaction. AI gives you a dozen options and a caption.",
+  "why": "SocialBee's trending TikTok memes list, published December 3, 2026, includes \"I got so mad\". People finish the phrase with an absurd, tiny reaction, often over a dramatic image or edit, and the list suggests brands use it for small industry gripes.",
+  "steps": [
+    "Pick a small, everyday annoyance. Think cold coffee, a slow Wi-Fi bar or a sock that slid off in your boot.",
+    "Use the main prompt to get a list of lines. Choose the one that made you laugh first.",
+    "Put the line on screen over a short clip or photo of yourself looking calm, or very serious. A still face makes the joke land.",
+    "Post it and ask people to finish the line in the comments."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: a dozen tiny rages",
+      "text": "I'm making a short 'I got so mad I…' post. The joke is a tiny, harmless, oddly specific reaction to a small annoyance. The reaction should hurt nobody, except maybe me a little. My annoyance: [for example, someone took the last butter tart / my phone died at 3% / the snow plow buried my driveway again]. Write 12 lines that each start with 'I got so mad I'. Keep each under 15 words. Mix petty, wholesome and self-sabotaging reactions. Plain English, Canadian spelling, no swearing and no mean jokes about anyone."
+    },
+    {
+      "label": "Variation: holiday edition",
+      "text": "Write 10 'I got so mad I…' lines about small holiday annoyances. Ideas: tangled lights, a gift tag with no name, wrapping paper that's two centimetres too short, a carol stuck in my head. Each reaction should be tiny, harmless and a bit dramatic, like 'I got so mad I wrapped the next gift in a tea towel.' Under 15 words each. Then suggest one dramatic, calm-looking photo I could take of myself to go with the best line."
+    },
+    {
+      "label": "Variation for a small business: a gripe your customers share",
+      "text": "I run [type of business, for example a bike repair shop]. Write 8 'I got so mad I…' lines about small, relatable frustrations in my field that my customers would recognise. Make the reaction harmless and a little silly, and never poke fun at customers or other businesses. Then write a short caption that ends with a friendly line about what we do to fix that problem. Plain English, Canadian spelling."
+    }
+  ],
+  "tips": [
+    "The smaller the annoyance and the bigger the reaction, the funnier it reads. Keep the reaction harmless.",
+    "Read the line out loud. If you have to explain it, pick another one.",
+    "Keep it about you. Don't aim the joke at a real person, a coworker or a customer.",
+    "A plain, serious face or a moody still photo works better than a busy video."
+  ],
+  "tags": ["text", "tiktok", "meme", "funny", "business"]
+}

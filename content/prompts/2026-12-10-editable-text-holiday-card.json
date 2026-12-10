@@ -1,0 +1,40 @@
+{
+  "slug": "editable-text-holiday-card",
+  "title": "One card, many names: a holiday design where you can change the words later",
+  "published": "2026-12-10T06:42:00Z",
+  "kind": "image",
+  "tools": ["Gemini"],
+  "summary": "Make one holiday card or poster with the words on their own layer, then swap the name, date or greeting without redrawing the picture.",
+  "why": "The Neuron's AI news digest for December 9, 2026 reports that Google's Nano Banana 3 image model makes layered designs with editable text, so a headline can change without regenerating the whole image. Our \"Change just one thing\" pack covered swapping objects in a photo; this one is about the words.",
+  "steps": [
+    "Open the Gemini app and ask for a holiday card or poster with the words kept as editable text. Use the main prompt below.",
+    "Check the spelling first. Then change just the text: a new name, a new date or a new greeting.",
+    "Save one version for each person, or each day of a sale. The picture stays the same, so the set matches.",
+    "Post them as a carousel, or print them as cards and tags."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: one card, words on their own layer",
+      "text": "Design a holiday card, portrait shape. The picture: [for example, a cosy cabin window at night with snow falling, warm lamplight inside and a small wreath on the door]. Soft, painterly look with deep blues and warm golds. Leave clear space at the top for a greeting and at the bottom for a name. Greeting: 'Warmest wishes this season'. Name line: 'Love, [your name]'. Keep the words as separate, editable text, in a clean, friendly serif, so I can change them later without changing the picture."
+    },
+    {
+      "label": "Variation: a card for each person",
+      "text": "Keep this card exactly the same. Change only the name line to 'For [name]'. Make one version each for: [name 1], [name 2], [name 3]. Don't move or redraw anything else."
+    },
+    {
+      "label": "Variation: greetings for different days",
+      "text": "Keep the picture and layout the same. Make four versions with only the greeting changed: 'Happy Hanukkah', 'Merry Christmas', 'Happy New Year 2027' and 'Season's greetings'. Use the same font, size and colour in each one."
+    },
+    {
+      "label": "Variation for a small business: a sale poster you can update",
+      "text": "Design a square holiday poster for my [type of business, for example a neighbourhood bakery]. The picture: [your product, for example a tray of shortbread cookies on a wooden table with fairy lights behind]. Add three lines of editable text: a headline 'Holiday hours', a middle line 'Open [days and times]' and a bottom line '[your shop name]'. Keep the text as separate layers so I can change the hours each week without redrawing the image."
+    }
+  ],
+  "tips": [
+    "Always check spelling, dates and times before you post or print. AI still makes small text mistakes.",
+    "Ask for one font and say where the words go. Clear space in the picture keeps the text easy to read.",
+    "Only put names of people who are happy to be on the card. Don't add a brand's logo unless it's your own.",
+    "New features roll out slowly. If you don't see editable text yet, update the app and try again in a few days."
+  ],
+  "tags": ["gemini", "holiday", "cards", "design", "business"]
+}
