@@ -1,0 +1,40 @@
+{
+  "slug": "gingerbread-twin-of-your-home",
+  "title": "Gingerbread twin: turn a photo of your home into a gingerbread house plan",
+  "published": "2026-12-10T00:38:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Snap the front of your home, cabin or shop and let AI redraw it in gingerbread and icing. Then use the picture as the plan for a real build on December 12.",
+  "why": "Gingerbread House Day falls on Saturday, December 12 this year, and National Today suggests posting builds with #GingerbreadHouseDay. New Engen's Christmas trends guide (updated November 19, 2026) lists gingerbread house builds among the styled holiday food posts on TikTok and Instagram. We don't have a baking pack yet; this one uses AI to design a gingerbread copy of your own place before you start.",
+  "steps": [
+    "Take a straight-on photo of the front of your home, cottage, apartment balcony or shop. Daylight works best.",
+    "Paste the main prompt into ChatGPT or Gemini with your photo. Fill in the brackets.",
+    "Ask for the flat pattern pieces (front, back, sides, roof) so you can cut real dough to size.",
+    "Build it on Saturday, then post the AI picture and your real house side by side. Honest wobbly walls are part of the fun."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: my home in gingerbread",
+      "text": "Turn this photo of my [home, cabin or building] into a gingerbread house. Keep the same shape, roof line, windows and door, so it is clearly my place. Walls are golden-brown baked gingerbread. Roof edges, window frames and trim are piped white royal icing. Add gumdrops along the roof, a candy-cane door frame, a light dusting of icing-sugar snow and a few tiny cookie trees out front. Show it on a wooden table in warm kitchen light, like a real build you could make at home."
+    },
+    {
+      "label": "Variation: the pattern pieces",
+      "text": "Using the gingerbread house you just made, draw the flat pattern pieces I need to bake it: front wall, back wall, two side walls and two roof panels. Lay them out on one page with simple measurements in centimetres, sized to fit a standard 33 by 23 cm baking sheet. Mark where to cut out the windows and the door. Plain lines on a white background, easy to print and trace."
+    },
+    {
+      "label": "Variation: family decorating contest card",
+      "text": "Make a fun one-page score card for a family gingerbread house contest on December 12. Categories: Best Roof, Most Candy, Best Snow, Wobbliest Walls (still standing counts), and Most Like Our House. Leave space for 4 teams and a winner's line at the bottom. Cosy holiday colours, cookie and candy doodles around the edge."
+    },
+    {
+      "label": "Variation for a small business: your shopfront in gingerbread",
+      "text": "Turn this photo of my [café, bakery, shop or office] front into a gingerbread version. Keep the same shape, door, windows and awning colours. Make the sign say \"[my business name]\" in piped icing letters. Add icing snow on the roof and a tiny gingerbread person waving in the doorway. Warm, cosy light. Square format for a holiday post."
+    }
+  ],
+  "tips": [
+    "Pick a simple building shape. Lots of corners look great in the picture but are hard to bake.",
+    "Check the pattern sizes against your real baking sheet before you cut. AI measurements can be off, so treat them as a starting point.",
+    "Post the AI picture next to your real house and say which is which. Viewers love the honest comparison.",
+    "Don't share a photo that shows your house number or street sign. Crop or blur them first."
+  ],
+  "tags": ["christmas", "gingerbread", "baking", "family", "business"]
+}

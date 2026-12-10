@@ -1,0 +1,40 @@
+{
+  "slug": "disguised-gift-not-what-it-looks-like",
+  "title": "Not what it looks like: plan a disguised gift wrap, then film the unwrap",
+  "published": "2026-12-10T00:38:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Wrap a real present so it looks like something else, like a traffic cone or a giant carrot. AI brainstorms the disguise, the build and the reveal shot.",
+  "why": "New Engen's Christmas trends guide (updated November 19, 2026) and an Aitechtonic round-up published November 23 both list disguised gifts: presents wrapped to look like a different object, with the laugh coming when they're opened. Aitechtonic says they suit white elephant swaps, office parties and friend get-togethers, which are coming up over the next two weeks. Our earlier wrapping pack was a paper-tear reveal; this one is about the disguise itself.",
+  "steps": [
+    "Tell AI what the gift is, roughly how big it is, and what you have at home (boxes, tubes, tape, paper, paint).",
+    "Pick one disguise from the ideas and ask for a step-by-step build list.",
+    "Make a quick mock-up picture first if you want to see how it will look before you start cutting.",
+    "Film it in two parts: the strange-looking package being handed over, then the real gift coming out."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: five disguise ideas",
+      "text": "I want to wrap a gift so it looks like something completely different. The gift is [what it is] and it is about [size, for example: the size of a shoebox]. I have [list what you have: cardboard boxes, paper towel tubes, tape, tissue paper, wrapping paper, paint, markers]. Give me 5 funny disguise ideas that are easy to build in under an hour. For each one, say what it will look like, what to use, and one line the giver could say when handing it over. Keep it friendly, nothing gross or mean."
+    },
+    {
+      "label": "Variation: build steps for one idea",
+      "text": "Let's go with the [chosen disguise] idea. Write simple numbered steps to build it around my gift. Include what to cut, how to keep the gift safe inside, and how to make it easy to open on camera. Then give me a 3-shot filming plan: the reveal of the package, the reaction, and the real gift coming out. Each shot should be 3 to 5 seconds."
+    },
+    {
+      "label": "Variation: see it before you build it",
+      "text": "Make a realistic photo of a wrapped gift disguised as [chosen disguise, for example: an orange traffic cone]. It should look homemade, made from cardboard, tape and painted paper, with a small gift tag on a ribbon. It sits under a decorated tree in a cosy living room. Soft evening light."
+    },
+    {
+      "label": "Variation for a small business: disguised order reveal",
+      "text": "I run a [type of business] and want a funny holiday post. Give me 3 ideas for packaging one of our products, [product], so it looks like something unexpected. Then write a 10-second video script: a staff member hands over the odd package, the customer looks confused, then opens it to find the real product. End with a short line reminding people of our last day to order before Christmas: [date]."
+    }
+  ],
+  "tips": [
+    "Keep the disguise light. Lots of tape makes the unwrap slow and the video drags.",
+    "Fragile gifts need padding inside the disguise. Ask AI how to keep them safe.",
+    "For a white elephant swap, check the group's price limit and rules first so the joke doesn't spoil the game.",
+    "Only film people who are happy to be on camera, and ask before you post their reaction."
+  ],
+  "tags": ["christmas", "gift-wrap", "gift-exchange", "funny", "business"]
+}
