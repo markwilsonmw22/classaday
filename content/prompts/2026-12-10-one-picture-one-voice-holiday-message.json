@@ -1,0 +1,40 @@
+{
+  "slug": "one-picture-one-voice-holiday-message",
+  "title": "One picture, one voice: let your pet or doodle say the holiday greeting",
+  "published": "2026-12-10T12:50:00Z",
+  "kind": "voice",
+  "tools": ["ElevenLabs", "ChatGPT", "Claude", "Gemini"],
+  "summary": "Give a photo of your pet, a drawing or a mascot its own voice, then have it read a short holiday message you wrote together.",
+  "why": "On December 7, 2026, ElevenLabs announced that Voice Design in its Flows canvas can now build a voice from a picture of a character, not just from a written description. The same update added a video timeline inside Flows, so the voice, the picture and the clip can be put together in one place.",
+  "steps": [
+    "Pick one picture: your pet, a kid's drawing (with their OK), a snow person you built, or your shop mascot. Not a photo of a real person.",
+    "Use the main prompt to write a short voice description and a 20-second script. Edit the script so it sounds like your house or your shop.",
+    "In ElevenLabs Flows, connect the picture to a Voice Design block, add your description, and generate the voice. Then send the script through it.",
+    "Put the picture and the audio on the timeline, add a gentle zoom or a short animated clip, and export a vertical video under 30 seconds."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt",
+      "text": "I want to give a character its own voice for a short holiday video. The character is [describe the picture, e.g. my old orange cat who sleeps on the heater all winter]. First, write a voice description in under 40 words: age, pace, pitch, mood and one quirk (for example: slow and sleepy, a bit grumpy, warm underneath). Second, write a 20-second script in that character's voice wishing our family and friends a happy holiday season. Mention one real detail I give you: [e.g. the tree he knocked over twice]. Plain, short sentences. No brand names."
+    },
+    {
+      "label": "Variation: kid's drawing comes to life",
+      "text": "My child drew [describe the drawing, e.g. a purple reindeer with six legs and a scarf]. Write a voice description for this character in under 40 words that suits how it looks: friendly, a little silly, easy for young kids to understand. Then write a 15-second message where the character thanks [child's name or 'the artist'] for drawing it and says one funny thing about its own look. Keep it kind and gentle."
+    },
+    {
+      "label": "Variation: small business mascot",
+      "text": "I run [type of business, e.g. a bike repair shop in Halifax]. Our mascot is [describe it, e.g. a cartoon wrench with a toque]. Write a voice description for the mascot in under 40 words, then a 20-second holiday message from it to our customers. Include our real holiday hours: [paste hours]. Warm and a little playful. No made-up offers, reviews or claims."
+    },
+    {
+      "label": "Variation: one voice, many clips",
+      "text": "Using this voice description: [paste the description you saved], write five very short lines (under 12 words each) the same character could say in separate clips over the next two weeks: one for the first snow, one for wrapping gifts, one for Christmas Eve, one for Boxing Day, and one for New Year's Eve. Keep the same personality in every line."
+    }
+  ],
+  "tips": [
+    "Only use pictures you own or have permission to use. Never make a voice from a photo of a real person.",
+    "Save the voice once and reuse it. Changing it in one spot updates every line in the flow, so a whole series sounds the same.",
+    "Flows is new and still changing. When it launched, the free plan only made images, so check your plan before you start.",
+    "Say in the caption that the voice was made with AI. People enjoy the joke more when nobody feels tricked."
+  ],
+  "tags": ["voice", "pets", "holiday", "elevenlabs", "business"]
+}
