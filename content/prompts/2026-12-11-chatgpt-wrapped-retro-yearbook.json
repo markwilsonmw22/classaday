@@ -1,0 +1,40 @@
+{
+  "slug": "chatgpt-wrapped-retro-yearbook",
+  "title": "ChatGPT Wrapped: your year of AI chats as a retro yearbook poster",
+  "published": "2026-12-11T06:36:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Ask your chatbot what you talked about all year, then turn it into a funny 1980s yearbook poster with 'most likely to' awards. You check it before posting.",
+  "why": "Business Today (December 4), Esquire India (updated December 8) and Newstrack (December 9, 2026) all cover 'ChatGPT Wrapped', a do-it-yourself prompt where ChatGPT uses your chat history to sum up your year as a recap or poster. Newstrack says it took off after ChatGPT shared a yearbook-style version on Instagram on December 8. It's not an official feature. Our 'My year in stats' pack uses your real life; this one uses what you asked AI.",
+  "steps": [
+    "In ChatGPT, check that Memory and 'reference chat history' are turned on in Settings, under Personalization. Without them, the recap will be thin.",
+    "Paste the main prompt. Read the five awards it suggests and fix or remove anything private before you ask for the poster.",
+    "Ask for the poster. If it misspells a word, ask it to fix only that word and keep everything else the same.",
+    "Post it as one image, or use the roast or report-card variation as slide two."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: retro yearbook poster",
+      "text": "Look back at what we talked about this year. Pick my five biggest themes: the projects, hobbies, worries and odd questions that came up most. Turn each one into a yearbook award, like 'Most likely to ask how long to boil an egg… again', with a one-line joke under it. Keep it kind and funny, never mean. Leave out anything about health, money, work secrets or other people's private lives. Show me the five awards as text first. When I say go, make a 4:5 poster that looks like a 1980s school yearbook page: faded colours, a slightly grainy print look, a bold title that says 'My Year with AI 2026', and the five awards in neat boxes. If I upload a photo, put it in the middle as my class photo with a laser-blue backdrop. No logos."
+    },
+    {
+      "label": "Variation: if your chat history is thin",
+      "text": "You may not remember much of my year, so here are my highlights instead: [list 5 to 8 things you asked about, learned, made or tried this year]. Turn them into five funny 'most likely to' yearbook awards with a short joke each. Then make a 4:5 poster in a 1980s yearbook style with faded colours and grainy print, titled 'My Year with AI 2026'. No logos, no real names except mine."
+    },
+    {
+      "label": "Variation: gentle roast or report card",
+      "text": "Using what we talked about this year, write me a friendly report card for 2026. Give five 'subjects' based on my real topics, a letter grade for each, and a one-line teacher's comment that teases me gently. Add one 'unfinished homework' item I kept putting off, and one goal for 2027. Then design it as a vintage school report card on cream paper with a typewriter font. Nothing about health, money or other people."
+    },
+    {
+      "label": "Variation for a small business: our year in questions",
+      "text": "Here are the questions our customers asked us most this year: [list 5 to 8 real questions]. Turn them into five friendly 'most asked' yearbook awards for our shop, with a short, warm line under each that answers the question. Then make a 4:5 poster in a 1980s yearbook style titled '[Shop name]: Our 2026 in Questions'. Use my uploaded photo of the shop as the class photo. No made-up numbers, no customer names, no prices."
+    }
+  ],
+  "tips": [
+    "Read every line before you post. Your chat history can hold things you would never share, like a health question or a work problem.",
+    "Only post what's true. If the AI invents a moment you don't remember, ask it to cut that award.",
+    "Ask for the text first and the picture second. It's much easier to fix words before they are on a poster.",
+    "No ChatGPT memory? Any chatbot works with the 'thin history' variation, because you give it the highlights."
+  ],
+  "tags": ["year-in-review", "chatgpt", "yearbook", "retro", "business"]
+}
