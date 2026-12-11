@@ -1,0 +1,40 @@
+{
+  "slug": "sing-their-story-song-card",
+  "title": "Sing their story: a cartoon holiday card with a song made just for them",
+  "published": "2026-12-11T12:37:00Z",
+  "kind": "video",
+  "tools": ["Higgsfield", "ChatGPT", "Gemini"],
+  "summary": "Pick one person, write down five true things about them, and turn it into a short cartoon card with an original song about them.",
+  "why": "Higgsfield's changelog lists Musical Cards as a new release on December 10, 2026: a cartoon video card, 20 to 120 seconds, vertical, with an original song written from a person's name and a few facts, in styles like swing, ballad, rap or Afrobeats. It's brand new, so we didn't find view counts yet. Our 'cartoon movie gift' pack puts your crew in a scene; this one is about the song.",
+  "steps": [
+    "Pick one person who would love this, like a grandparent, a best friend or a coworker. If you use their photo, ask them first.",
+    "Use the main prompt in ChatGPT or Gemini to turn five true facts into a short, kind song. Fix anything that's wrong or too private.",
+    "In Higgsfield, open Musical Cards and choose Create a card. Add their photo or describe them, paste your facts, pick a music style and the holiday occasion. Turn on lyric captions.",
+    "Watch it once before you send it. Send it privately first, then post it only if they say yes."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: their song, from five true facts",
+      "text": "Write a short, warm holiday song about [name], who is my [grandma / best friend / brother]. Use only these true facts: [fact 1], [fact 2], [fact 3], [fact 4], [fact 5]. Two short verses and a catchy chorus that uses their name. Keep every line kind, a little funny and easy to sing. Style: [cosy ballad / upbeat swing / friendly rap]. No inside jokes that need explaining, nothing about health, money or work troubles. Then describe a 30-second cartoon card to go with it: bright, rounded characters, a snowy evening, warm window light, and one scene for each verse. Vertical 9:16 with the lyrics as captions."
+    },
+    {
+      "label": "Variation: a gentle roast for a friend",
+      "text": "Write a 45-second holiday roast song for my friend [name], in a playful [rap / swing] style. Tease them kindly about these true habits: [habit 1], [habit 2], [habit 3]. End the last chorus by saying why they are the best friend I have. Nothing mean, nothing about looks, weight, money or exes. Then plan the cartoon card: one simple scene per joke, bright flat colours, big expressive faces, lyrics as captions, vertical 9:16."
+    },
+    {
+      "label": "Variation: the whole family in one card",
+      "text": "Write a short holiday song about our family, with one line for each person: [name and one true fact for each, up to five people]. Make the chorus about being together this December. Then describe a cartoon card where each person pops into the frame on their line, in matching sweaters by a lit-up tree. Warm colours, soft snow outside, vertical 9:16, lyrics as captions. No logos or real brand names."
+    },
+    {
+      "label": "Variation for a small business: thank your team or regulars",
+      "text": "Write a 30-second upbeat holiday thank-you song from [shop name] to our [team / regular customers]. Use these true things about our year: [moment 1], [moment 2], [moment 3]. Keep it warm and simple. No prices, no sales numbers, no customer names, and no promises. Then describe a cartoon card set in our shop, based on my uploaded photo of the front window, with snow falling and the lights coming on at the end. Vertical 9:16 with lyrics as captions."
+    }
+  ],
+  "tips": [
+    "Real, small facts make the best songs. 'Always burns the first pancake' beats 'is amazing'.",
+    "Ask before you use someone's photo or post their card. Some people love a song about them in private and hate it in public.",
+    "Musical Cards uses credits. Write and fix the lyrics in a free chatbot first, so you only generate once or twice.",
+    "Read the captions closely. AI songs often bend a name or a word to fit the beat; ask for that line again if it sounds wrong."
+  ],
+  "tags": ["christmas", "music", "cartoon", "gift-ideas", "business"]
+}
