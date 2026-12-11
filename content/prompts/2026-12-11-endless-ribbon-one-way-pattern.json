@@ -1,0 +1,40 @@
+{
+  "slug": "endless-ribbon-one-way-pattern",
+  "title": "Endless ribbon: design a holiday border that repeats in one direction",
+  "published": "2026-12-11T00:50:00Z",
+  "kind": "image",
+  "tools": ["Midjourney"],
+  "summary": "Use Midjourney V9's new one-way tiling to make a festive strip that repeats side to side, for ribbon, gift tags, shelf edges, banners or a video border.",
+  "why": "On December 9, 2026, Midjourney made V9 its default model. Coverage of the launch says V9 adds tiling in one direction only (--tile x repeats side to side, --tile y repeats top to bottom), handles longer prompts, and shows headline text more reliably. Before, tiles repeated both ways, which suits wrapping paper but not a long ribbon or border.",
+  "steps": [
+    "Decide what the strip is for: printed ribbon or tape, a shelf edge, a website or email banner, or a border for a video.",
+    "Run the main prompt in Midjourney with --tile x for a side-to-side strip, or --tile y for a tall one.",
+    "Check the repeat: put two copies next to each other in any photo editor. The join should be invisible.",
+    "Print it on paper or sticker sheets, or stretch it along the edge of your post or video."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: holiday ribbon strip",
+      "text": "A long, narrow festive ribbon pattern on a deep red background: small white snowflakes, sprigs of green pine, tiny gold stars and little red berries, spaced evenly in a row. Flat, clean illustration with soft paper texture, crisp edges, no shadows, no text. --tile x --ar 4:1"
+    },
+    {
+      "label": "Variation: cosy Canadian winter border",
+      "text": "A side-to-side winter border pattern: mittens, toques, steaming mugs, maple leaves and small snow-covered pine trees in a row on a cream background. Colours: cranberry red, forest green, navy and warm cream. Simple folk-art shapes, like hand-cut paper. No text, no logos. --tile x --ar 5:1"
+    },
+    {
+      "label": "Variation: tall strip for a phone story",
+      "text": "A tall, narrow pattern that repeats top to bottom: twinkling string lights with round bulbs in pink, gold, teal and orange, hanging on a dark navy night sky with tiny dots of snow. Glowing but simple, flat illustration, no text. --tile y --ar 1:4"
+    },
+    {
+      "label": "Variation for a small business: shelf edge or banner",
+      "text": "A repeating side-to-side holiday border for a small [type of shop, e.g. bakery] counter and website banner. Use simple drawings of [your products, e.g. cookies, loaves and cinnamon buns] mixed with holly leaves and stars, in [your shop colours, e.g. mint green and warm brown] on a light background. Clean, friendly, flat illustration with plenty of space. No text, no logos. --tile x --ar 6:1"
+    }
+  ],
+  "tips": [
+    "Leave words out of the pattern itself. Add your name or message later in an editor, so it never repeats or gets cut in half.",
+    "Use the 4K upscaler before printing, so a long ribbon stays sharp. It costs more GPU time, so upscale only the one you love.",
+    "If you want the older look back, Midjourney still lets you pick V8.2, but one-way tiling is a V9 feature.",
+    "Keep motifs generic: snowflakes, mittens, stars. Don't ask for a known character, team or brand logo in the pattern."
+  ],
+  "tags": ["pattern", "midjourney", "christmas", "printable", "business"]
+}

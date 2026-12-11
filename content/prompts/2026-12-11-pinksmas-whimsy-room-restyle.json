@@ -1,0 +1,40 @@
+{
+  "slug": "pinksmas-whimsy-room-restyle",
+  "title": "Pinksmas or whimsy? See your own room restyled before you buy a single bow",
+  "published": "2026-12-11T00:45:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Snap your living room or tree, then let AI restyle it as a pink Christmas or a colourful, handmade whimsy Christmas so you can pick a look first.",
+  "why": "TikTok's 2026 holiday trend report named Whimsy Christmas and Pink Christmas as defining looks of the season, with #pinkchristmas posts up over 210% and #diychristmas up over 80%. A December 4 write-up described the whimsy style as pink, orange, turquoise and lavender with handmade garlands, big bows and vintage ornaments, and a December 6 roundup of TikTok trends still listed both.",
+  "steps": [
+    "Take one wide, well-lit photo of the room or tree you want to decorate. Stand back so the whole space fits.",
+    "Paste the main prompt with your photo into ChatGPT or Gemini. Ask for the pink version first, then the whimsy one.",
+    "Put the before and the two afters in a three-slide carousel, or a quick before-and-after video, and ask people to vote.",
+    "Use the shopping-list variation to turn the look you like into a short list of things to make or buy."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: Pinksmas",
+      "text": "Restyle this photo of my room for a pink Christmas. Keep the walls, windows, furniture and layout exactly as they are. Only change the decorations. Add a tree with blush and hot pink ornaments, soft pink tinsel, satin bows in pale pink and cream, and warm white fairy lights. Add a pink garland over the window and a few pink and silver gift boxes under the tree. Cosy evening light, real photo look, nothing cartoonish. No people, no text, no logos."
+    },
+    {
+      "label": "Variation: whimsy Christmas",
+      "text": "Restyle this photo of my room for a playful, handmade 'whimsy Christmas'. Keep the room, furniture and layout exactly the same. Decorate with mixed colours: pink, orange, turquoise, lavender, cherry red and emerald green. Use multicoloured lights, oversized velvet bows, paper chains and paper stars, dried orange slices on string, little felt mushrooms and woodland animals, and mismatched vintage glass ornaments. It should look happy and homemade, not perfect. Real photo look, warm light, no people, no text, no logos."
+    },
+    {
+      "label": "Variation: turn the look into a list",
+      "text": "Here is the restyled picture of my room that I like. Make a short decorating plan from it. List up to 10 items, split into 'make it myself' and 'buy or borrow'. For each 'make it' item, give the materials and the time it takes in plain words. Suggest one thing I probably already have at home that would fit. Keep it simple and budget-friendly. Do not name any stores or brands."
+    },
+    {
+      "label": "Variation for a small business: window or counter",
+      "text": "This is a photo of my shop's front window (or counter). Restyle only the decorations in a [pink Christmas / whimsy Christmas] look, and keep my products, signs and shop layout exactly as they are. Add bows, garlands and lights that frame the products without covering them. Real photo look. Do not add any new text, prices, logos or sale signs."
+    }
+  ],
+  "tips": [
+    "Say 'keep the layout exactly as it is' every time. Without it, AI tools like to move your couch or add a fireplace.",
+    "If the result looks too glossy, ask for 'a slightly messy, lived-in room with handmade touches'.",
+    "Make the pink and the whimsy versions from the same photo, so the comparison is fair and the vote is fun.",
+    "If you post the AI pictures, say they are ideas, not your finished room, so nobody thinks you already decorated."
+  ],
+  "tags": ["christmas", "decor", "pink", "before-after", "business"]
+}
