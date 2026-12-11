@@ -1,0 +1,40 @@
+{
+  "slug": "three-shop-photos-holiday-promo",
+  "title": "Three shop photos, one holiday promo: turn your camera roll into a vertical video",
+  "published": "2026-12-11T18:37:00Z",
+  "kind": "video",
+  "tools": ["Pomelli", "ChatGPT", "Gemini", "Claude"],
+  "summary": "Pick your best shop or product photos, write the words first, and let Google's Pomelli turn them into a short, on-brand holiday promo, reel or looping clip.",
+  "why": "On December 7, 2026, Google Labs added three free video formats to Pomelli: a promo video built from a few photos in your brand's colours and fonts, a highlight reel cut from your raw phone clips, and 'motion images' that turn one still into a short loop. Google's help page lists Canada among the countries where Pomelli works (18+, English only). It's brand new, so we didn't find view counts yet.",
+  "steps": [
+    "Pick three to six of your best photos for one message: your holiday window, your top gift items, your team at work, or a finished job. Only include people who have agreed to be in it.",
+    "Use the main prompt in ChatGPT, Gemini or Claude to write the on-screen text first: a short hook, one line per photo, and a clear last line with your real holiday hours or order-by date.",
+    "In Pomelli (labs.google/pomelli), set up your business so it picks up your colours and fonts, then choose the promo video format, upload the photos and use your lines as the text. Use the highlight reel format instead if you have raw phone clips.",
+    "Watch it all the way through. Fix any wrong dates, prices or spelling, then download it and post it as a Reel, TikTok or Short. Try one motion image of your best photo as a second post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the words for a six-scene holiday promo",
+      "text": "I run [type of business, e.g. a bakery in Moncton]. I'm making a 15-second vertical holiday promo from these photos: [describe each photo in a few words]. Write the on-screen text: a hook of five words or fewer, one short line for each photo (under eight words), and a last line with our real details: [holiday hours / order-by date / pickup days]. Warm and friendly, Canadian spelling. No fake urgency, no 'only 2 left', no prices unless I give them. Give me three versions with different hooks."
+    },
+    {
+      "label": "Variation: a highlight reel from a busy day",
+      "text": "I filmed short phone clips on a busy December day at [business]: [list the clips, e.g. opening the doors, wrapping orders, packing the van]. Suggest the best order for a 20-second highlight reel, one caption under six words for each clip, and a closing line that thanks our customers. Keep it honest: show the real work, nothing staged. Canadian spelling."
+    },
+    {
+      "label": "Variation: one motion image for your best photo",
+      "text": "I have one strong photo of [describe it, e.g. our front window at night with lights and snow]. Suggest three gentle motions that would make a good 3-second loop, like falling snow, twinkling lights or steam from a mug, and say which one looks most natural. Then write a one-line caption and three hashtags a local customer would actually search."
+    },
+    {
+      "label": "Variation: not a shop? Your club, school event or family year",
+      "text": "I'm making a short vertical video from these photos of [our hockey team's season / the school holiday concert / our family's 2026]: [describe each photo]. Write a short opening line, one caption per photo under eight words, and a warm closing line. Keep names out of the captions. Canadian spelling."
+    }
+  ],
+  "tips": [
+    "Write the text before you open Pomelli. The words carry the video; the tool handles the motion and the music.",
+    "Bright, sharp photos with one clear subject work best. Skip blurry or busy shots.",
+    "Check every date, price and spelling before you post. AI tools can misread or invent small details.",
+    "Pomelli is an experiment from Google Labs, so results vary. Make two versions and keep the better one."
+  ],
+  "tags": ["small-business", "holiday", "promo-video", "reels", "business"]
+}

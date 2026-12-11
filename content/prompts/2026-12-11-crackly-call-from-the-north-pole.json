@@ -1,0 +1,40 @@
+{
+  "slug": "crackly-call-from-the-north-pole",
+  "title": "A crackly call from the North Pole: make a holiday voice message sound like it's really far away",
+  "published": "2026-12-11T18:37:00Z",
+  "kind": "voice",
+  "tools": ["ElevenLabs", "ChatGPT", "Gemini", "Claude"],
+  "summary": "Write a short holiday message, then use ElevenLabs Audio Effects to make it sound like an old phone line, a walkie-talkie or a radio in the snow.",
+  "why": "ElevenLabs announced Audio Effects on December 7, 2026: you can now make a voice sound like it's on a phone call, walkie-talkie, old radio or PA system, add background noise like crowds or rain, and set the room and the distance from the mic. It's brand new, so we didn't find view counts yet. Our 'one picture, one voice' pack is about building the voice; this one is about where it sounds like it's coming from.",
+  "steps": [
+    "Decide who's 'calling' and from where: a made-up elf on a snowy radio, a cartoon reindeer on a walkie-talkie, or your pet on a bad phone line. Use a stock voice or one you designed, not a copy of a real person's voice.",
+    "Use the main prompt in ChatGPT, Gemini or Claude to write a script under 30 seconds. Read it out loud once and cut anything that sounds stiff.",
+    "In ElevenLabs Text to Speech, paste the script, pick a voice, open the settings sidebar and set Audio Effects: a filter (phone, walkie-talkie or old radio), a little background noise (wind, crowd or traffic), the space and the distance.",
+    "Generate two or three versions with different effect mixes and keep the clearest one. Play it at dinner, send it to family, or put it over a still photo of a snowy window for a Reel."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: a 25-second call from the North Pole",
+      "text": "Write a 25-second holiday voice message from [a cheerful elf named Pip / a tired reindeer named Bramble] calling from a snowy workshop on a bad phone line. It's for [our family / the kids in our house, ages 6 and 9]. Mention these true, happy things from our year: [thing 1], [thing 2]. Start with a 'Hello? Can you hear me?' check, add one short moment where the line cuts out and comes back, and end with a warm goodnight. Short sentences, easy to say out loud, no promises about specific gifts. Then suggest ElevenLabs Audio Effects settings: which filter, what background noise, what room size and how far from the mic."
+    },
+    {
+      "label": "Variation: walkie-talkie check-in from the sleigh",
+      "text": "Write a 20-second walkie-talkie message from a made-up sleigh co-pilot, flying over [our town or city, e.g. Halifax] tonight. Use radio talk like 'come in, over' and 'copy that'. Say the weather is cold and clear, wave at the lights on [our street name], and sign off with 'over and out'. Keep it playful and short. Then give me ElevenLabs Audio Effects settings for a walkie-talkie filter with light wind noise and a far-away distance."
+    },
+    {
+      "label": "Variation: your pet calls home from the cottage",
+      "text": "Write a 20-second phone message from my [dog / cat] named [pet name], who is 'calling' from [Grandma's place / the kennel / the back porch] for the holidays. Make it funny and in character: complain about one small thing, like [the snow is cold], brag about one treat, and say they miss [family member]. Then suggest an ElevenLabs voice description for a [small, squeaky / slow, deep] voice and Audio Effects settings for an old landline with a little static."
+    },
+    {
+      "label": "Variation for a small business: the holiday-hours announcement",
+      "text": "Write a 20-second holiday announcement for [shop name], read like a friendly PA message in a busy shop. Include our real holiday hours: [dates and times], our last day for [orders / pickups]: [date], and one warm thank-you to our customers. No prices, no deals that end 'tonight only', nothing we can't promise. Then suggest ElevenLabs Audio Effects settings for a PA-system filter, light crowd noise and a medium-sized room, so it sounds like it's playing in the store."
+    }
+  ],
+  "tips": [
+    "Go easy on the effects. A little static and distance sounds charming; too much and nobody can make out the words.",
+    "Never clone or copy a real person's voice, including a grandparent or a celebrity, unless that person has agreed. Made-up characters are safer and more fun.",
+    "Generate the clean voice first, then try two or three effect mixes. That saves credits compared with rewriting the script each time.",
+    "For a Reel, put the audio over one still picture and add captions. Lots of people watch with the sound off."
+  ],
+  "tags": ["voice", "christmas", "elevenlabs", "family", "business"]
+}
