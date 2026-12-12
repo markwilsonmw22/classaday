@@ -1,0 +1,50 @@
+{
+  "slug": "studio-backlight-silhouette-portrait",
+  "title": "Studio backlight: you as a dark silhouette on bright white, outlined in light",
+  "published": "2026-12-12T00:40:00Z",
+  "kind": "image",
+  "tools": [
+    "ChatGPT",
+    "Gemini",
+    "CapCut"
+  ],
+  "summary": "Turn one portrait into a clean studio silhouette: you in deep shadow on a plain white background, with a thin rim of light tracing your outline.",
+  "why": "Tuoi Tre, a Vietnamese newspaper, reported on December 11, 2026 that a 'studio backlight' photo trend is spreading fast: a portrait becomes a dark silhouette on a plain white background, with a thin rim of light around the hair, shoulders and body. People make it with an Instagram effect, CapCut's AI tools, Gemini or ChatGPT. Trend Template's TikTok chart listed 'Studio Backlight Filter AI Photo' as new the same day, with a top AI version at about 1.2 million views. Our 'flash silhouette' pack is a moving couple clip on black; this one is a still portrait on white.",
+  "steps": [
+    "Pick a close-up or half-body photo where your outline is clear: hair, shoulders and profile stand out from the background.",
+    "Open ChatGPT, Gemini or CapCut's AI photo tool, upload the photo and paste the main prompt.",
+    "Check the edges. If the rim light looks thick or glowy, ask for 'a thinner, sharper rim of light'.",
+    "Post it on its own, or as a pair with the original photo so people can see the before."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the studio silhouette",
+      "text": "Edit my photo into a studio backlight portrait. Keep my pose, hairstyle, outfit and body shape exactly the same. Change the background to a clean, bright, seamless white studio wall. Light me only from directly behind, so my face and body fall into deep, almost black shadow. Add a thin, crisp rim of white light that traces the edges of my hair, face profile, shoulders and arms. High contrast, sharp edges, no glow or haze, no extra props, no text. Vertical 4:5."
+    },
+    {
+      "label": "Variation: two of you, back to back",
+      "text": "Edit this photo of two people into one studio backlight portrait. Keep both poses, hairstyles and outfits the same. Place them back to back on a plain bright white background. Light them only from behind so both are dark silhouettes, with a thin, sharp rim of light along their hair, faces and shoulders. Leave a little white space between them. High contrast, clean and simple, no text."
+    },
+    {
+      "label": "Variation: soft winter version",
+      "text": "Edit my photo into a backlit studio portrait on a soft white background. Keep my pose, hair and outfit the same. Light me from behind so I'm a dark silhouette with a fine rim of light, then add a few tiny white snowflakes drifting in front of me, slightly out of focus. Keep it calm and minimal, no glow, no text."
+    },
+    {
+      "label": "Variation for a small business: the product or maker silhouette",
+      "text": "Edit my photo of [my product, e.g. a handmade teapot / me at my pottery wheel] into a studio backlight image. Keep the exact shape of [the product / me and my tools]. Put it on a plain bright white background, lit only from behind, so it becomes a dark silhouette with a thin, crisp rim of light along every edge. Leave clean white space at the top for a short headline I'll add myself. No logos, no added text."
+    }
+  ],
+  "tips": [
+    "Profiles and tilted heads work best. A face looking straight at the camera turns into a plain dark blob.",
+    "Loose hair, hoods and scarves give the rim light more edges to catch.",
+    "If the AI changes your face or outfit, add 'keep everything about me the same; only change the light and background'.",
+    "The white background makes it easy to drop text beside you later for a profile picture or a post cover."
+  ],
+  "tags": [
+    "portrait",
+    "silhouette",
+    "photo-edit",
+    "minimal",
+    "business"
+  ]
+}

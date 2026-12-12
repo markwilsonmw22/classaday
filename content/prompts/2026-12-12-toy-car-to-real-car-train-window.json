@@ -1,0 +1,52 @@
+{
+  "slug": "toy-car-to-real-car-train-window",
+  "title": "Toy car to real car: the little model on the train window drives out full size",
+  "published": "2026-12-12T00:41:00Z",
+  "kind": "video",
+  "tools": [
+    "Kling",
+    "Veo",
+    "Higgsfield",
+    "Runway",
+    "ChatGPT"
+  ],
+  "summary": "A toy model of your car rides on a train window ledge, the train enters a tunnel, and your real car drives out onto the highway.",
+  "why": "Trend Template's TikTok AI chart for December 11, 2026 lists 'Toy Car to Real Car' as first seen on December 7, with the top AI version at about 6.2 million views; it was marked as cooling, so it's past its peak but still widely posted. MakeViral traces this train-window edit to an Instagram reel from October 19, 2026, and Imageat describes a snowy 'winter drift' take spreading on TikTok since November 20. We haven't covered it before.",
+  "steps": [
+    "Take a clear side or three-quarter photo of your own car in daylight. Crop out other cars and number plates if you like.",
+    "Optional: in ChatGPT or Gemini, ask for a 'small die-cast toy model of this exact car' on a train window ledge, and use that as your first frame.",
+    "Upload the photo (or the toy picture) to an image-to-video tool, paste the main prompt, and set vertical 9:16, 8 to 10 seconds.",
+    "Generate a few takes and keep the one where the toy grows smoothly. Add train and engine sounds if your tool doesn't make them."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the train-window transformation",
+      "text": "Vertical 9:16 video, about 10 seconds. A small die-cast toy model of the car in my photo sits on the ledge of a moving train window. Golden sunset light and green hills slide past outside. The train enters a tunnel and the window goes dark, with lights streaking past. The toy's tail lights switch on and glow red. The camera glides forward through the window, the ledge becomes the tunnel road, and the toy grows into the full-size car. It drives out of the tunnel into a flash of white light and cruises down a highway at night. Keep the car's colour, shape and wheels exactly like my photo. No logos or badges added, no text."
+    },
+    {
+      "label": "Variation: winter drift",
+      "text": "Vertical 9:16 video, about 12 seconds, one low tracking shot. A gloved hand sets a small toy model of the car in my photo on fresh snow in an open field. The toy drives off and drifts, throwing a puff of powder at the camera. When the snow clears, the real full-size car slides out of it, does one slow, controlled loop on the empty snowy field with its headlights on, and drives off toward mountains. Engine hum and crunching snow. Keep the car identical to my photo. No people in danger, no logos added."
+    },
+    {
+      "label": "Variation: first car or new-to-you car reveal",
+      "text": "Vertical 9:16 video, about 8 seconds. A small toy version of the car in my photo sits on a kitchen table beside a set of keys and a little red bow. The camera pushes in on the toy until it fills the frame, then pulls back to show the real car parked in a snowy driveway with the same red bow on the hood. Warm morning light. Keep the car exactly like my photo. No text."
+    },
+    {
+      "label": "Variation for a small business: the detailing before and after",
+      "text": "Vertical 9:16 video, about 10 seconds. A small toy model of the car in my photo sits on a shop counter, dusty and dull. A hand gives it one quick wipe with a cloth and it starts to shine. The camera pushes in, the counter becomes our [car wash / detailing bay], and the toy grows into the real full-size car, now gleaming under bright shop lights. Keep the car's colour and shape like the photo. Leave space at the bottom for our shop name, which I'll add myself. No other logos."
+    }
+  ],
+  "tips": [
+    "Use only your own car, or a car whose owner said yes.",
+    "If the toy and the real car don't match, generate the toy picture first and give the video tool both pictures.",
+    "Ask for 'smooth, continuous camera move' so the growth feels like one shot, not a cut.",
+    "Blur your plate in the photo before you upload it if you'd rather not share it."
+  ],
+  "tags": [
+    "video",
+    "image-to-video",
+    "cars",
+    "transformation",
+    "business"
+  ]
+}

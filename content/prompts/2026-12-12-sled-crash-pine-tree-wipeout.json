@@ -1,0 +1,51 @@
+{
+  "slug": "sled-crash-pine-tree-wipeout",
+  "title": "Sled crash: you fly off a snowy jump and hug a pine tree",
+  "published": "2026-12-12T00:42:00Z",
+  "kind": "video",
+  "tools": [
+    "Kling",
+    "Veo",
+    "Higgsfield",
+    "Runway"
+  ],
+  "summary": "From one winter photo: you race down a hill on a sled, launch off a bump, land in a pine tree's arms, and pine cones bonk you on the head.",
+  "why": "Smew's TikTok trend chart for December 9, 2026 lists 'Sled Crash AI' at its peak: a rider flies off a snowy jump and slams into a pine tree, in a 10-second clip. On December 11, Trend Template's chart added 'Snow Trampoline', a new take where you bounce off a snowy trampoline into a tree; its top AI version had about 488,000 views. Our 'snow road jump' pack is a calm, cinematic moment; this one is pure slapstick.",
+  "steps": [
+    "Pick a full-body photo of yourself (or your kid, with a parent's OK) in winter clothes. A photo where you're sitting works well.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and about 10 seconds. Generate three or four takes; the timing of the tree hug makes or breaks it.",
+    "Add a big 'whoa!' sound or a sledding song and post. Keep the caption short, like 'every single winter'."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the sled wipeout",
+      "text": "Vertical 9:16 video, about 10 seconds, funny cartoon-style slapstick. The person from my photo sits on a small sled, knees up, racing straight down a snowy hill toward the camera, mouth open and yelling with joy. They hit a snowy bump and fly into the air, arms and legs spread, with snowy mountains behind. Cut to them landing softly chest-first against a big fluffy pine tree and hugging the trunk while the sled drops into the snow. They slide down into a deep, soft snowdrift, sit up dazed and laughing, and two pine cones bounce off their toque. Nobody is hurt. Keep their face, hair and winter clothes the same as the photo."
+    },
+    {
+      "label": "Variation: snow trampoline",
+      "text": "Vertical 9:16 video, about 8 seconds, playful and silly. The person from my photo stands on a backyard trampoline covered in fresh snow. They bounce once, twice, then a third huge bounce sends them flying in a slow arc over the fence, still smiling. They land gently in the branches of a snowy pine tree, which sways and dumps a soft pile of snow on them. They poke their head out and grin at the camera. Nobody is hurt. Keep their face and outfit the same as the photo."
+    },
+    {
+      "label": "Variation: pet on a sled",
+      "text": "Vertical 9:16 video, about 8 seconds, cute and funny. The pet from my photo rides a tiny red sled down a snowy hill, ears flapping. It hops off a small bump, sails through the air and lands in a soft pile of snow under a pine tree. A single pine cone drops beside it. The pet pops its head out of the snow and shakes it off, happy. Nobody is hurt. Keep the pet's colours and markings exactly like the photo."
+    },
+    {
+      "label": "Variation for a small business: the snow day closing notice",
+      "text": "Vertical 9:16 video, about 8 seconds, light slapstick. The person from my photo, wearing our [shop apron / uniform colour], sleds down a snowy street toward the camera holding a paper bag. They hit a bump, fly up, and land softly against a snowy pine tree outside a small shop, holding the bag safely in the air. They give a thumbs-up. Leave clear space at the top for text I'll add myself, like our snow-day hours. Nobody is hurt. Keep their face the same as the photo."
+    }
+  ],
+  "tips": [
+    "Always add 'nobody is hurt' and 'soft snow'. It keeps the clip funny instead of scary.",
+    "Ask for 'cartoon-style slapstick' if the crash looks too real.",
+    "Only use photos of people who agreed, and kids only with a parent's OK.",
+    "It's AI, so leave the real stunt alone. Sled on hills away from trees and roads."
+  ],
+  "tags": [
+    "video",
+    "image-to-video",
+    "winter",
+    "funny",
+    "business"
+  ]
+}
