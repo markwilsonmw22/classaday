@@ -1,0 +1,51 @@
+{
+  "slug": "one-day-just-a-memory-glow-dissolve",
+  "title": "\"One day, I'll be just a memory\": you dance, then break into glowing dust",
+  "published": "2026-12-12T06:37:00Z",
+  "kind": "video",
+  "tools": [
+    "Kling",
+    "Veo",
+    "Higgsfield",
+    "Runway"
+  ],
+  "summary": "From one photo: you dance like nobody's watching, then scatter into glowing dust and sparks and fade out in a soft white flash.",
+  "why": "A clip of someone dancing on a coffee table, then breaking into glowing dust and a white flash under the caption \"One day, I will be just a memory,\" reached about 7 million plays after a 30 November post. Trend Template's AI chart still listed it on 11 December. The template first appeared in Indonesia in May 2026.",
+  "steps": [
+    "Pick a clear, full-body photo of yourself with some space around you. A living room or kitchen works well.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt. Set vertical 9:16 and about 9 seconds.",
+    "Generate three or four takes. Keep the one where the dance feels silly and the dissolve looks soft, not scary.",
+    "Add the caption \"One day, I'll be just a memory\" (or your own line) and a gentle, wistful song."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: dance, then dissolve",
+      "text": "Vertical 9:16 video, about 9 seconds, warm home-video look. The person from my photo dances freely in their living room for the first five seconds: goofy, happy moves, arms up, laughing. Then, mid-move, they freeze and their body slowly breaks apart into tiny glowing gold particles, soft wisps of dark smoke and small crackles of light, drifting up and away. The particles swirl once and fade into a bright, soft white flash that fills the frame. Gentle and bittersweet, not scary. Keep their face, hair and clothes the same as the photo until the dissolve starts."
+    },
+    {
+      "label": "Variation: with your crew",
+      "text": "Vertical 9:16 video, about 9 seconds, cosy holiday party look. The group of friends from my photo dance together in a kitchen with string lights, laughing and bumping shoulders. On the last beat, all of them scatter at once into warm glowing dust and sparkles that float up toward the lights, then the whole frame melts into a soft white glow. Sweet and nostalgic, not sad. Keep every face and outfit the same as the photo."
+    },
+    {
+      "label": "Variation: your pet",
+      "text": "Vertical 9:16 video, about 8 seconds, warm and sweet. The pet from my photo hops around happily on a rug, wagging and spinning in a little circle. Then it turns into a cloud of soft glowing sparkles in the shape of the pet, which float up gently and fade into a warm white light. Calm and loving, not scary. Keep the pet's colours and markings exactly like the photo."
+    },
+    {
+      "label": "Variation for a small business: the last day of a seasonal item",
+      "text": "Vertical 9:16 video, about 9 seconds, playful. The person from my photo, wearing our [apron / uniform colour], does a happy little dance behind the counter of a small shop, holding up [our seasonal product]. On the last beat, the product (not the person) bursts into glowing gold sparkles that drift up and fade into a soft white flash. The person waves goodbye to it with a smile. Leave clear space at the top for text I'll add myself, like the real last day it's available."
+    }
+  ],
+  "tips": [
+    "Add \"gentle, not scary\" to the prompt. Without it, the smoke can look dark and dramatic.",
+    "A photo with you in the middle and a plain background gives the cleanest dissolve.",
+    "Only use photos of people who agreed to be in it, and keep the caption light. It's about enjoying now, not saying goodbye.",
+    "For the business version, only post a \"last day\" if it's true."
+  ],
+  "tags": [
+    "video",
+    "image-to-video",
+    "dance",
+    "nostalgia",
+    "business"
+  ]
+}
