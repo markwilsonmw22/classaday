@@ -1,0 +1,51 @@
+{
+  "slug": "banana-and-chicken-pet-costume-dance",
+  "title": "Banana and chicken: your pets dance side by side in silly costumes",
+  "published": "2026-12-12T12:46:00Z",
+  "kind": "video",
+  "tools": [
+    "Kling",
+    "Veo",
+    "Higgsfield",
+    "Runway"
+  ],
+  "summary": "Two pets stand up in the living room, one in a banana suit, one in a chicken suit, and dance on the beat. Works with one pet too.",
+  "why": "Jump on the Trend's AI video list added 'Chicken Banana' on December 11, 2026: two golden retrievers in banana and chicken suits dance to a 2025 dance song, from a TikTok posted December 4. The page counts other pet versions from December 1 and December 5 with about 88,000 to 132,000 views each, and estimates about 10 million views across TikTok. Our other pet dance packs put pets in ballet tutus or a parked car; this one is a costume duo.",
+  "steps": [
+    "Pick a clear photo of each pet. If you only have one pet, use the one-pet variation.",
+    "Open an image-to-video tool that takes reference images, upload the photos and paste the main prompt.",
+    "Set vertical 9:16 and about 15 seconds. Generate a few takes and keep the one where the moves land on a steady beat.",
+    "Add an upbeat, bouncy song from the app's music library and line up the paw-up moments with the beat."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the costume duo",
+      "text": "Vertical 9:16 video, about 15 seconds, bright and funny. A sunny, tidy living room. The two pets from my photos stand side by side on their back legs, facing the camera. The pet on the left wears a fluffy yellow chicken costume with a red comb, big googly eyes and orange felt feet. The pet on the right wears a soft yellow banana costume with a brown stem on top. On a steady, bouncy beat, the banana throws both front paws up over its head and brings them down. The chicken bobs its head and kicks one foot out. Quick zoom in between them, then back out. End with the banana holding both paws on its head, mouth open in surprise. Keep each pet's face, colours and markings exactly like the photos."
+    },
+    {
+      "label": "Variation: one pet, two outfits",
+      "text": "Vertical 9:16 video, about 12 seconds, silly. The pet from my photo stands on its back legs in a bright kitchen, wearing a soft yellow banana costume, and pumps its front paws up and down on the beat. Quick spin, and it's now in a fluffy yellow chicken costume with a red comb, bobbing its head and kicking a foot. One more spin back to the banana for a final paws-up pose. Keep the pet's face and markings exactly like the photo."
+    },
+    {
+      "label": "Variation: holiday edition",
+      "text": "Vertical 9:16 video, about 15 seconds, festive and funny. A living room with a decorated Christmas tree and soft lights. The two pets from my photos stand on their back legs in matching costumes: one a banana with a tiny Santa hat on the stem, one a fluffy chicken in a red and white knit scarf. They dance side by side on a jolly beat: paws up, head bobs, a little hop together on the last beat. Light snow falls past the window behind them. Keep each pet's face and markings exactly like the photos."
+    },
+    {
+      "label": "Variation for a small business: the mascot dance",
+      "text": "Vertical 9:16 video, about 12 seconds, upbeat. Inside a small, bright shop with shelves in the background. The shop pet from my photo stands on its back legs in a soft yellow banana costume next to a counter that shows our product, [product]. On the beat it throws its paws up, then points at the product, then does a little hop. Leave clear space at the top for text I'll add myself, like this week's special. Keep the pet's face and markings exactly like the photo."
+    }
+  ],
+  "tips": [
+    "Describe the costumes in detail (colour, comb, stem, felt feet). Vague costumes come out messy.",
+    "Use music the app gives you, so the post isn't muted for copyright.",
+    "If the pets look stiff, add 'loose, bouncy, cartoon-style moves'.",
+    "Keep it AI. Most real pets don't enjoy full-body costumes or standing up for long."
+  ],
+  "tags": [
+    "pets",
+    "video",
+    "dance",
+    "funny",
+    "business"
+  ]
+}

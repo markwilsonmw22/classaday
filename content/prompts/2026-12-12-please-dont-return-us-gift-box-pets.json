@@ -1,0 +1,51 @@
+{
+  "slug": "please-dont-return-us-gift-box-pets",
+  "title": "\"Please don't return us\": a gift box falls off the truck, and your pets pop out dancing",
+  "published": "2026-12-12T12:45:00Z",
+  "kind": "video",
+  "tools": [
+    "Kling",
+    "Veo",
+    "Higgsfield",
+    "Runway"
+  ],
+  "summary": "From a photo of your pet: a Christmas box tumbles off a delivery truck, a hand opens it, and your pets in Santa hats wave and dance inside.",
+  "why": "Jump on the Trend's AI video list added 'Please Don't Return Us' on December 7, 2026. It traces it to an Instagram reel from December 2 where a box falls off a truck and three lambs in Santa hats dance inside; that reel and a December 3 follow-up had about 3.6 million likes together by December 7. Our Santa suit pet pack dresses your pet up at home; this one is a surprise delivery from the road.",
+  "steps": [
+    "Pick a clear, front-facing photo of each pet (one to three pets). Good light and a plain background help.",
+    "Open an image-to-video tool that takes reference images, upload the photos and paste the main prompt.",
+    "Set vertical 9:16 and 10 to 15 seconds. Generate a few takes and keep the one where the box lands upright and the faces look most like your pets.",
+    "Add cheerful Christmas music and a caption from your pets' point of view, like 'Please don't return us. We already decorated.'"
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the special delivery",
+      "text": "Vertical 9:16 video, about 15 seconds, one continuous shot, cosy and funny. A delivery truck stacked high with brown boxes drives along a snowy road. One box wrapped in red paper with a gold bow bounces off the top, tumbles across the snowy shoulder and lands upright on soft snow. A gloved hand reaches in and pulls the flaps open. The camera rises and looks down into the box. Inside, on a cream knit blanket with two pine cones, the pets from my photos sit in little red Santa hats. They stand up on their back legs, pump their front paws to the music, then wave at the camera. Nobody is hurt and the box lands gently. Keep each pet's face, colours and markings exactly like the photos."
+    },
+    {
+      "label": "Variation: the follow-up, already decorated",
+      "text": "Vertical 9:16 video, about 10 seconds, warm and cute. Close-up looking down into an open cardboard gift box in a cosy living room. The pets from my photos sit inside wearing small festive outfits. The inside of the box is already decorated with tiny string lights, a mini wreath and a little hand-written sign that says 'Please don't return us'. The pets look up at the camera with big hopeful eyes, then one tilts its head and the other raises a paw. Soft glow from a Christmas tree behind. Keep each pet's face and markings exactly like the photos."
+    },
+    {
+      "label": "Variation: one pet, front porch drop-off",
+      "text": "Vertical 9:16 video, about 10 seconds, playful. A snowy front porch with a wreath on the door. A box tied with a big red ribbon slides gently down the snowy steps and stops at the door mat. The ribbon loosens by itself, the lid pops up, and the pet from my photo sits up inside in a tiny Santa hat. It looks around, sees the camera, and does a little happy dance with its front paws. Snow falls softly. Keep the pet's colours and markings exactly like the photo."
+    },
+    {
+      "label": "Variation for a small business: the box that won't go back",
+      "text": "Vertical 9:16 video, about 10 seconds, cheerful. A gift box in [our brand colour] wrapping slides off a stack of parcels on a small shop counter and lands upright. A hand opens it. Inside, the shop pet from my photo sits next to one of our products, [product], wearing a tiny Santa hat, and holds a paw over the product like it's guarding it. Leave clear space at the top for text I'll add myself, like our last day to order. Keep the pet's face and markings exactly like the photo."
+    }
+  ],
+  "tips": [
+    "Use one clear photo per pet. Two or three pets in one box works, but more than that and faces start to blur together.",
+    "If the box crash looks rough, add 'the box lands gently on soft snow' and 'cartoon-cosy style'.",
+    "The caption does half the work. Write it as your pets talking.",
+    "It's a joke. Real pets are never a surprise gift, so keep the fun on screen."
+  ],
+  "tags": [
+    "pets",
+    "video",
+    "christmas",
+    "image-to-video",
+    "business"
+  ]
+}
