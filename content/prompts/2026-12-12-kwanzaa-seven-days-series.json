@@ -1,0 +1,40 @@
+{
+  "slug": "kwanzaa-seven-days-series",
+  "title": "Seven days, seven principles: plan a short Kwanzaa post for each day",
+  "published": "2026-12-12T18:40:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Kwanzaa runs December 26 to January 1. Use AI to plan one small post per day, one principle each, in your own family's words.",
+  "why": "The Farmers' Almanac guide, updated December 11, 2026, confirms Kwanzaa runs from Saturday, December 26, 2026 to Friday, January 1, 2027, with one of seven principles marked each day, starting with Umoja (unity). We haven't had a Kwanzaa pack yet, and two weeks is enough time to plan a calm, day-by-day series.",
+  "steps": [
+    "Tell the AI what your family or group really does for Kwanzaa: the foods, the music, the people, the moments you share.",
+    "Ask for one small post idea per day, one principle each, in order. Keep each one to a single photo or a short clip.",
+    "Read every line and change anything that doesn't sound like you. Your own words matter more than polished ones.",
+    "Number your posts (\"Day 3 of 7: Ujima\") so people can follow along."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: one post for each day",
+      "text": "I want to post a short Kwanzaa series, one post a day from December 26 to January 1. Use the seven principles in order: Umoja (unity), Kujichagulia (self-determination), Ujima (collective work and responsibility), Ujamaa (cooperative economics), Nia (purpose), Kuumba (creativity) and Imani (faith). Our family usually [list what you really do: foods, music, gatherings, crafts, people you honour]. For each day, give me one simple photo or video idea that connects the principle to something we really do, plus a warm caption under 25 words. Respectful, personal tone. Don't invent traditions we didn't mention."
+    },
+    {
+      "label": "Variation: explain it for kids",
+      "text": "My kids are [ages]. Explain each of the seven Kwanzaa principles in one or two short sentences they can understand. For each one, suggest a small activity we can do together that day, at home, in under 20 minutes, with things we already have. Keep it friendly and simple."
+    },
+    {
+      "label": "Variation: a table-setting picture for the first post",
+      "text": "Create a warm, realistic photo of a Kwanzaa table at home in the evening. A wooden seven-branched candleholder sits on a woven straw mat. It holds seven candles: one black in the middle, three red on the left and three green on the right. Around it: ears of corn, a bowl of fruit and vegetables, and a simple wooden cup. Soft candlelight, deep reds, greens and warm wood tones. No people, no text, no logos. Leave space at the top for a caption."
+    },
+    {
+      "label": "Variation for a small business: Ujamaa day",
+      "text": "I run [type of business] in [town]. For Ujamaa (cooperative economics) on December 29, write a short post that thanks our community and shines a light on 3 local makers or businesses we really work with or buy from: [list their names and what they do]. Warm and simple, under 60 words. No sales pressure, no made-up deals or numbers."
+    }
+  ],
+  "tips": [
+    "Ask the AI to check the spelling of each principle, then check it yourself against a trusted guide before you post.",
+    "Candles: set up the shot first, then light them, and never leave them burning unattended.",
+    "Started late? \"Day 4 of 7\" is still a series. Pick up where you are.",
+    "Ask family and friends before you post them, and keep kids' faces out if they'd rather."
+  ],
+  "tags": ["kwanzaa", "holiday", "family", "series", "business"]
+}

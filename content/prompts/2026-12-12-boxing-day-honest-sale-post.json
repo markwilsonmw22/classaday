@@ -1,0 +1,40 @@
+{
+  "slug": "boxing-day-honest-sale-post",
+  "title": "Boxing Day, made clear: one graphic and one caption with your real deals",
+  "published": "2026-12-12T18:42:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Boxing Day is Saturday, December 26. Make a clean sale graphic and a plain caption that lists your real deals, hours and dates, so shoppers can plan.",
+  "why": "Boxing Day 2026 falls on Saturday, December 26, and it's a statutory holiday in Ontario, Newfoundland and Labrador, the Northwest Territories and Nunavut (timeanddate.com). CTV News reported after last year's Boxing Day that Canadian shoppers have become more deliberate and do their research first, so a clear post with real details, put up early, is worth making now.",
+  "steps": [
+    "Write down your real Boxing Day details: what's on sale, the real discount, the dates and your hours. Nothing else goes in.",
+    "Use the main prompt to make the graphic. Then check every word and number on it against your list.",
+    "Use the caption prompt to write the post. Paste your details in exactly as they are.",
+    "Post it a few days before, then share it again on Boxing Day morning."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: a clean sale graphic",
+      "text": "Design a square graphic for my [type of business, for example a small outdoor gear shop] Boxing Day sale. Use only these words, spelled exactly: 'Boxing Day' at the top, '[your real offer, for example 20% off all winter boots]' in the middle, and 'Sat. Dec. 26 · [your hours]' at the bottom. Style: crisp winter morning light, a simple flat-lay of [your real product] on a [white / pale wood / soft grey] surface, lots of empty space, a few small snowflakes. Clean, bold, easy to read on a phone. No other text, no logos, no crossed-out prices, no countdown timers."
+    },
+    {
+      "label": "Variation: put my own product photo in",
+      "text": "Here is a photo of my product. Keep the product exactly as it is: same shape, colours and labels. Place it on a clean winter background with soft daylight and a light dusting of snow around it. Add the words 'Boxing Day · Sat. Dec. 26' at the top in a bold, simple font. No other text."
+    },
+    {
+      "label": "Variation: the caption",
+      "text": "Write a short Boxing Day post for my [type of business] in [town]. Use only these real details, exactly as written: [what's on sale, the discount, the dates, the hours, in-store or online, any limits]. Friendly, plain tone, under 60 words. Start with the most useful detail. No fake urgency, no 'only a few left' unless I said so, and no prices or numbers I didn't give you."
+    },
+    {
+      "label": "Variation: closed on Boxing Day? Say so nicely",
+      "text": "My [type of business] in [town] is closed on Boxing Day, Saturday, December 26. Write a warm, short post that says when we're closed, when we reopen ([day and hours]), and thanks our customers for the year. Under 40 words. Then design a simple matching square graphic with the words 'Closed Dec. 26 · Back [day]' on a soft winter background."
+    }
+  ],
+  "tips": [
+    "AI often misspells words or changes numbers on graphics. Read every character before you post.",
+    "Only advertise discounts you'll really honour, and say if there are limits like \"while stock lasts\" or \"in-store only\".",
+    "Statutory holiday rules vary by province. Check what applies to your shop's hours and staff.",
+    "Save the graphic as a template. Change the words and use it again for New Year's or a January clear-out."
+  ],
+  "tags": ["boxing-day", "small-business", "sale", "canada", "business"]
+}
