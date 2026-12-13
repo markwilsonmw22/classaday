@@ -1,0 +1,40 @@
+{
+  "slug": "rainbow-breath-selfie",
+  "title": "Rainbow breath: you breathe out, and a glowing puff of colour drifts away",
+  "published": "2026-12-13T12:36:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "Turn one selfie into a short clip where your breath comes out as a soft rainbow cloud, in the cold air or under party lights.",
+  "why": "TrendTemplate's TikTok AI trends chart (as of December 12, 2026) lists \"Rainbow Breath\", first seen December 12, with about 26,500 uses of its sound per day. Media.io and Dreamina both describe the effect: a colourful puff comes out of your mouth while your face stays the same. Our blue snowflake pack blows snow off your palm; this one turns your own breath into colour.",
+  "steps": [
+    "Pick a clear, front-facing selfie with your face well lit and your mouth visible. A winter outdoor photo or a dim room with coloured lights both work.",
+    "Use the main prompt in an image-to-video tool. Keep it short, 5 to 8 seconds, so the puff is the star.",
+    "Check that your face, hair and clothes stay the same from start to end. Run it again if the colours cover your face.",
+    "Add a cheerful sound and post it vertical."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: winter rainbow breath",
+      "text": "Use my photo as the first frame. I'm outside on a cold winter day in a knit hat, facing the camera. I take a small breath in, then breathe out slowly. Instead of plain white mist, a soft cloud in rainbow colours (red, orange, yellow, green, blue, violet) comes from my mouth, glows gently, and drifts off to one side of the frame before fading. My face stays clear and exactly the same. Soft side light, light snow in the background, a small smile at the end. Gentle handheld feel, 6 seconds, vertical."
+    },
+    {
+      "label": "Variation: party lights, three bursts",
+      "text": "Use my photo as the first frame. I'm in a dim room lit by coloured LED strips, with a few balloons and tiny floating sparkles behind me. I nod to the beat, then puff out three short bursts of glowing rainbow mist, one after another, each a little bigger. The bursts float to the side and fade. My face, hair and outfit stay exactly the same. Fun, bouncy energy, 8 seconds, vertical."
+    },
+    {
+      "label": "Variation: two friends",
+      "text": "Use this photo of me and my friend side by side outdoors in winter coats. We count down with our fingers, then both breathe out at the same time. Two soft rainbow clouds meet in the middle and swirl into a small heart shape before fading. Same faces, same clothes. We laugh at the camera. 7 seconds, vertical."
+    },
+    {
+      "label": "Variation: for a party or balloon shop",
+      "text": "Use this photo of me standing in my shop in front of our real balloon displays. I face the camera and breathe out a soft cloud of rainbow mist that drifts across the balloons, and the balloons sway gently as it passes. Keep my face and the shop exactly as in the photo. Bright, friendly feel, 6 seconds, vertical. No text, no logos."
+    }
+  ],
+  "tips": [
+    "Ask for the puff to drift to one side. If it sits in front of your face, the AI often changes how you look.",
+    "Name the colours in order. It keeps the cloud looking like a rainbow and not a grey blur.",
+    "Plain clothes without logos work best. Crop out any brand names before you start.",
+    "For a shop post, only show your real space and products, and only include staff or customers who agreed."
+  ],
+  "tags": ["video", "image-to-video", "selfie", "winter", "business"]
+}
