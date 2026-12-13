@@ -1,0 +1,51 @@
+{
+  "slug": "keep-the-change-pet-pizza-driver",
+  "title": "\"Keep the change\": your pet delivers the pizza and gets a tip it can't believe",
+  "published": "2026-12-13T18:37:00Z",
+  "kind": "video",
+  "tools": [
+    "Kling",
+    "Veo",
+    "Higgsfield",
+    "CapCut"
+  ],
+  "summary": "From one photo, your dog or cat turns up at the door in a delivery cap, gets a huge tip, and tears up with joy before asking for one more.",
+  "why": "Jump on the Trend's TikTok list added 'Keep the Change Pizza Delivery' on December 12, 2026. It says the skit started on Instagram and that a cat version posted December 5 had about 2.6 million views by December 12. A Starrd guide dated December 5 traces it to a TikTok clip from November 21 and shows people remaking it with themselves or their pets as the driver.",
+  "steps": [
+    "Pick a clear, front-facing photo of your pet in good light. A plain background helps the tool keep the face right.",
+    "Open an image-to-video tool that takes a reference photo, upload it and paste the main prompt.",
+    "Set vertical 9:16 and 10 to 15 seconds. Make a few takes and keep the one where your pet's face looks most like them.",
+    "Add short captions for the lines, like 'Keep the change' and 'Wait… seriously?', and post it with a cosy evening sound."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the big tip",
+      "text": "Vertical 9:16 video, about 15 seconds, handheld phone look, warm porch light at night, light snow falling. The front door opens. The pet from my photo stands upright on the doormat in a little red delivery cap and a puffy winter vest, holding a pizza box in its front paws. A human hand from off screen gives it a folded bill and the words 'Keep the change' appear as a caption. The pet looks at the bill, then at the camera, eyes going wide and shiny. It presses a paw to its chest, then hides its face in its other paw with happy little sobs. The hand holds out a second bill. The pet slowly lifts it up to the porch light to check it's real. Gentle and funny, no real money detail visible. Keep the pet's face, fur colours and markings exactly like the photo."
+    },
+    {
+      "label": "Variation: you're the driver",
+      "text": "Vertical 9:16 video, about 12 seconds, handheld phone look, front porch at night under a warm light. The person in my photo stands at the door in a winter jacket and a plain red cap, holding a warm pizza box. A hand from off screen gives them a folded bill and a caption says 'Keep the change'. They freeze, read the bill twice, put a hand over their heart and turn away to wipe happy tears on their sleeve. They turn back laughing, and the hand offers one more bill. They hold it up to the light, mouth open. Keep the face exactly like my photo. No logos on the cap, box or jacket."
+    },
+    {
+      "label": "Variation: two pets, one delivery",
+      "text": "Vertical 9:16 video, about 12 seconds, cosy and silly. Two pets from my photos stand on a snowy porch in matching little delivery caps, one holding a pizza box and one holding a drink carrier. A hand from off screen gives them a tip. The first pet stares at it, then shows it to the second. They hug each other, both teary-eyed and wagging. The second pet then looks at the camera and holds out a paw, as if asking for one more. Keep each pet's face and markings exactly like the photos."
+    },
+    {
+      "label": "Variation for a small business: thank you to our regulars",
+      "text": "Vertical 9:16 video, about 12 seconds, warm and funny. The shop pet from my photo stands at a customer's door in a plain apron in [our brand colour], holding a box with a simple sticker that says [our shop name]. A hand from off screen gives it a small thank-you card instead of money. The pet reads it, gets teary, presses the card to its chest and does a happy little hop. Leave clear space at the top for my own text, like 'To our regulars: thank you for this year.' Keep the pet's face and markings exactly like the photo."
+    }
+  ],
+  "tips": [
+    "Keep the story light. Happy tears and a cheeky ask for more is the joke, so skip any sad backstory.",
+    "If the paws can't hold the box, add 'the box rests on a little delivery bag strapped to its back'.",
+    "Leave the money out of focus or use a card. It keeps the clip about the reaction, not the amount.",
+    "Tip your real delivery drivers well this month. It's the best ending to this trend."
+  ],
+  "tags": [
+    "pets",
+    "video",
+    "image-to-video",
+    "funny",
+    "business"
+  ]
+}
