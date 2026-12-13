@@ -1,0 +1,40 @@
+{
+  "slug": "what-languages-do-you-speak",
+  "title": "\"What languages do you speak?\": answer with your quirks, not French or Spanish",
+  "published": "2026-12-13T06:36:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Ask \"What languages do you speak?\" on screen, then answer with quick clips of your habits and quirks. AI writes the funny \"languages\" for you.",
+  "why": "Later's Instagram Reels trends roundup, updated December 11, 2026, lists \"What languages do you speak\": creators pose the question, then reveal quirky answers that show their personality, one quick clip each. Later calls it a low-effort way to show a person's or a brand's personality.",
+  "steps": [
+    "Use the main prompt to get a list of funny \"languages\" that fit you. Pick the four to six that feel most like you.",
+    "Film a short clip for each one: a few seconds of you doing the thing. Add the language name as on-screen text.",
+    "Open with the question \"What languages do you speak?\" as text on screen, then cut quickly from answer to answer.",
+    "Add an upbeat sound from the app's library and ask people to share their own \"languages\" in the comments."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: my secret languages",
+      "text": "I'm making a short video for the 'What languages do you speak?' trend. Instead of real languages, the answers are my habits and quirks, written like languages. A few things about me: [for example, I own too many mugs, I talk to my plants, I say sorry to furniture, I know every coffee order in my family]. Write 15 short answers in the format 'Fluent in ___' or 'Conversational ___'. Each must be under 8 words and easy to show in a 3-second clip. Then mark your 6 favourites and suggest a simple shot for each. Plain English, Canadian spelling, nothing mean."
+    },
+    {
+      "label": "Variation: winter and holiday edition",
+      "text": "Write 12 'What languages do you speak?' answers about winter and the holidays in Canada. Format: 'Fluent in ___'. Ideas: scraping the windshield in two minutes, finding the end of the tape roll, untangling lights, shovelling before the plow comes back. Keep each under 8 words. For each one, suggest a 3-second shot I can film at home or outside."
+    },
+    {
+      "label": "Variation: for friends or family (with their OK)",
+      "text": "I want to make a 'What languages do you speak?' video about my [sister / roommate / dad], who has agreed to be in it. Here's what they're like: [list 4 to 6 habits]. Write 10 kind, funny answers in the format 'Fluent in ___'. Keep them warm, never embarrassing, under 8 words each. Suggest an order that builds to the funniest one last."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "I run [type of business, for example a neighbourhood bakery]. Write 12 answers for a 'What languages do you speak?' video, in the voice of my team. Each answer is a skill or habit from our work, written like a language, for example 'Fluent in reading the oven by smell'. Keep them under 8 words, true to what we really do, and easy to film in 3 seconds behind the counter. End with a one-line caption that invites customers to visit. No made-up claims about awards or sales."
+    }
+  ],
+  "tips": [
+    "Fast cuts make this work. Keep each answer clip to 2 or 3 seconds.",
+    "Specific beats general. \"Fluent in reading the oven by smell\" lands better than \"Fluent in baking\".",
+    "Only film other people who said yes, and keep the jokes kind.",
+    "For a business post, every \"language\" should be something your team really does."
+  ],
+  "tags": ["text", "reels", "instagram", "personality", "business"]
+}

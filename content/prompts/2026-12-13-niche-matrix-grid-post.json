@@ -1,0 +1,40 @@
+{
+  "slug": "niche-matrix-grid-post",
+  "title": "The niche matrix: sort a very specific situation into a funny four-box grid",
+  "published": "2026-12-13T06:37:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Pick a niche moment, draw two axes, and sort people's habits into four boxes. AI helps with the axes, the labels and the layout.",
+  "why": "SocialBee's Instagram memes roundup, updated December 10, 2026, lists \"niche matrix posts\": people sort niche experiences, behaviours or personality types into a grid of contrasting traits. Its example sorts types of content creators by how they act at Thanksgiving.",
+  "steps": [
+    "Choose a very specific situation your followers know well, like a family holiday dinner or the office gift exchange.",
+    "Use the main prompt to get axis ideas and four box labels. Keep the pair of axes that makes you laugh.",
+    "Build the grid as one graphic: two crossing lines, axis words on each end, and a short label in each box. Use the layout prompt if you want AI to describe it for a design tool.",
+    "Post it and ask people which box they're in. The comments do the rest."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: build the matrix",
+      "text": "I'm making a 'niche matrix' post: a grid with two axes that sorts people in one very specific situation. My situation: [for example, people at a family holiday dinner / people at the office gift exchange / people at a hockey rink at 6 a.m.]. Suggest 5 pairs of axes, each with two opposite ends (for example 'arrives early ↔ arrives late' and 'brings food ↔ brings nothing'). For the best pair, write a short, funny label for each of the 4 boxes, under 6 words each, plus one line describing each type. Keep it kind, relatable and never about real named people. Plain English, Canadian spelling."
+    },
+    {
+      "label": "Layout prompt: the graphic",
+      "text": "Create a clean square graphic for social media. A large plus-shaped grid divides it into four equal boxes. Write these axis words at the ends of the lines: top '[axis end]', bottom '[axis end]', left '[axis end]', right '[axis end]'. Inside each box, place one short label: [box 1], [box 2], [box 3], [box 4], with a small simple doodle icon that fits it. Off-white background, dark text, one soft accent colour, bold rounded sans-serif font. Title at the top: '[your title]'. Check every word is spelled exactly as written. No logos."
+    },
+    {
+      "label": "Variation: winter in Canada",
+      "text": "Make a niche matrix about how people handle the first big snowfall of the year in Canada. Give me 3 axis pairs to choose from, then fill the 4 boxes for the funniest pair. Each box gets a label under 6 words and one line about that type. Example axes: 'shovels right away ↔ waits for spring' and 'snow tires on in October ↔ still on all-seasons'. Keep it warm and relatable."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "I run [type of business, for example a yoga studio]. Make a niche matrix that sorts my customers in a friendly way, based on a moment they'll recognise, like [for example, how people pick their mat spot]. Suggest 3 axis pairs, then fill the 4 boxes for the best one with short, kind labels under 6 words. Every type should feel welcome, with no box that mocks anyone. Finish with a caption that asks customers which box they're in."
+    }
+  ],
+  "tips": [
+    "The more niche the situation, the better. \"People at the office gift exchange\" beats \"people at parties\".",
+    "Pick axes that are true opposites so every box has a clear type.",
+    "AI image tools can misspell words. Check every label, or add the text yourself in a design app.",
+    "Keep it about types, not real people. Never put a friend's name in a box without their OK."
+  ],
+  "tags": ["text", "instagram", "meme", "graphic", "business"]
+}
