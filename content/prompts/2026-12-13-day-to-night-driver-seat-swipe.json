@@ -1,0 +1,40 @@
+{
+  "slug": "day-to-night-driver-seat-swipe",
+  "title": "Day to night in the driver's seat: one hand swipe and your evening look appears",
+  "published": "2026-12-13T00:52:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "Sit in a parked car in daylight, swipe a hand across the lens, and AI turns it into night: new outfit, soft dash lights, same face, same seat.",
+  "why": "TrendTemplate's TikTok AI trends chart (as of December 12, 2026) lists \"Steering Wheel Outfit Change\", first seen December 7: a palm wipe turns a daytime look into a night look. AI Prompt Base described the same car transition on December 12. Our lens-wipe pack goes from blurry to sharp; this one keeps the car and changes the time of day and your outfit.",
+  "steps": [
+    "Take a clear photo of yourself in the driver's seat of a parked car, in daylight, looking at the camera. Hands near the wheel, everyday clothes.",
+    "Use the main prompt in an image-to-video tool. If your tool takes two frames, make the night look first with the still-image prompt and use it as the end frame.",
+    "Check that your face, hair and the car's inside stay the same after the swipe. Run it again if anything drifts.",
+    "Post it with a short line about where you're heading tonight."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the swipe",
+      "text": "Use my photo as the first frame. I'm sitting in the driver's seat of a parked car in soft daylight, in casual clothes. I smile, then raise one palm and swipe it slowly across the camera lens. As my hand clears the frame, it's night: I'm in the same seat, same face, same hair, now wearing a sharp evening outfit [for example a black leather jacket and a simple silver necklace / a dark blazer and a crisp shirt]. Warm, low dashboard lights and a soft glow from the street outside. I look at the camera with a small, confident smile. Handheld phone feel, smooth motion, 8 seconds, vertical. The car stays parked the whole time."
+    },
+    {
+      "label": "Still image: the night look (for two-frame tools)",
+      "text": "Edit this photo of me in the driver's seat. Keep my face, hair, body and the car's inside exactly the same. Change the time to night: dark windows with blurred city lights, soft [warm amber / deep red / cool blue] glow from the dashboard on my face. Change my clothes to [describe your evening outfit]. Realistic phone photo, natural skin, no extra people, no visible brand logos."
+    },
+    {
+      "label": "Variation: two of you",
+      "text": "Use this photo of me and my friend in the front seats of a parked car in daylight, both in everyday clothes. My friend swipes a hand across the lens. After the swipe it's night, and we're both in matching evening outfits [describe them], with warm dash lights and the street glowing outside. Same faces, same seats. We turn to the camera and laugh. 8 seconds, vertical, the car stays parked."
+    },
+    {
+      "label": "Variation: for a salon or clothing shop",
+      "text": "Use this photo of my client in the driver's seat of a parked car in daylight, with their everyday hair and clothes. They swipe a palm across the lens. After the swipe it's night, and they have [the real style we offer, for example a sleek blowout / an evening outfit from our shop], lit by soft dashboard light. Keep their face exactly the same. Calm, polished feel, 8 seconds, vertical. No text, no logos."
+    }
+  ],
+  "tips": [
+    "Film or photograph only in a parked car with the engine off. Never record while driving.",
+    "Cover or crop out the car badge and any logos on the steering wheel before you start.",
+    "A plain daylight photo with your face well lit gives the AI the best chance of keeping you the same after the swipe.",
+    "For a business post, only show a client who agreed, and only show a look you really offer."
+  ],
+  "tags": ["video", "image-to-video", "transition", "outfits", "business"]
+}
