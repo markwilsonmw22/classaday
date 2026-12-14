@@ -1,0 +1,40 @@
+{
+  "slug": "cant-i-have-a-bite-pet-phone-payback",
+  "title": "\"Can't I have a bite?\": you say no, and your pet gets even with your phone",
+  "published": "2026-12-14T18:40:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "CapCut"],
+  "summary": "From one photo, your cat or dog begs for a bite of the roast, hears no, then calmly cracks your phone screen with a kitchen mallet.",
+  "why": "TrendTemplate's TikTok AI trends chart, checked December 14, 2026, lists 'Pet Revenge Smash Phone' as a current trend, first seen December 11. Media.io added a how-to page for it on December 7. In each clip, a pet asks for a bite of the meat on the counter, the owner says no, and the pet taps the owner's phone with a meat mallet until the screen cracks.",
+  "steps": [
+    "Pick a clear photo of your pet with its face and front paws in view. Good light helps the tool keep it looking like your pet.",
+    "Open an image-to-video tool that takes a reference photo, upload it and paste the main prompt.",
+    "Set vertical 9:16 and about 8 to 10 seconds. Make a few takes and keep the one where the mallet stays in the paws and the phone stays still until the tap.",
+    "If one take can't do it all, make the 'no' moment and the mallet moment as two clips and join them in a video editor. Say it was made with AI when you post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the petty payback",
+      "text": "Vertical 9:16 video, about 10 seconds, bright home kitchen, funny and deadpan. Use the pet from my photo and keep its face, fur colours and markings exactly the same. Shot 1: the pet sits on the counter next to a cutting board with a piece of roast meat. It looks up at the camera with big, hopeful eyes and reaches one paw toward the meat. Shot 2: a hand comes into frame and gently waves no, then slides the cutting board away. Shot 3: the pet looks at a smartphone lying face up on the counter, then calmly picks up a small wooden kitchen mallet with both front paws and taps the phone once. The screen cracks with a crisp spiderweb pattern. Shot 4: the pet sets the mallet down and stares straight at the camera, totally calm. Cartoon-style comedy, no one is hurt, no logos, no text."
+    },
+    {
+      "label": "Variation: two pets, one plan",
+      "text": "Use the pets from photo 1 and photo 2 and keep both looking exactly as they do in the photos. Vertical 9:16, 10 seconds, cosy kitchen. Both pets sit by the counter and beg for a bite of a holiday roast. A hand waves no. The pets look at each other. One pushes the phone into the middle of the counter, the other lifts a small wooden mallet and taps it once. The screen cracks. Both pets turn to the camera at the same time with innocent faces. Playful slapstick, no one is hurt, no logos, no text."
+    },
+    {
+      "label": "Variation: the gentle version",
+      "text": "Use the pet from my photo and keep its look exactly the same. Vertical 9:16, 8 seconds, warm kitchen light. The pet begs for a bite of the turkey on the counter. A hand waves no. The pet slowly nudges the phone across the counter with one paw, holding eye contact with the camera, until the phone drops softly into a full bowl of flour with a puff of white dust. The pet licks its paw and walks off. Funny and calm, no logos, no text."
+    },
+    {
+      "label": "Variation for a small business: the shop cat wants a sample",
+      "text": "Use the pet from my photo as our shop mascot and keep its look exactly the same. Vertical 9:16, 10 seconds, inside our [type of shop, e.g. butcher, deli or bakery], based on the second photo I uploaded. The pet sits on the counter beside a tray of [our product] and looks up hopefully. A hand in our apron waves no. The pet eyes the shop's order tablet on the counter, picks up a small wooden mallet and raises it, then freezes and slowly puts it down when the hand finally offers a tiny piece. The pet eats it happily. Ends on our product on the counter. Friendly, no text, no other logos."
+    }
+  ],
+  "tips": [
+    "Use your own pet's photo. Ask for 'cartoon-style comedy, no one is hurt' so the clip stays silly, not harsh.",
+    "The joke lives in the stare at the end, so ask for a long, calm look at the camera after the crack.",
+    "If the mallet floats or the paws melt into it, ask for 'holding the mallet in both front paws, mallet stays the same size.'",
+    "It's all made up. Never put a real phone or real food near your pet to copy it."
+  ],
+  "tags": ["pets", "video", "image-to-video", "funny", "business"]
+}

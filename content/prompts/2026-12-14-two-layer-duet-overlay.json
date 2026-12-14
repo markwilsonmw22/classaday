@@ -1,0 +1,40 @@
+{
+  "slug": "two-layer-duet-overlay",
+  "title": "Two-layer duet: two see-through copies of you sing different lines at once",
+  "published": "2026-12-14T18:40:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Higgsfield", "CapCut", "Veo"],
+  "summary": "One portrait becomes two faded, offset copies of you, each singing its own part of the song, so it looks like you are harmonizing with yourself.",
+  "why": "TrendTemplate's TikTok AI trends chart, checked December 14, 2026, lists a two-copy singing overlay set to a popular R&B song as first seen that day. Media.io published a how-to for the same 'two-screen overlay edit' on December 8: two see-through copies of one person, each lip-syncing a different vocal line at the same time, offset so both faces stay readable.",
+  "steps": [
+    "Pick a clear, front-facing photo of yourself with your mouth visible and even light on your face.",
+    "Make two short clips from the same photo with an image-to-video tool: one with the first prompt, one with the second. Keep both vertical 9:16 and the same length.",
+    "In a video editor, put one clip on top of the other, lower the top layer to about 50% opacity and slide it a little to one side so both faces show.",
+    "Add the trending sound in the app and line each mouth up with its part. Say it was made with AI when you post."
+  ],
+  "prompts": [
+    {
+      "label": "Layer 1: the lead voice",
+      "text": "Vertical 9:16 video, 10 seconds, soft studio light on a plain warm-grey background. Use the person from my photo and keep the face, hair and outfit exactly the same. Chest-up shot, facing the camera, head tilted slightly left. The person sings slowly and smoothly, with relaxed, natural mouth movements, eyes half closed, small gentle sways. Calm and dreamy. No text, no logos."
+    },
+    {
+      "label": "Layer 2: the harmony voice",
+      "text": "Vertical 9:16 video, 10 seconds, same soft studio light and plain warm-grey background as before. Use the person from my photo and keep the face, hair and outfit exactly the same. Chest-up shot, turned a little to the right, looking just past the camera. The person sings a quieter answering line with small, soft mouth movements, then smiles slightly near the end. Slow, dreamy movement. No text, no logos."
+    },
+    {
+      "label": "Variation: one-go version",
+      "text": "Vertical 9:16 video, 10 seconds, soft light, plain background. Use the person from my photo and keep their look exactly the same. Show two semi-transparent copies of the same person in one frame, one slightly to the left and one slightly to the right, overlapping like a double exposure. Each copy sings a different part, at different moments, with natural mouth movements. Both faces stay clear and readable. Dreamy, calm. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: two sides of the job",
+      "text": "Use the person from my photo and keep their look exactly the same. Vertical 9:16, 10 seconds. Show two semi-transparent copies of the person overlapping, offset left and right. The left copy wears our work apron and talks to the camera about [what we make]. The right copy, in everyday clothes, answers with [what customers love about it]. Natural mouth movements, soft light, our [shop, studio or kitchen] softly blurred behind, based on the second photo I uploaded. No text, no other logos."
+    }
+  ],
+  "tips": [
+    "Use only your own photo, or a friend who said yes. Never a singer or anyone famous.",
+    "Two separate clips give you the most control. Opacity around 40 to 60% keeps both faces readable.",
+    "Tools usually make the clip silent. Pick the sound inside the app when you post, so you use it the way the platform allows.",
+    "Offset the copies by about a quarter of the screen. Too close looks like motion blur, too far looks like two people."
+  ],
+  "tags": ["video", "image-to-video", "singing", "double-exposure", "business"]
+}
