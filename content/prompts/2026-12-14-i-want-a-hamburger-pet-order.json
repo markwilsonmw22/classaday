@@ -1,0 +1,40 @@
+{
+  "slug": "i-want-a-hamburger-pet-order",
+  "title": "\"I want a hamburger, please\": your pet orders lunch, and your pet takes the order",
+  "published": "2026-12-14T12:43:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "CapCut"],
+  "summary": "From one photo, your dog or cat politely begs for a hamburger and a soda at a burger counter, and the cashier staring back is your pet too.",
+  "why": "TrendTemplate's TikTok AI trends chart (as of December 13, 2026) lists 'I Want A Hamburger Pet' as new, with 23 accounts posting AI versions in 24 hours and a top AI version at about 1.7 million views. Remake the Trend says pet owners took over the sound in the second week of December, with a chihuahua version passing 1.8 million plays on December 8. In each clip, a pet asks for a hamburger and a soda, then cuts to a cashier who is the same pet.",
+  "steps": [
+    "Pick a clear, front-facing photo of your pet in good light. A plain background helps the tool keep the face right.",
+    "Open an image-to-video tool that takes a reference photo, upload it and paste the main prompt.",
+    "Set vertical 9:16 and about 10 seconds. Make a few takes and keep the one where your pet's face looks most like them.",
+    "Add the trending sound in the app, or captions for the lines, and say it was made with AI when you post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the polite order",
+      "text": "Vertical 9:16 video, about 10 seconds, bright and cheerful. Use the pet from my photo and keep its face, fur colours and markings exactly the same. Shot 1, seconds 0 to 4: the pet sits on a stool at the counter of a simple, made-up burger restaurant with red and white tiles. It looks straight at the camera with big, hopeful eyes and its mouth moves as if it is saying, 'I want a hamburger, please.' Shot 2, seconds 4 to 7: cut to the other side of the counter. The cashier is the same pet, wearing a small red cap and a tiny apron. It stares back without blinking and says nothing. Shot 3, seconds 7 to 10: cut back to the customer pet, who leans in and adds, 'And a soda, please,' with a little paw on the counter. Funny and sweet. No real restaurant names, no logos, no text."
+    },
+    {
+      "label": "Variation: two pets, one counter",
+      "text": "Use photo 1 as the customer and photo 2 as the cashier. Keep both pets' faces, colours and markings exactly as in the photos. Vertical 9:16, 10 seconds, simple made-up diner with a chrome counter and warm lighting. The customer pet looks up and asks for a hamburger with pleading eyes, mouth moving. Cut to the cashier pet in a red cap, which slowly tilts its head and blinks once. Cut back to the customer, which asks for a soda too and gives a tiny hopeful wiggle. Cut to the cashier, which slides a wrapped burger across the counter. Gentle, funny, no logos, no text."
+    },
+    {
+      "label": "Variation: winter treat order",
+      "text": "Use the pet from my photo and keep its look exactly the same. Vertical 9:16, 10 seconds. The pet stands at a cosy cafe counter with snow falling outside the window and a few holiday lights. It asks for a hot chocolate and a cookie, mouth moving, eyes wide. Cut to the server, who is the same pet in a knitted toque, giving a long, unimpressed stare. Cut back to the customer, who adds 'please' and puts on its sweetest face. Warm, soft light. No brand names, no logos, no text."
+    },
+    {
+      "label": "Variation for a small business: our shop's mascot order",
+      "text": "Use the pet from my photo as our shop's mascot and keep its look exactly the same. Vertical 9:16, 10 seconds, inside our [type of shop, e.g. cafe, bakery or food truck], based on the second photo I uploaded. The pet sits at our counter and politely asks for [our best-selling item], mouth moving, eyes hopeful. Cut to behind the counter, where the same pet wears a small apron and stares back in silence. Cut back to the customer pet, which adds 'and one for my friend, please.' End on our item sitting on the counter. Friendly and playful. No text, no other logos."
+    }
+  ],
+  "tips": [
+    "Use your own pet's photo. Say 'a made-up burger restaurant' so the tool doesn't copy a real chain's look or logo.",
+    "Short lines work best. If the mouth movement looks odd, ask for 'small mouth movements, as if talking quietly.'",
+    "The joke is the cut to the silent cashier, so ask for a long, deadpan stare in that shot.",
+    "If the two shots drift apart, make each shot as its own clip and join them in a video editor."
+  ],
+  "tags": ["pets", "video", "image-to-video", "funny", "business"]
+}
