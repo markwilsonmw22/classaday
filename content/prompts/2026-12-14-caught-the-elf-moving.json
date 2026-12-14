@@ -1,0 +1,40 @@
+{
+  "slug": "caught-the-elf-moving",
+  "title": "Caught on camera: your holiday elf doll sneaks a cookie, then freezes",
+  "published": "2026-12-14T06:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "Turn one photo of your family's little elf doll into a 9-second 'hidden camera' clip: it looks around, grabs a treat, grins, and snaps back into place.",
+  "why": "A trend tracker checked TikTok on December 9, 2026 and counted 23 AI elf-doll posts from 19 accounts in 24 hours, with about 175,000 plays. On December 13 it listed the trend as peaking. In each clip, a family's elf doll seems to move on its own while a 'hidden camera' rolls. Our 'Out of elf ideas' pack plans the nightly scenes; this one makes the elf move.",
+  "steps": [
+    "Set your elf doll somewhere fun, like the kitchen counter or the mantel, with a treat close by.",
+    "Take one steady photo from where a hidden camera might sit: a bit high, wide enough to show the room. Good light helps.",
+    "Upload the photo to an image-to-video tool and paste the main prompt. Ask for 9 to 10 seconds, vertical.",
+    "Check that the last frame matches your photo, then post it with a caption that says it was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the cookie grab",
+      "text": "Animate this photo as a grainy home security camera clip, filmed from a fixed spot high in the corner. Keep the elf doll, the room and every object exactly as in the photo. Vertical 9:16, 9 seconds, one continuous shot, no camera movement. Seconds 0 to 2: the doll sits still, and only its eyes slide to one side. Seconds 2 to 4: it turns its head, looks around the room, and leans forward. Seconds 4 to 7: it reaches out and grabs a cookie from the plate beside it, then turns to the camera with a cheeky grin. Seconds 7 to 9: it hurries back into the exact pose from the photo and goes completely still. The last frame must match the first. Soft night lighting, quiet room sounds. No text, no logos."
+    },
+    {
+      "label": "Variation: the candy cane swap on the mantel",
+      "text": "Animate this photo as a hidden camera clip, fixed in place, slightly grainy, with a small blinking red dot in one corner. Keep the elf doll and the mantel exactly the same. Vertical, 10 seconds. The doll's head turns slowly to check the room. It reaches over, takes one candy cane from the stocking next to it, and tucks it behind its back. It freezes when a light flicks on, then slowly turns its eyes to the camera. End with the doll back in its starting pose, holding very still. Warm glow from the tree lights. No text, no logos."
+    },
+    {
+      "label": "Variation: the elf meets the family pet",
+      "text": "Use photo 1 as the room with the elf doll and photo 2 as our pet. Keep the doll and our pet's colours and markings exactly the same. Fixed hidden camera view, vertical, 10 seconds. The doll climbs down from the shelf and tiptoes across the floor. Our pet walks in and stops. They stare at each other for a second. The doll offers the pet a tiny treat, pats its head, and scrambles back onto the shelf before the pet can follow. Gentle and funny. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the after-hours visitor",
+      "text": "Animate this photo of our [type of shop, e.g. bakery or bookshop] after closing, with a small elf doll on the counter. Keep the shop, our display and the doll exactly as in the photo. Fixed security camera view from a high corner, slightly grainy, vertical, 10 seconds. The doll looks around, hops down, and straightens one item on our display. It holds up a tiny thumbs-up to the camera, then rushes back to its spot and freezes. Calm night lighting from the window. No text, no logos."
+    }
+  ],
+  "tips": [
+    "Use your own elf doll or any small elf toy. Describe it as 'the elf doll' in the prompt rather than using a product name.",
+    "The trick is the ending: say 'the last frame must match the first' so the doll lands back in its exact pose.",
+    "If the doll's face changes too much, shorten the clip to 7 seconds and ask for smaller movements.",
+    "Kids love this as a game. Keep it light, and say 'made with AI' when you share it publicly."
+  ],
+  "tags": ["christmas", "elf", "image-to-video", "family", "business"]
+}

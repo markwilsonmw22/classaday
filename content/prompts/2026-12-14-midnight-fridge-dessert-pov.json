@@ -1,0 +1,40 @@
+{
+  "slug": "midnight-fridge-dessert-pov",
+  "title": "Fridge POV: you keep coming back for the dessert, one more spoonful at a time",
+  "published": "2026-12-14T06:38:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "A funny clip filmed from inside the fridge: the door opens, you sneak a spoonful of dessert, close it, and come back again until the dish is nearly empty.",
+  "why": "A TikTok trend chart for December 9, 2026 listed 'Midnight Fridge Tiramisu POV' at its peak, with about 6,600 new videos a day. AI video sites describe it as a fixed camera inside the fridge while someone keeps returning for the dessert. Holiday leftovers make it a natural fit for this month.",
+  "steps": [
+    "Take one clear photo of yourself (or a family member who agreed, or your pet) from the chest up, looking slightly down, like you're peeking into a fridge.",
+    "Pick your dessert: tiramisu, trifle, leftover pie or a tray of holiday squares.",
+    "Upload the photo to an image-to-video tool, paste the main prompt, and ask for 10 to 15 seconds, vertical.",
+    "Add a sneaky, tiptoe-style sound from the app's library and post it late in the evening."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the shrinking tiramisu",
+      "text": "Use the person in this photo and keep their face, hair and clothes exactly the same. The camera sits inside a fridge on the middle shelf, looking out at a dark kitchen, fixed in place. A glass dish of tiramisu sits in the front of the frame. Vertical 9:16, 12 seconds. The fridge door opens and the cool fridge light lands on the person's face. They glance over their shoulder, take one big spoonful, and close the door. Darkness. The door opens again, and there is less tiramisu. They take another spoonful, quicker this time. On the third visit the dish is almost empty. They freeze, look straight into the camera with a guilty little smile, and slowly close the door. Funny and natural. No text, no logos."
+    },
+    {
+      "label": "Variation: holiday leftovers raid",
+      "text": "Use the person in this photo and keep their face exactly the same. They wear cosy holiday pyjamas. Fixed camera inside the fridge, looking out, vertical, 12 seconds. Shelves hold holiday leftovers: a pie with one slice gone, a plate of cookies and a bowl of whipped cream. The door opens, they take a slice of pie and close it. The door opens again and they grab cookies. On the third visit they reach for the whipped cream, spot the camera, and freeze with a cookie in their mouth. They back away slowly as the door shuts. Warm, silly tone. No text, no logos."
+    },
+    {
+      "label": "Variation: your pet on the night shift",
+      "text": "Use the pet in this photo and keep its colours and markings exactly the same. Fixed camera inside a fridge, looking out at a dim kitchen, vertical, 10 seconds. The fridge door swings open and the pet is standing on its back legs, peeking in. It licks a little dish of cream and the door closes. It opens again: the pet is back, with cream on its nose. On the last visit the pet looks right at the camera, blinks slowly, and nudges the door shut with its nose. Gentle and cute. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the staff fridge",
+      "text": "Use the person in this photo as one of our team and keep their face exactly the same. Fixed camera inside the fridge in our [type of business, e.g. bakery or café] kitchen, vertical, 12 seconds. A tray of our [signature dessert] sits in front. The door opens and they sneak one piece. It opens again and another team member's hand reaches in too. On the last visit only one piece is left, and they both look into the camera, caught. They close the door together, laughing. Bright, friendly lighting. No text, no logos."
+    }
+  ],
+  "tips": [
+    "Say 'fixed camera inside the fridge' near the start, or the tool may film from outside.",
+    "Ask for the dessert to get smaller on each visit. That steady shrink is what makes the joke land.",
+    "The guilty look at the camera at the end is the payoff, so keep it in every version.",
+    "Only use photos of people who said yes to being in the video."
+  ],
+  "tags": ["pov", "food", "funny", "image-to-video", "business"]
+}
