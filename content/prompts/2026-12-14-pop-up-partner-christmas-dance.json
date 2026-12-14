@@ -1,0 +1,40 @@
+{
+  "slug": "pop-up-partner-christmas-dance",
+  "title": "Pop-up partner: you dance alone by the tree, drop low, and your partner springs up behind you",
+  "published": "2026-12-14T00:43:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "A 15-second holiday duo dance: you start solo by the tree, crouch down, and a second dancer pops up behind you with arms high. Made from two photos.",
+  "why": "A template site tracking the 'Merry Christmas everybody' dance says the original TikTok, posted November 16, 2026, had about 7.8 million views by December 4. In it, one dancer drops low and a second pops up from behind. Two-photo AI versions followed on December 1 (tuxedos) and December 3 (plaid pyjamas), each with over a million views by its count. Our Deck the Halls pack is a side-by-side routine; this one is built around the surprise pop-up.",
+  "steps": [
+    "Pick your partner: a friend, partner, kid or pet. Get their OK before you use their photo.",
+    "Take one full-body photo of each dancer, head to feet, facing the camera in good light.",
+    "Upload both photos to an image-to-video tool, with photo 1 as the solo dancer, and paste the main prompt. Ask for no music.",
+    "Add a festive dance track from the app's music library, line the pop-up up with the beat drop, and post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the pop-up duo",
+      "text": "Use photo 1 as the first dancer and photo 2 as the second dancer. Keep both faces, hair and body shapes exactly as in the photos. Both wear matching red and cream holiday pyjamas. Setting: a cosy living room at night with a lit Christmas tree and warm string lights. One fixed phone camera, full body, one continuous shot, vertical 9:16, 15 seconds, no music. Seconds 0 to 5: the first dancer dances alone in front of the tree with small, confident moves. Second 5: they drop into a low crouch. At that moment the second dancer, who was hidden right behind them, springs up with both arms straight in the air. Seconds 6 to 15: both dance side by side, perfectly in step, and end in a big, cheesy pose. Natural home video look. No text, no logos."
+    },
+    {
+      "label": "Variation: dressed-up party version",
+      "text": "Use photo 1 and photo 2 as the two dancers. Keep both faces exactly the same. Both wear sharp black formal suits with small red bow ties. Setting: a grand hallway with a tall, lit Christmas tree, a shiny floor and soft gold light. One fixed camera, full body, vertical, 15 seconds, no music. The first dancer dances alone, then drops low. The second dancer pops up from right behind them with both arms raised high. They finish the routine side by side, in sync, then straighten their bow ties at the same time. No text, no logos."
+    },
+    {
+      "label": "Variation: your pet pops up",
+      "text": "Use photo 1 as me and photo 2 as my pet. Keep my face and my pet's colours and markings exactly the same. Setting: a bright kitchen with a small lit tree on the counter. One fixed camera, full body, vertical, 12 seconds, no music. I dance alone with a few bouncy moves, then crouch down low. My pet pops up from behind me, standing on its back legs with both front paws up high, wearing a tiny red scarf. Then we bob side to side together, and my pet sits down proudly at the end. Funny and gentle. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the team pop-up",
+      "text": "Use photo 1 and photo 2 as two of our team members. Keep their faces exactly as in the photos. Both wear matching festive sweaters in our [type of shop, e.g. café or salon], with a small lit tree and our holiday display in the background. One fixed camera, full body, vertical, 15 seconds, no music. The first person dances alone by the counter, then drops low. The second person pops up from behind the counter with both arms raised. They dance side by side in step and finish pointing at the display together. Bright, friendly lighting. No text, no logos."
+    }
+  ],
+  "tips": [
+    "Stand the second dancer directly behind the first in your head: the prompt works best when it says 'hidden right behind them'.",
+    "If the pop-up comes too early, move it later in the prompt, for example 'at second 6', and try again.",
+    "Doing it for real? Film with the camera low and the hidden dancer kneeling, so the pop-up looks bigger.",
+    "Only use photos of people who said yes to being in the video."
+  ],
+  "tags": ["christmas", "dance", "duo", "image-to-video", "business"]
+}
