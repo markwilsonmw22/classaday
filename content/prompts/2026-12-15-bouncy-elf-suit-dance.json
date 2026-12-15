@@ -1,0 +1,51 @@
+{
+  "slug": "bouncy-elf-suit-dance",
+  "title": "Bouncy elf dance: you in a green elf suit, stiff knees and big arms, from the couch to the beach",
+  "published": "2026-12-15T12:37:00Z",
+  "kind": "video",
+  "tools": [
+    "Kling",
+    "Veo",
+    "Higgsfield",
+    "Runway"
+  ],
+  "summary": "Turn your photo into a short clip of you in a green elf suit doing a stiff, springy dance in your living room, at the airport and on a beach.",
+  "why": "A streaming service's promo clip of a cartoon family dancing in elf costumes took off on TikTok from about December 5, 2026, and the studio reposted it on Instagram on December 9, where it passed 36,000 likes in a day (News Minimalist, citing Know Your Meme, December 10). People are now filming their own versions and making AI ones from a single photo, often captioned 'I'm rampaging'. Our other holiday dance packs are duos and pet costumes; this one is the solo elf routine.",
+  "steps": [
+    "Pick a clear, full-length photo of yourself (or a friend or family member who said yes).",
+    "Open an image-to-video tool that takes a reference photo, upload it and paste the main prompt.",
+    "Set vertical 9:16 and about 12 to 15 seconds. Generate a few takes and keep the one where the bounces land on the beat.",
+    "Add a jolly, bouncy holiday track from the app's music library and a caption of your own."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: three places, one routine",
+      "text": "Vertical 9:16 video, about 15 seconds, bright, funny, smooth 3D cartoon look. The person from my photo wears a green felt elf suit with a red belt, striped red and white tights, curly-toed green shoes and a pointy green hat with a bell. They do a stiff, deadpan dance with a straight face: springy little knee bounces, then both arms flung wide, then knees pressed together with a twist from side to side. Three quick cuts on the beat. First in a cosy living room by a decorated tree. Then in a busy airport hall with suitcases rolling past. Then on a sunny beach, still in the full elf suit, bouncing in the sand. Same moves in every place. Keep the face, hair and body exactly like my photo."
+    },
+    {
+      "label": "Variation: the whole family as elves",
+      "text": "Vertical 9:16 video, about 15 seconds, smooth 3D cartoon look, cheerful. The family from my photo stands in a row in a warm living room with a glowing tree. Everyone wears matching green elf suits, striped tights and pointy hats with bells. They dance in perfect sync with straight, serious faces: knee bounces, arms flung wide, knees together with a twist. On the last beat they all freeze with arms out. Keep every face exactly like my photo."
+    },
+    {
+      "label": "Variation: real-life version",
+      "text": "Vertical 9:16 video, about 12 seconds, realistic phone footage. The person from my photo stands in a kitchen at night in a cheap green elf costume and pointy hat. With a totally straight face, they do a stiff, springy dance: little knee bounces, arms thrown wide, then a knees-together twist. The camera is handheld and slightly shaky, as if a family member is filming and trying not to laugh. Keep the face and body exactly like my photo."
+    },
+    {
+      "label": "Variation for a small business: the staff elf",
+      "text": "Vertical 9:16 video, about 12 seconds, smooth 3D cartoon look, upbeat. Inside a small, bright shop with shelves behind. The person from my photo wears a green elf suit with a pointy hat and bell and dances deadpan behind the counter: knee bounces, arms flung wide, knees together with a twist. On the last beat they point at a gift-wrapped box on the counter. Leave clear space at the top for text I'll add myself, like our holiday hours. Keep the face exactly like my photo."
+    }
+  ],
+  "tips": [
+    "A straight face is the joke. Add 'serious, deadpan expression' if the AI keeps making you grin.",
+    "Spell out the moves (knee bounces, arms wide, knees together twist). 'Elf dance' on its own gets random moves.",
+    "Use music the app gives you, so the post isn't muted for copyright.",
+    "Only use photos of people who agreed to be in it."
+  ],
+  "tags": [
+    "christmas",
+    "dance",
+    "video",
+    "funny",
+    "business"
+  ]
+}
