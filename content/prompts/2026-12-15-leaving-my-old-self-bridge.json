@@ -1,0 +1,40 @@
+{
+  "slug": "leaving-my-old-self-bridge",
+  "title": "\"Leaving my old self in 2026\": the new you crosses a misty bridge, and the old you waves goodbye",
+  "published": "2026-12-15T00:42:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "One photo becomes a 15-second New Year clip: two versions of you on a misty mountain bridge, one waving goodbye as the bridge glows away behind the other.",
+  "why": "Jump on the Trend added 'Leaving My Old Self in 2026' on December 13, 2026. It traces the trend to TikTok posts from December 5, with a December 10 version at about 366,600 views by December 13, and says the trend is rising for New Year 2027. In it, the new you walks across a misty bridge in a dark coat while the old you, in a cream sweater, waves goodbye. Our 'Goodbye 2026' hug and 'Step into 2027' bonfire packs are close cousins; this one adds the bridge you won't cross back over.",
+  "steps": [
+    "Pick one clear, full-body or waist-up photo of yourself.",
+    "Upload it to an image-to-video tool and paste the main prompt. Ask for vertical 9:16 and about 15 seconds.",
+    "Check that both versions of you have your face, and that the old you stays safely on the far side.",
+    "Add the text 'leaving my old self in 2026' at the start and 'no way back, only forward' at the end, then say it was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the bridge goodbye",
+      "text": "Using the person in this photo, make two versions of them on a long wooden rope bridge between two misty mountain cliffs, vertical 9:16, about 15 seconds, cinematic and calm. Keep the face exactly the same on both. The old version stands at the far end of the bridge in a soft cream sweater, smiling and waving goodbye. The new version walks toward the camera in a long black coat, with a calm, set face. Seconds 0 to 5: the new version crosses the damp planks, mist drifting past. Seconds 5 to 9: they reach our side, step off, and the bridge behind them begins to glow orange and break apart into floating sparks, plank by plank, from the middle outward. The old version stays safe on the far cliff, still waving. Seconds 9 to 15: the new version walks past the camera, eyes closed, then opens them, while the glowing sparks drift up into the mist behind. Soft, moody light. No text, no logos."
+    },
+    {
+      "label": "Variation: the gentle version, no fire",
+      "text": "Using the person in this photo, make two versions of them on a narrow stone bridge over a quiet river at dawn, vertical 9:16, about 12 seconds. Keep the face exactly the same on both. The old version, in a cosy cream sweater, stands on the far bank and waves. The new version, in a neat dark coat, crosses the bridge toward the camera. As they step off, the bridge slowly fades into soft morning mist until only the river is left between them. The old version smiles, gives a last wave and turns away. The new version takes a deep breath and walks past the camera into warm sunrise light. Peaceful and hopeful. No text, no logos."
+    },
+    {
+      "label": "Variation: leaving one habit behind",
+      "text": "Using the person in this photo, make two versions of them on a misty wooden bridge, vertical 9:16, about 12 seconds. Keep the face exactly the same on both. The old version stands on the far side holding [the habit you're leaving, e.g. a phone scrolling at midnight or a tall stack of unread to-do lists] and gives a friendly shrug and a wave. The new version, in a fresh outfit and carrying [the new habit, e.g. running shoes or a sketchbook], crosses toward the camera. The bridge behind them dissolves into glowing golden sparks. The new version grins and walks past the camera. Light and funny, not sad. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: leaving the old way of working",
+      "text": "Using the person in this photo, make two versions of them on a misty bridge, vertical 9:16, about 12 seconds. Keep the face exactly the same on both. On the far side, the old version stands behind a messy pile of [old way of working, e.g. paper order slips or a cluttered market table] and waves goodbye. The new version walks toward the camera carrying [what's new, e.g. a neat new display box or a tablet showing a simple order screen]. The bridge behind them fades into glowing golden sparks. The new version smiles at the camera, ready for 2027. Bright and upbeat. No text, no logos."
+    }
+  ],
+  "tips": [
+    "Keep the old you on the far cliff, not on the bridge, so the moment feels like a goodbye, not a disaster.",
+    "If the two versions start to look like different people, describe the clothes more clearly and repeat 'same face on both'.",
+    "Add your text in a video editor afterwards. AI tools often misspell words on screen.",
+    "Write one line in the caption about what you're leaving behind. It's what makes people stop and comment."
+  ],
+  "tags": ["new-year", "2027", "image-to-video", "glow-up", "business"]
+}

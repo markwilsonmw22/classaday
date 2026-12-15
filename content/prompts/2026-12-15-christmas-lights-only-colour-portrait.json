@@ -1,0 +1,40 @@
+{
+  "slug": "christmas-lights-only-colour-portrait",
+  "title": "Only the lights in colour: a black-and-white portrait with a glowing string of Christmas bulbs",
+  "published": "2026-12-15T00:42:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield", "ChatGPT", "Gemini"],
+  "summary": "Turn one photo into a 10-second black-and-white close-up where the only colour is the string of Christmas lights you hold under your chin.",
+  "why": "Jump on the Trend added 'Black and White Christmas Lights Portrait' on December 14, 2026. It lists TikTok posts from December 6, 7 and 9 with about 48,000 to 92,500 views each, many captioned 'black and white with just a pop of Christmas lights'. It says the look spread as a photo template in early December. Our blue snowflake pack uses one icy-blue sweater; this one keeps the colour in the lights.",
+  "steps": [
+    "Pick a clear, front-facing photo of yourself from the chest up. A dark, plain top works best.",
+    "For a still, paste the photo prompt into ChatGPT or Gemini. For the moving version, upload the photo to an image-to-video tool and paste the main prompt.",
+    "Ask for vertical 9:16 and about 10 seconds. Check that the lights are the only thing in colour.",
+    "Post it with a calm, cosy song and say it was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the video",
+      "text": "Turn my photo into a close-up winter portrait video, vertical 9:16, about 10 seconds. Keep my face exactly the same. The whole frame is soft black and white, except for a tangled string of small glowing Christmas bulbs that I hold up just under my chin with both hands. The bulbs are the only colour: red, green, blue, pink and warm white. Their glow leaves small coloured glints on my cheeks and fingers, while my face, hair and clothes stay grey. I wear a dark chunky turtleneck. Plain dark background. Seconds 0 to 4: I look down at the lights. Seconds 4 to 7: I slowly lift my eyes to the camera and smile. Seconds 7 to 10: the camera pushes in gently. Soft studio lighting, fine film grain. No text, no logos."
+    },
+    {
+      "label": "Photo only: the still portrait",
+      "text": "Edit my photo into a tight, studio-style black-and-white portrait, vertical 4:5. Keep my face, hair and expression exactly the same. I hold a loose string of tiny Christmas lights just under my chin. Only the bulbs are in colour, glowing red, green, blue and warm white, with faint coloured light on my skin and fingers. Everything else, including my sweater and the background, is greyscale. Soft side lighting, gentle film grain, calm and cosy mood. No text."
+    },
+    {
+      "label": "Variation: two of you sharing one string",
+      "text": "Use photo 1 and photo 2 as two people who agreed to be in this picture. Keep both faces exactly the same. Make a black-and-white close-up of them side by side, cheek to cheek, vertical 9:16, about 10 seconds. One long string of small Christmas bulbs loops between their hands. The bulbs are the only colour in the frame and cast small coloured glints on both faces. They look at the lights, then at each other, then laugh at the camera as the shot slowly pushes in. Plain dark background, soft film grain. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: your product in the lights",
+      "text": "Turn this photo of our [product, e.g. candle, mug or handmade ornament] into a black-and-white close-up, vertical 9:16, about 8 seconds. Keep the product's shape and details exactly the same. A string of small Christmas bulbs wraps loosely around it. The bulbs are the only colour in the frame, glowing red, green and warm white, and they light up the edges of the product. The camera slowly pushes in. Plain dark background, soft studio light. No text, no logos."
+    }
+  ],
+  "tips": [
+    "A dark, plain top keeps the grey tones clean, so the coloured lights stand out more.",
+    "If colour leaks onto your clothes or the background, add 'everything except the bulbs is greyscale' again at the end of the prompt.",
+    "Ask for small bulbs on a thin wire. Big chunky lights can hide your face.",
+    "Real lights work too: hold a string under your chin, take the photo, then ask the AI to make everything else black and white."
+  ],
+  "tags": ["christmas", "portrait", "black-and-white", "image-to-video", "business"]
+}
