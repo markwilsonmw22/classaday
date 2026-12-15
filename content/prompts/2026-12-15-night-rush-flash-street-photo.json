@@ -1,0 +1,40 @@
+{
+  "slug": "night-rush-flash-street-photo",
+  "title": "Night rush: you sharp in the flash, the holiday street streaking past",
+  "published": "2026-12-15T18:47:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT"],
+  "summary": "Turn a night photo into a busy street shot where you stay crisp in a bright flash while lights, cars and crowds blur into long streaks.",
+  "why": "On December 11, 2026, Google's blog named motion blurs one of 14 of the most popular Nano Banana trends of 2026, describing 'night rush' street photos with streaked lights, sometimes with a bright, paparazzi-style flash.",
+  "steps": [
+    "Upload a clear photo of yourself, full body or waist up. Indoors is fine.",
+    "Paste the main prompt and describe your outfit if you want to change it.",
+    "If you come out blurry too, say: 'keep me perfectly sharp, blur only the background'.",
+    "Post it on its own, or as a two-slide carousel: the plain photo, then the night rush."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: holiday night rush",
+      "text": "Place the person from this photo on a busy downtown sidewalk at night during the holidays. They stand still, looking just past the camera, lit by a strong direct flash so they are sharp and bright with a crisp shadow behind them. Everything else is moving: shoppers, taxis and buses turn into long streaks of light, and the shop windows and street decorations smear into red, gold and white lines. Light snow falling, wet pavement reflecting the lights. Keep their face, hair and body exactly as in the photo. Shot like a slow-shutter photo with flash. Portrait 4:5."
+    },
+    {
+      "label": "Variation: the subway platform",
+      "text": "Put the person from this photo on a subway platform at night. A train rushes past right behind them in long blurred bands of light and colour. They are lit by a bright flash, perfectly sharp, with their coat and hair caught still. Cool blue and green station light mixed with the warm flash. Keep their real face and features. Portrait 9:16."
+    },
+    {
+      "label": "Variation: friends crossing the street",
+      "text": "Show the people in this photo crossing a snowy city street at night, all in mid-step. The flash freezes them sharp, while car headlights and tail lights behind them stretch into long red and white streaks. Holiday lights overhead blur into soft lines. Keep everyone's faces and outfits as in the photo. Landscape 3:2."
+    },
+    {
+      "label": "Variation for a small business: the product that stands still",
+      "text": "Place the product in this photo on a ledge by a busy city street at night. The product is sharp and bright in a direct flash. Behind it, traffic and holiday shoppers blur into long streaks of red, gold and white light, with snow falling. Leave clear space at the top for the words \"[SHORT HOLIDAY MESSAGE]\". Keep the product's real shape, colours and label. Portrait 4:5. No other logos or brands."
+    }
+  ],
+  "tips": [
+    "Dark clothes and a light background photo work fine; the AI adds the night.",
+    "Say 'slow shutter with flash' if the streaks look like a plain filter.",
+    "Keep it to your own photo or friends who agreed to be in it.",
+    "Don't add a real store's sign or name to the background."
+  ],
+  "tags": ["gemini", "selfie", "night", "city", "business"]
+}

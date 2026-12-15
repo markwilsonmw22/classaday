@@ -1,0 +1,40 @@
+{
+  "slug": "crafty-looks-cross-stitch-origami",
+  "title": "Crafty looks: your photo as cross-stitch, folded paper or crayon",
+  "published": "2026-12-15T18:46:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT"],
+  "summary": "Remake a family photo, pet or shop in handmade styles like cross-stitch, origami, crayon, cut paper or coloured pencil for cosy holiday cards.",
+  "why": "On December 11, 2026, Google's blog named crafty looks one of 14 of the most popular Nano Banana trends of 2026: images turned into crayon, origami, coloured pencil, paper cutout, pixel or cross-stitch styles.",
+  "steps": [
+    "Choose a clear photo: your family by the tree, your pet, your house or your storefront.",
+    "Upload it and paste one of the prompts below. Try two or three crafts to compare.",
+    "Pick your favourite and ask for one small fix if needed, like 'make the faces simpler'.",
+    "Post them as a carousel ('which craft is us?') or use one as your holiday card."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: cross-stitch sampler",
+      "text": "Turn this photo into a finished cross-stitch sampler on cream linen fabric in a round wooden embroidery hoop. Every part of the picture is made of tiny X-shaped stitches you can see up close, with a limited palette of about 12 thread colours. Keep everyone's pose, hair colour and clothing colours, but simplify faces into a few stitches. Add a small stitched border of holly leaves and the words \"[SHORT MESSAGE]\" in neat stitched letters along the bottom. The hoop sits on a wooden table with a few loose threads and a needle beside it. Soft window light. Square 1:1."
+    },
+    {
+      "label": "Variation: folded paper scene",
+      "text": "Rebuild this photo as a little scene made entirely of folded paper, like origami. People, pets, trees and furniture are all sharp folded shapes in matte coloured paper, with visible creases and soft shadows. Keep the layout and colours of the original. Photographed close up on a white table with soft light, shallow depth of field. Portrait 4:5."
+    },
+    {
+      "label": "Variation: a kid's crayon drawing",
+      "text": "Redraw this photo as if a cheerful seven-year-old drew it with wax crayons on plain white paper. Wobbly outlines, scribbled colouring that goes outside the lines, big round heads, a yellow sun in the corner even though it's winter, and each person's name written in shaky capital letters next to them: [NAMES]. Keep the right number of people and pets and their main colours. Show the paper slightly crumpled on a kitchen table. Portrait 4:5."
+    },
+    {
+      "label": "Variation for a small business: cut-paper storefront",
+      "text": "Turn this photo of our shop into a layered cut-paper artwork. Build the building, windows, sign shape and sidewalk from stacked layers of coloured card with soft shadows between them, so it looks like a paper diorama. Add cut-paper snowflakes and a string of tiny paper lights. Leave a clean space at the top for the words \"[SHOP NAME] Happy Holidays\". Keep our real colours. Landscape 3:2. No other logos or brands."
+    }
+  ],
+  "tips": [
+    "Simple photos with two to four people work best. Big groups turn into a jumble of stitches.",
+    "Ask for 'about 12 thread colours' or 'only 5 crayon colours' to keep the craft looking real.",
+    "Check the words in the picture. Ask again with 'spell it exactly' if a letter is off.",
+    "Only use photos of people who are happy to be in your post."
+  ],
+  "tags": ["gemini", "holiday-card", "family", "illustration", "business"]
+}

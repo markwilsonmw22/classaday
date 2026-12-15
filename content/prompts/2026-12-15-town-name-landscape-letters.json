@@ -1,0 +1,40 @@
+{
+  "slug": "town-name-landscape-letters",
+  "title": "Your town in big letters: the name made from its own landscape",
+  "published": "2026-12-15T18:45:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT"],
+  "summary": "Spell your town, street or shop name in giant 3D letters built from snowy hills, lakes, rooftops or your own products.",
+  "why": "On December 11, 2026, Google's blog named creative typography one of 14 of the most popular Nano Banana trends of 2026, with examples like city names drawn as landscapes, 3D balloon letters and ingredient words stacked into a dish. We've done balloon letters before; this pack is about building a place name out of the place itself.",
+  "steps": [
+    "Pick a short name: your town, your street, your cottage lake or your shop. Under 10 letters works best.",
+    "Paste the main prompt and swap in the name and two or three things your place is known for.",
+    "Check every letter. If one is missing or doubled, ask: 'Spell it exactly [NAME], one letter at a time.'",
+    "Post it as a winter greeting, a profile banner or the first slide of a 'things to do here' carousel."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the name as a landscape",
+      "text": "Make a wide picture where the word \"[TOWN NAME]\" is spelled in huge 3D capital letters that are part of the land itself. Each letter is built from the local scenery: snowy hills, pine trees, a frozen lake, small houses with lit windows and a little main street. Paths and roads wind between the letters. Tiny people skate, walk dogs and carry shopping bags. Soft winter evening light with a pink and blue sky. Spell the word exactly as written, one clear letter at a time. Landscape 16:9. No logos or brand names."
+    },
+    {
+      "label": "Variation: four seasons, one name",
+      "text": "Spell \"[TOWN NAME]\" in giant 3D letters made from the landscape. Split the scene into four seasons from left to right: spring blossoms, a green summer lakeshore, orange fall maples and deep winter snow. The letters change texture with each season. Tiny people in every season doing something typical, like canoeing, apple picking and tobogganing. Bright, clean, storybook detail. Spell the word exactly. Landscape 3:1."
+    },
+    {
+      "label": "Variation: your street at night",
+      "text": "Spell \"[STREET OR NEIGHBOURHOOD NAME]\" in big glowing 3D letters made from rows of little houses and shops, with strings of warm lights running along every letter. Fresh snow on the rooftops, a few cars with headlights, steam from a coffee shop window. Cosy, quiet, after-dark feel. Spell the name exactly. Portrait 4:5. No real business names or logos."
+    },
+    {
+      "label": "Variation for a small business: your name, made of what you make",
+      "text": "Spell \"[BUSINESS NAME]\" in big 3D letters built only from our products: [list 3 or 4, e.g. loaves of sourdough, cinnamon buns, croissants, flour sacks]. Arrange them so each letter is easy to read. Clean off-white background, soft daylight from the left, gentle shadows, a sprinkle of [flour / snow / confetti] around the base. Spell the name exactly. Square 1:1. No other logos or brands."
+    }
+  ],
+  "tips": [
+    "Long names come out jumbled. Use a short version or the first word only.",
+    "Name two or three real things your town has, like a harbour or a ski hill, so it feels like home and not a stock village.",
+    "If a letter keeps going wrong, ask for 'simple, blocky capital letters' first, then add detail.",
+    "For a business, list only products you really sell."
+  ],
+  "tags": ["gemini", "typography", "winter", "canada", "business"]
+}
