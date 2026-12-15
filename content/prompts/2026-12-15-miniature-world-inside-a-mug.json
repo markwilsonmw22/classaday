@@ -1,0 +1,40 @@
+{
+  "slug": "miniature-world-inside-a-mug",
+  "title": "A tiny world inside a mug: turn an everyday object into a miniature scene",
+  "published": "2026-12-15T06:37:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT", "Midjourney"],
+  "summary": "Photograph a mug, a book or a jar, then let AI build a tiny, detailed scene inside it, from a winter village to a little bakery.",
+  "why": "Google's blog listed miniature worlds among 14 of the most popular Nano Banana trends of 2026 on December 11, 2026, with examples like a bakery built inside a coffee mug and a lantern-lit night market rising out of an open book. We've done a tiny hidden message pack before; this one is about building a whole little world.",
+  "steps": [
+    "Take a photo of one everyday object from a slight angle: a mug, a teacup, an open book, a jar or a shoe box.",
+    "Upload it and paste the main prompt. Change the scene to suit you.",
+    "If the scene spills out too much, ask: 'keep everything inside the rim of the mug'.",
+    "Post the before and after side by side, or ask an image-to-video tool to add gentle steam and moving lights."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: a winter village in a mug",
+      "text": "Using the mug in this photo, build a tiny, detailed winter village inside it, as if the mug were a snowy valley. Add little houses with glowing windows, a frozen pond with tiny skaters, pine trees dusted with snow and a winding path, all scaled to fit inside the rim. Thin steam rises from the top like low cloud. Keep the real mug, its colour and the table around it exactly as they are. Shallow depth of field, like a macro photo of a handmade model. Warm evening light. Square 1:1. No logos or brand names."
+    },
+    {
+      "label": "Variation: a night market in an open book",
+      "text": "Using the open book in this photo, make a tiny night market rise out of the pages, as if the paper folded up into streets. Add paper-craft stalls with string lights, little lanterns, tiny people walking between them and a small bridge made from a curled page. Keep the real book and table. Cosy, glowing light, macro photo look, shallow depth of field. Portrait 4:5. No readable text on the stalls."
+    },
+    {
+      "label": "Variation: your hobby in a jar",
+      "text": "Using the glass jar in this photo, build a tiny scene inside it about [your hobby, e.g. fishing on a quiet lake, a hockey game on an outdoor rink, or a garden in full bloom]. Make every detail small and handmade-looking, with tiny figures, soft lights and real textures. Keep the jar, its lid and the background as they are. Macro photo look. Square 1:1. No logos or brand names."
+    },
+    {
+      "label": "Variation for a small business: your shop in a cup",
+      "text": "Using the cup in this photo, build a tiny version of a [type of shop, e.g. cosy bakery with a striped awning] inside the rim. Add a tiny counter, little shelves of [what you sell], warm window lights and two or three tiny customers. Keep the real cup and table. Macro photo look, warm morning light. Leave a little clear space at the top for a caption. Square 1:1. No logos or brand names."
+    }
+  ],
+  "tips": [
+    "A wide mouth helps. Bowls, wide mugs and open books give the AI more room to build.",
+    "Shoot from slightly above so you can see into the object.",
+    "Ask for 'handmade model' or 'macro photo' to get the tiny, real look instead of a cartoon.",
+    "If you post it for your shop, say it's an AI picture so no one expects a real tiny bakery."
+  ],
+  "tags": ["miniature", "photo-edit", "gemini", "winter", "business"]
+}

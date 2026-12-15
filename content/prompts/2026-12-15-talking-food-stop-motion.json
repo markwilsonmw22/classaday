@@ -1,0 +1,40 @@
+{
+  "slug": "talking-food-stop-motion",
+  "title": "Talking food: your fridge as a cast of little stop-motion characters",
+  "published": "2026-12-15T06:38:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT", "Kling", "Veo"],
+  "summary": "Give your groceries tiny faces, knit scarves and big personalities, styled like a handmade stop-motion set.",
+  "why": "On December 11, 2026, Google's blog listed talking food as one of 14 of the most popular Nano Banana trends of 2026, saying people turned food into characters with personalities of their own, shown as a handmade stop-motion style scene of fruit and vegetables with little outfits.",
+  "steps": [
+    "Take a photo of 3 to 5 pieces of food on your counter, or skip the photo and just describe them.",
+    "Paste the main prompt and give each item a personality.",
+    "Ask for a second picture with the same characters in a new spot so you can make a short series.",
+    "To make it move, upload the picture to an image-to-video tool and use the video variation."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the holiday kitchen crew",
+      "text": "Turn the food in this photo into a cast of tiny handmade stop-motion characters on a cosy kitchen counter. Give each one small bead eyes, a stitched smile, thin wire arms and little clay boots. Dress them for winter: the orange in a red knit toque, the potato in a tiny plaid scarf, the broccoli wearing earmuffs, the apple holding a mug of cocoa. They stand in a row as if posing for a holiday photo. Real textures of felt, clay and yarn, soft window light, shallow depth of field. Portrait 4:5. No logos or brand names."
+    },
+    {
+      "label": "Variation: the snack that gets left out",
+      "text": "Make a stop-motion style scene of tiny handmade food characters at a little party on a cutting board. The cheese, crackers and grapes laugh together in party hats, with bead eyes and yarn arms. Off to one side, a single lonely Brussels sprout in a tiny bow tie holds a sign that says 'pick me'. Felt and clay textures, warm evening light, macro photo look. Square 1:1."
+    },
+    {
+      "label": "Variation: make it talk (video)",
+      "text": "Animate this picture as a short stop-motion clip, vertical 9:16, about 8 seconds, with slightly choppy, frame-by-frame movement. The characters blink, wave their yarn arms and turn to each other as if chatting. One leans toward the camera and waves hello. Keep the textures, outfits and kitchen exactly the same. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: meet the menu",
+      "text": "Turn [your 3 or 4 best sellers, e.g. a cinnamon bun, a sourdough loaf and a butter tart] into tiny handmade stop-motion characters on a bakery counter. Give each a face, a little outfit that suits its flavour and a small name card in front: [names you choose]. They stand together like a team photo. Felt, clay and yarn textures, warm morning light, shallow depth of field. Portrait 4:5. No other logos or brands."
+    }
+  ],
+  "tips": [
+    "Name each character in your caption. People love picking a favourite.",
+    "Stick to whole foods with clear shapes. Soups and sauces are hard to turn into faces.",
+    "Keep the same characters for a few posts. A little series gives people a reason to come back.",
+    "Short words on signs work best. Check the spelling before you post."
+  ],
+  "tags": ["food", "stop-motion", "characters", "funny", "business"]
+}

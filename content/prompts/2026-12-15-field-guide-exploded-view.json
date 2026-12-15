@@ -1,0 +1,40 @@
+{
+  "slug": "field-guide-exploded-view",
+  "title": "Field guide page: anything you own, labelled part by part like an old nature book",
+  "published": "2026-12-15T06:36:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT"],
+  "summary": "Turn a favourite object into a vintage field guide page with neat labels, or pull it apart into a floating exploded view.",
+  "why": "On December 11, 2026, Google's blog named field guides one of 14 of the most popular Nano Banana trends people tried in Gemini this year: vintage-style guides with thin lines pointing to labelled parts, and sometimes exploded views that pull a gadget apart in midair. The same post says Nano Banana 3 is rolling out in the Gemini app.",
+  "steps": [
+    "Take a clear photo of one object on a plain background: a mug, a bike, a toy, a plant, a tool from your shop.",
+    "Upload it and paste the main prompt. Swap in the name of your object.",
+    "Read every label. Fix any wrong or misspelled word with a short follow-up like 'change the label X to Y'.",
+    "Post it on its own, or as a carousel: your photo first, the field guide page second."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the field guide page",
+      "text": "Turn the object in this photo into one page from an old, hand-drawn field guide. Draw it in fine ink lines with soft watercolour washes, centred on aged cream paper with faint stains at the edges. Add thin, straight pointer lines from 6 to 8 parts of the object to neat handwritten labels in the margins. Give the page a small title at the top in an old-fashioned serif, like 'Plate 12: The Morning Mug', and a short, gently funny note at the bottom about where it is usually found and how it behaves. Keep the real shape, colours and details of the object. Portrait 4:5. No logos or brand names."
+    },
+    {
+      "label": "Variation: the exploded view",
+      "text": "Using the object in this photo, make a photorealistic exploded-view picture. Pull its parts apart so they float in midair in neat order along one line, with small even gaps, as if someone took it apart with care. Show the outside shell, the inner pieces, screws, springs and any small parts you would expect to find inside. Add thin white guide lines and small clean labels for each part. Dark matte studio background, soft top light, sharp focus. Square 1:1. No logos or brand names."
+    },
+    {
+      "label": "Variation: your pet, field guide style",
+      "text": "Turn the pet in this photo into a page from a vintage nature field guide. Ink and watercolour, cream paper, a small title like 'The Common Couch Cat'. Add thin pointer lines to 6 labelled 'features', with funny, kind notes, for example 'ears: rotate toward the treat bag' and 'tail: flicks when ignored'. Add a tiny 'habitat' box and a 'diet' box at the bottom. Keep the pet's real markings and colours. Portrait 4:5."
+    },
+    {
+      "label": "Variation for a small business: what's inside",
+      "text": "Using the product in this photo, make a clean field guide style page that shows what goes into it. Draw the product in fine ink and soft watercolour on cream paper. Add pointer lines to 5 or 6 labelled parts or ingredients: [list them, e.g. hand-poured soy wax, cotton wick, recycled glass jar]. Add a small title with the product name, [product name], and one line at the bottom saying where it is made, [your town]. Only use the facts I gave you. Portrait 4:5. No other logos or brands."
+    }
+  ],
+  "tips": [
+    "Simple objects with clear parts work best. A bike or a coffee grinder beats a smooth phone.",
+    "AI can guess wrong about what is inside. For an exploded view of a real product, check the parts before you post, and don't present it as a repair guide.",
+    "Ask for fewer labels if the words come out jumbled. Six is a good number.",
+    "For a business, list the real parts or ingredients in the prompt so the AI doesn't make any up."
+  ],
+  "tags": ["gemini", "illustration", "vintage", "pets", "business"]
+}
