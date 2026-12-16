@@ -1,0 +1,40 @@
+{
+  "slug": "black-and-white-name-portrait",
+  "title": "Your name beside you: the black-and-white studio portrait",
+  "published": "2026-12-16T12:55:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Turn one selfie into a black-and-white studio portrait on a dark backdrop, with your name set in tall white letters beside you.",
+  "why": "On December 15, 2026, The Tab reported a black-and-white AI portrait trend spreading on Instagram, TikTok and Facebook. People upload a selfie to ChatGPT and get a dramatic studio portrait on a black background, with their first and last name in white serif capitals beside them. Our packs so far used black and white for silhouettes, then-and-now shots and holiday lights; this one is about the name layout.",
+  "steps": [
+    "Pick a clear, front-facing photo of yourself in good light. Your whole face should be visible, with no sunglasses.",
+    "Open ChatGPT or Gemini, upload the photo and paste the main prompt. Swap in your own name where it says YOUR NAME.",
+    "Check the spelling of your name in the result. If a letter is wrong, ask it to fix only the text and keep the portrait the same.",
+    "Post it as a profile picture, a year-end post or a cover image. Crop to square or 4:5 if the app asks."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt",
+      "text": "Use the person in my photo and keep their face, features and skin texture exactly as they are. Make a black-and-white studio portrait in the style of a glossy fashion magazine. Place the person on the right third of the frame, body turned slightly away, head turned back toward the camera with a calm, confident look. Style their hair neatly and give them a simple black top with one small piece of jewellery. The background is plain, deep black with no texture. Light them with one soft light from the side so half the face falls into shadow, plus a faint rim of light on the hair. On the left side, write YOUR NAME in tall, thin white capital letters with small serifs, stacked on two lines, with a thin white line underneath. Keep the text sharp and spelled exactly as written. Vertical 4:5 format, no other text, no logos."
+    },
+    {
+      "label": "Variation: softer, warmer grey",
+      "text": "Same portrait from my photo, but make it gentler. Use a mid-grey seamless backdrop instead of black, softer light from the front, and a relaxed half smile. Put YOUR NAME in small white capitals across the bottom, centred, with wide spacing between the letters. Keep my face exactly as in the photo. Black and white only."
+    },
+    {
+      "label": "Variation: you and a friend or partner",
+      "text": "Use both people in my photo and keep each face exactly as it is. Make one black-and-white studio portrait of them standing close together on a deep black background, lit from the side with soft shadows. On the left, write NAME ONE and NAME TWO in tall, thin white serif capitals, one name per line, with a thin white line underneath. Vertical 4:5, no other text."
+    },
+    {
+      "label": "Variation for a small business: meet the team",
+      "text": "Use the person in my photo and keep their face exactly as it is. Make a clean black-and-white studio portrait on a plain black background, lit softly from one side. They wear simple, dark work clothes that suit their job. On the left, write their FIRST NAME in tall white serif capitals and, under a thin white line, their ROLE in small white capitals. Vertical 4:5, no logos. This is for a 'meet the team' post, so keep it friendly and real, not glamorous."
+    }
+  ],
+  "tips": [
+    "Long names can crowd the frame. Try first name only, or ask for the letters to be a little smaller.",
+    "If the face drifts from your photo, say \"keep my face exactly as in the photo, change only the lighting and clothes\" and try again.",
+    "For a team post, ask each person before you make theirs, and let them see it before it goes up.",
+    "Only use photos of yourself, or of friends and family who have said yes."
+  ],
+  "tags": ["black-and-white", "portrait", "selfie", "typography", "business"]
+}
