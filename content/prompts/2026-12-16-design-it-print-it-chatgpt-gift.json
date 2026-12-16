@@ -1,0 +1,40 @@
+{
+  "slug": "design-it-print-it-chatgpt-gift",
+  "title": "Design it, then print it: a last-minute mug or shirt gift from ChatGPT",
+  "published": "2026-12-16T18:37:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT"],
+  "summary": "Make a one-of-a-kind design for a mug, shirt or poster in ChatGPT Images, then order it in the app (U.S.) or print it locally.",
+  "why": "OpenAI's ChatGPT release notes for December 10, 2026 say U.S. users can now order printed gifts and merchandise, such as mugs and shirts, made from designs they create in ChatGPT Images. A printing partner handles checkout, printing and shipping. In Canada the order button isn't offered yet, so this pack also shows how to make a print-ready file for a local print shop.",
+  "steps": [
+    "Pick the gift first: a mug, a shirt or a poster. Then use the main prompt below and fill in the brackets with an inside joke, a hobby or a pet.",
+    "Ask for small changes until it feels right. Check every word for spelling.",
+    "In the U.S., tap the shopping bag on mobile or click Shop on the web, pick a product, check the preview and the delivery date, then order.",
+    "In Canada, download the image at full size and take it to a local print shop, or use a print service that ships in Canada. Ask them for the size they need."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: a gift design with an inside joke",
+      "text": "Design artwork for a [mug / t-shirt / poster] as a gift for my [sister / friend / dad]. The theme: [their hobby or an inside joke, for example 'world's slowest hiker' with a happy snail in hiking boots]. Bold, simple shapes and thick outlines so it prints well. Use three or four colours only: [for example forest green, cream and warm orange]. Add the words '[your short line]' in a clear, rounded font. Plain background, no tiny details, no text other than my line."
+    },
+    {
+      "label": "Variation: your pet as the star",
+      "text": "Turn the pet in my photo into a cheerful cartoon for a mug. Keep its real colours, markings and ear shape. Give it a small knitted toque and a scarf. Put the name '[pet's name]' in a curved line under it. Clean flat colours, a bold outline, and a plain white background so it sits nicely on the mug."
+    },
+    {
+      "label": "Variation: a family trip or year in one picture",
+      "text": "Make a fun badge-style design for a t-shirt that sums up our family's year. Inside a round badge, show [three things we did, for example a canoe on a lake, a lighthouse and a birthday cake] as simple icons. Around the edge, the words '[family name] 2026'. Two colours only, [for example navy and red], so it looks like a screen print."
+    },
+    {
+      "label": "Variation for a small business: a staff or customer thank-you mug",
+      "text": "Design a holiday mug wrap for my [type of business, for example a neighbourhood bakery]. A wide, repeating row of [our products, for example croissants, cinnamon buns and gingerbread] in a warm, hand-drawn style. Leave a clear space in the middle for the words 'Thanks for a sweet 2026' and '[your shop name]'. Cream background, three colours only, nothing near the edges."
+    }
+  ],
+  "tips": [
+    "Simple, bold designs print best. Fine lines and tiny text can blur on a mug or shirt.",
+    "Check the estimated delivery date before you order. Holiday shipping is slower close to Christmas.",
+    "Older images may need to be recreated in the same chat before the shop button appears. Only use photos of people who are happy to be on the gift, and no brand logos except your own.",
+    "Ordering is rolling out in the U.S. first. If you don't see the button, the design still works: download it and print it locally."
+  ],
+  "tags": ["chatgpt", "gifts", "christmas", "design", "business"]
+}
