@@ -1,0 +1,40 @@
+{
+  "slug": "tiny-cartoon-you-in-real-photos",
+  "title": "Tiny cartoon you: a little drawn version of yourself in your real holiday photos",
+  "published": "2026-12-16T00:45:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT"],
+  "summary": "Add a small, hand-drawn cartoon of yourself to real photos: sitting on your mug, climbing the tree, napping in the cookie tin.",
+  "why": "On December 11, 2026, Google's blog named real-world cartoons one of 14 of the most popular Nano Banana trends of 2026: people added small cartoon versions of themselves to real photos, or gave flat cartoon characters real-world textures. Our sketch double pack makes a pencil drawing dance in a video; this one drops a little cartoon you into still photos.",
+  "steps": [
+    "Pick one clear selfie for the cartoon, and one to five real photos for it to visit: your coffee, the tree, the snowy porch.",
+    "Upload the selfie and one scene photo together, then paste the main prompt.",
+    "Once you like the cartoon, keep using the same chat so it stays the same in every photo.",
+    "Post them as a carousel: 'a day in December with tiny me'."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: tiny me on the mug",
+      "text": "Using my selfie, draw a small cartoon version of me: simple clean outlines, flat bright colours, round friendly shapes, big eyes, same hair, glasses and clothes as in the selfie. Place this tiny cartoon me inside the second photo, sitting on the rim of the coffee mug with my legs dangling over the side, holding a marshmallow like a pillow. The cartoon stays flat and drawn, but casts a soft real shadow on the mug. Keep the real photo exactly as it is. Portrait 4:5."
+    },
+    {
+      "label": "Variation: tiny me around the house",
+      "text": "Add the same tiny cartoon me to this photo of our Christmas tree. I'm halfway up the tree, hugging a big glass ornament and reaching for the star, with a little sweat drop on my forehead. Keep the cartoon flat and hand-drawn, with a soft shadow on the branches. Don't change anything in the real photo. Portrait 4:5."
+    },
+    {
+      "label": "Variation: the reverse, a doodle made real",
+      "text": "Turn this doodle I drew into a real-looking little plush toy, with soft felt, visible stitching and tiny button eyes, keeping its exact shape and colours. Place it in this real photo, sitting on the windowsill next to a mug, with real light and shadows on it. Keep the rest of the photo exactly the same. Portrait 4:5."
+    },
+    {
+      "label": "Variation for a small business: tiny owner in the shop",
+      "text": "Using my selfie, draw a small cartoon version of me with clean outlines and flat colours, wearing my apron. Place tiny cartoon me in this real photo of my shop counter, peeking out from behind a jar and giving a thumbs up toward the product. The cartoon casts a soft shadow. Keep the real photo, products and labels exactly as they are. Leave space at the top for the words \"[SHORT HOLIDAY MESSAGE]\". Portrait 4:5. No other logos or brands."
+    }
+  ],
+  "tips": [
+    "Describe the cartoon look in plain words instead of naming a show, studio or artist.",
+    "A small shadow under the cartoon makes it feel like it's really there.",
+    "Use only your own photo, or friends and family who said yes to being cartooned.",
+    "Leave the real photo alone; ask for changes to the cartoon only."
+  ],
+  "tags": ["gemini", "cartoon", "photo-edit", "christmas", "business"]
+}

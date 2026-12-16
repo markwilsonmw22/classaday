@@ -1,0 +1,40 @@
+{
+  "slug": "indigo-and-copper-winter-colour-grade",
+  "title": "Indigo and copper: give your winter photos a cool-and-warm film look",
+  "published": "2026-12-16T00:45:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT"],
+  "summary": "Recolour your own holiday photos with cool shadows and a warm glow, like a film still, while keeping every face and object exactly the same.",
+  "why": "On December 11, 2026, Google's blog named colour grading one of 14 of the most popular Nano Banana trends of 2026: people gave photos a film look by pairing one cool tone with one warm tone, such as indigo shadows with a copper glow. Our other Nano Banana trend packs change the scene or the style; this one only changes the colour of a photo you already like.",
+  "steps": [
+    "Pick a photo you already like: a snowy walk, the tree at night, dinner by candlelight.",
+    "Upload it and paste the main prompt. Say clearly that only the colours should change.",
+    "If anything else moves or changes, reply: 'keep the photo exactly the same, change only the colour'.",
+    "For a carousel, grade one photo first, then use the matching set prompt so every slide has the same look."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: indigo shadows, copper glow",
+      "text": "Colour grade this photo like a still from a film. Push the shadows and the sky toward deep indigo blue, and give the lights, skin and warm surfaces a soft copper glow. Keep the contrast gentle and the whites clean, with a little fine film grain. Do not change anything else: same people, same faces, same pose, same objects, same framing. Only the colours change."
+    },
+    {
+      "label": "Variation: teal snow, amber windows",
+      "text": "Recolour this winter photo with a two-tone look: snow and shadows in a cool, muted teal, and every light source (windows, lamps, string lights, candles) in a warm amber that spills softly onto nearby surfaces. Slightly lift the darkest areas so it feels like a faded film print. Keep every person, object and detail exactly as it is. Change only the colour."
+    },
+    {
+      "label": "Variation: one look for a whole carousel",
+      "text": "I'm uploading several photos from the same day. Colour grade all of them with one matching look: cool blue-violet shadows, warm copper highlights, soft contrast and light film grain. They should look like frames from the same film. Keep each photo's people, faces, objects and framing exactly the same. Only the colours change."
+    },
+    {
+      "label": "Variation for a small business: product shots that match",
+      "text": "Colour grade this product photo with deep indigo shadows and a warm copper glow on the product's edges, as if lit by a lamp at dusk. Keep the product's real shape, label and true colours recognisable, so customers aren't misled. Do not add or remove anything. Only the colour and mood change. Square 1:1."
+    }
+  ],
+  "tips": [
+    "Say 'only the colours change' every time. Otherwise the AI may redraw faces or objects.",
+    "Night and dusk photos with a few lights in them work best.",
+    "Keep product colours honest; a mood grade is fine, a different colour product is not.",
+    "Post the before and after side by side, so people can see what changed."
+  ],
+  "tags": ["gemini", "photo-edit", "colour", "winter", "business"]
+}

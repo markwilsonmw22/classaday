@@ -1,0 +1,40 @@
+{
+  "slug": "one-outline-45-second-holiday-film",
+  "title": "One outline, 45 seconds: your holiday story as a short film",
+  "published": "2026-12-16T00:45:00Z",
+  "kind": "video",
+  "tools": ["Kling", "ChatGPT", "Gemini"],
+  "summary": "Write who's in it, what happens and how it ends, and let a video model plan the shots for a 45-second holiday short. Preview it cheaply first.",
+  "why": "On December 14, 2026, Kling AI announced Kling 4.5 Preview, which makes clips up to 45 seconds long in one go (Kling 4.0 stopped at 30). Picsart's page for the model says you describe the characters, what happens and how it ends, and it turns that into shots, with a Draft Mode that makes a quick 480p preview before the full 1080p render. It's brand new, so we didn't find view counts yet. Our cartoon movie gift pack is a 15-second moment; this one tells a whole little story.",
+  "steps": [
+    "Pick one small story with a clear ending: a cookie mission, a pet's Christmas morning, a last-minute gift run.",
+    "Paste the outline prompt into ChatGPT or Gemini and fill in your details, or edit the main prompt below by hand.",
+    "Run it in Draft Mode first. Check the timing and the ending, fix the outline, then render the full version.",
+    "Post it whole, or cut it into a 15-second teaser plus the full film."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the midnight cookie mission",
+      "text": "A 45-second holiday short in three parts. Characters: a child in striped pyjamas and a small fluffy dog. Setting: a cosy living room on Christmas Eve, the tree lit, snow falling outside. Part one: the house is dark and quiet; the child and the dog tiptoe down the stairs, freezing every time a step creaks. Part two: they reach the plate of cookies left for Santa, and the dog keeps trying to steal one while the child shushes it. Part three: a jingle outside makes them both dive behind the couch, and they peek out as a soft glow lights up the window. End on their two faces, wide-eyed and grinning. Warm, soft lighting, gentle camera moves, a mix of wide and close shots. Vertical 9:16, no text."
+    },
+    {
+      "label": "Outline helper (paste into ChatGPT or Gemini)",
+      "text": "Help me write a prompt for a 45-second AI video. My idea: [ONE SENTENCE IDEA]. Write it in three short parts: a setup, a problem, and a funny or warm ending. List the characters and the setting first, with what they look like and wear. Keep each part to two or three sentences of plain action I can see, no inner thoughts. End with the look, the camera style and the format: vertical 9:16, no text on screen."
+    },
+    {
+      "label": "Variation: your pet's Christmas morning",
+      "text": "A 45-second short starring a grey tabby cat. Part one: early Christmas morning, the cat wakes up on a windowsill and stretches as the sun comes up over a snowy street. Part two: it finds a pile of wrapped gifts under the tree, ignores every one of them and climbs into an empty cardboard box instead. Part three: the family comes down the stairs and finds only the cat's ears and eyes peeking out of the box, surrounded by torn ribbon. Bright, warm morning light, playful camera, close-ups of paws and whiskers. Vertical 9:16, no text."
+    },
+    {
+      "label": "Variation for a small business: December in the shop",
+      "text": "A 45-second short set in a small, warm bakery in December. Part one: before opening, a baker in an apron switches on the lights and string lights flicker on across the window, snow outside. Part two: a quick, busy montage of trays coming out of the oven, boxes being tied with string, and customers stamping snow off their boots at the door. Part three: closing time, the baker flips the sign, looks around the empty, tidy shop and smiles. The last shot holds on the window with room for the words \"[YOUR THANK-YOU MESSAGE]\" to be added later. Cosy, golden light, smooth camera moves. Vertical 9:16, no logos."
+    }
+  ],
+  "tips": [
+    "Three parts with one clear ending works better than a long list of events.",
+    "Always check a draft first. It's cheaper to fix the outline than to re-render the full film.",
+    "Describe what people look like and wear at the start, so they stay the same from shot to shot.",
+    "If you use photos of real family or friends, ask them first and keep kids' videos private."
+  ],
+  "tags": ["video", "christmas", "storytelling", "kling", "business"]
+}
