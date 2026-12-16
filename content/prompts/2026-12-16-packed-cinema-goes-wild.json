@@ -1,0 +1,40 @@
+{
+  "slug": "packed-cinema-goes-wild",
+  "title": "Packed cinema goes wild: your face hits the big screen and the crowd jumps up",
+  "published": "2026-12-16T06:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield"],
+  "summary": "Turn one photo into a 10-second clip of a full movie theatre losing it when your face appears on the big screen.",
+  "why": "A trend page that tracks AI remakes says the \"theater going insane\" template was first posted on TikTok on December 8, 2026 and passed 2.3 million plays, with how-to videos following on December 14. Another AI trend tracker listed it as new on December 15. Our cinema lobby pack has you performing in the room; here you're the movie, and the audience does the work.",
+  "steps": [
+    "Pick a clear, front-facing photo of yourself (or a friend who's happy to be in it).",
+    "Upload it to an image-to-video tool and paste the main prompt.",
+    "Add a loud crowd-cheer sound in your editor if the tool's audio is weak.",
+    "Post it with an AI label and a caption like \"my first premiere\"."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt",
+      "text": "A packed, dark movie theatre seen from the back rows. On the giant screen, the person from my photo fills the frame, smiling straight at the audience, lit like a film close-up. The moment their face appears, the whole crowd leaps to its feet, arms in the air, cheering. Phone lights wave in every row. One person runs down the aisle toward the screen, jumping with excitement. Popcorn flies. The camera slowly pushes forward between the seats. Warm screen glow on the faces, dark red seats, a little haze in the projector beam. Vertical 9:16, 10 seconds, no text."
+    },
+    {
+      "label": "Variation: the pet premiere",
+      "text": "A full movie theatre at night, seen from the back. On the big screen is the pet from my photo, in a slow, heroic close-up, ears blowing in a breeze. The audience gasps, then jumps up and cheers. People hug each other. Someone in the front row holds up a homemade sign with a paw print on it. The camera drifts down the aisle toward the screen. Warm, flickering screen light, red velvet seats. Vertical 9:16, 10 seconds, no text."
+    },
+    {
+      "label": "Variation: family movie night",
+      "text": "A packed theatre in soft darkness. On the screen, the family from my photo appears together in a big, warm close-up. The crowd stands up row by row, clapping and cheering, with a few people wiping happy tears. Phone lights sway like at a concert. The camera rises slowly over the seats toward the screen. Cosy, golden screen glow, holiday lights along the walls. Vertical 9:16, 10 seconds, no text."
+    },
+    {
+      "label": "Variation for a small business: the product premiere",
+      "text": "A sold-out movie theatre seen from the back rows. On the giant screen, the product from my photo turns slowly on a dark background, lit like a film poster. The audience goes wild: everyone jumps up, cheering, phone lights waving, one person sprinting down the aisle. The camera pushes toward the screen. Rich red seats, a beam of projector light through soft haze. Leave the last second calm on the screen, with room to add \"[YOUR LAUNCH DATE]\" later. Vertical 9:16, 10 seconds, no logos."
+    }
+  ],
+  "tips": [
+    "A sharp, well-lit face photo works best, since it gets blown up to fill the whole screen.",
+    "Say \"seen from the back rows\" so the crowd stays in front of the camera and the screen stays the star.",
+    "Label it as AI when you post. The crowd isn't real, and that's the joke.",
+    "Only use photos of friends or family who have said yes."
+  ],
+  "tags": ["video", "image-to-video", "funny", "cinema", "business"]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "notes-to-comic-gemini-notebook",
+  "title": "Notes to comic: turn a recipe, trip plan or how-to into a comic in Gemini Notebook",
+  "published": "2026-12-16T06:37:00Z",
+  "kind": "image",
+  "tools": ["Gemini"],
+  "summary": "Gemini Notebook's new Comic button draws your notes as panel pages with speech bubbles. Here's what to tell it so the comic comes out right.",
+  "why": "On December 8, 2026, Google announced Comic in Gemini Notebook (formerly NotebookLM). It turns the sources in a notebook into multi-panel pages, drawn by Nano Banana 3, and you pick the style, language, format and length. It's rolling out to Google AI Pro and Ultra subscribers first, with free users later and no date given. Our four-panel comic pack starts from your week; this one starts from notes you already have.",
+  "steps": [
+    "Open a notebook in Gemini Notebook and add your source: a family recipe, a trip plan, class notes or a how-to.",
+    "Pick Comic in the Studio panel, then choose the style, language, format and length.",
+    "Paste one of the prompts below into the instructions box before you generate.",
+    "Open the finished comic, pick Revise on any page that's off, and describe the fix in plain words."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the family recipe comic",
+      "text": "Turn this recipe into a short, warm comic for the family. The main character is a grandparent teaching a young cook in a cosy kitchen on a snowy afternoon. Show each step in its own panel, in order, with the amounts written clearly in a small box at the bottom of the panel. Keep speech bubbles short and kind, with one small joke when something goes a bit wrong. End with everyone at the table sharing the finished dish. Soft, bright colours and simple, friendly drawings."
+    },
+    {
+      "label": "Variation: the holiday trip plan",
+      "text": "Make a comic of our holiday trip from these notes. One panel per day or stop, in the order of the plan. Show a small group of travellers with winter coats and suitcases, and put the date and place in a banner at the top of each panel. Speech bubbles should mention the one thing not to forget that day, like tickets, a booking time or warm boots. End with everyone home, tired and happy. Clean lines, cheerful winter colours."
+    },
+    {
+      "label": "Variation: study notes as a story",
+      "text": "Explain the main idea in these notes as a comic adventure. Invent two characters: a curious student and a friendly guide. The guide explains one key point per panel using a simple picture or everyday comparison, and the student asks the question a beginner would ask. Use the exact terms from my notes and keep every fact true to the sources. End with a one-panel recap of the three most important points. Clear, bold drawings with lots of white space."
+    },
+    {
+      "label": "Variation for a small business: how it works",
+      "text": "Turn this guide into a short comic that shows a new customer how our service works, from first contact to the finished result. Invent a friendly customer and a helpful staff member. One step per panel, with a short caption box saying what happens and how long it takes. Keep speech bubbles to one line. Don't add any prices, promises or claims that aren't in my notes. End with the happy customer and an empty space where I can add our contact details later. Simple, modern drawings in warm colours."
+    }
+  ],
+  "tips": [
+    "The comic only knows what's in your notebook, so add clear, tidy notes before you start.",
+    "AI comics can get facts wrong. Check every amount, date and step before you share it.",
+    "Panels and speech bubbles can't be moved by hand, so use Revise and describe the change.",
+    "To share it by link you have to share the whole notebook, so leave out anything private first."
+  ],
+  "tags": ["gemini", "comic", "recipes", "study", "business"]
+}
