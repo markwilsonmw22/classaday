@@ -1,0 +1,36 @@
+{
+  "slug": "sing-it-in-their-language-dub",
+  "title": "Sing it in their language: your family carol, dubbed in your own voices",
+  "published": "2026-12-17T06:38:00Z",
+  "kind": "voice",
+  "tools": ["ElevenLabs", "ChatGPT"],
+  "summary": "Film your family singing a short holiday song, then dub it into a grandparent's or friend's language, still in your own voices.",
+  "why": "ElevenLabs released Eleven Dubbing v2.5 on December 15, 2026. Its blog says it keeps the speaker's own voice across more than 90 languages and calls it, as far as the company knows, the first dubbing model that can sing: you upload a full song or video and get it back with the vocals in a new language and the music left as it was. It's brand new, so we didn't find view counts yet. Our \"Sing their story\" pack writes a new song; this one translates the one you sang.",
+  "steps": [
+    "Pick a song you're allowed to use: one you wrote (the main prompt helps), or a traditional carol whose words are old enough to be free to use.",
+    "Film it on your phone in a quiet room. Sing slowly and clearly. Under a minute is plenty. Everyone on camera should agree to being dubbed.",
+    "Upload the video to the Dubbing Studio in ElevenLabs, choose the language, and let it make the dub. Dubbing uses credits, so check your plan first.",
+    "Before you send it, have someone who speaks the language listen, or use the check prompt on the words. Then send it as a holiday message."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: a short song to sing",
+      "text": "Write a short, original holiday song my family can sing on video for [WHO IT'S FOR, e.g. my grandmother who lives far away]. Eight lines, two short verses, simple rhymes, and easy words that will translate well into [LANGUAGE]. Mention [2 OR 3 SMALL DETAILS, e.g. her shortbread, the snow on the porch, our dog Pepper]. Keep each line short enough to sing in one breath. Suggest a simple, slow tune we can hum, described in words, like a gentle lullaby. Don't borrow lines or tunes from existing songs."
+    },
+    {
+      "label": "Check prompt: does the dub still say what we meant?",
+      "text": "My family sang a holiday song in English and I had it dubbed into [LANGUAGE]. Below are the [LANGUAGE] lines as I heard them, or as the tool showed them. Translate them back into plain English line by line. Then flag any line that changes the meaning, sounds odd, is too formal or casual for a grandparent, or could be rude by accident. Suggest a simpler English line we could sing instead for any line that goes wrong. Lines: [PASTE THE LINES]"
+    },
+    {
+      "label": "Variation for a small business: a bilingual holiday thank-you",
+      "text": "Write a 20-second holiday thank-you that I'll say or sing on video for the customers of my small business: [WHAT YOU DO AND WHERE, e.g. a bakery in Moncton]. Warm, simple and honest. Thank people for this year, mention [ONE REAL THING, e.g. our new rye loaf], and give our real holiday hours: [HOURS]. No prices, no deals and no claims we can't back up. Keep the sentences short so they dub cleanly into French. I'll record it in English, then make a French version in my own voice with a dubbing tool."
+    }
+  ],
+  "tips": [
+    "Only dub your own voice, or people who have said yes. Never dub someone else's video or a famous singer.",
+    "Skip popular songs you don't own. Your own song or a very old traditional carol keeps you clear of copyright problems.",
+    "Close-up mouths may not line up perfectly with the new words. Film a little wider, or add the original as a second clip.",
+    "Slow, clear singing with little background noise gives the cleanest dub."
+  ],
+  "tags": ["voice", "music", "family", "holiday", "business"]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "same-idea-three-models-canva",
+  "title": "One idea, three video models: make the same clip in Canva and keep the best",
+  "published": "2026-12-17T06:38:00Z",
+  "kind": "video",
+  "tools": ["Canva"],
+  "summary": "Run one photo and one prompt through a few video models in Canva's Dream Lab, compare the clips in one place, and edit the winner.",
+  "why": "On December 15, 2026, Unite.AI reported that Canva relaunched Dream Lab with 22 image, video and audio models in one workspace, including Kling, Seedance and MiniMax, on Free, Pro and Business plans. You can run the same idea through different models, compare the results in one place, and open the one you like in Canva's video editor. It's brand new, so we didn't find view counts yet.",
+  "steps": [
+    "Open Dream Lab in Canva and choose video. Upload one clear photo, or make a still picture first with the keyframe prompt.",
+    "Paste the main prompt and make a clip with the first model. Then switch to a second and third model and run the exact same prompt and settings.",
+    "Compare the clips in your Dream Lab library. Check faces, hands, any text and how smooth the motion is. Pick one.",
+    "Open the winner in Canva's video editor. Add music, a caption and your ending, then export it as a vertical video."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: a cosy winter moment from your photo",
+      "text": "Animate this photo into a 6-second vertical clip. Soft snow starts falling outside the window. Steam curls up slowly from the mug. The lights on the tree twinkle gently. The camera pushes in very slowly. Keep every face, outfit and object exactly as it is in the photo. Calm, warm and quiet. No text, no new people, no logos."
+    },
+    {
+      "label": "Keyframe prompt: make the still first",
+      "text": "A quiet small-town main street on a winter evening, just after sunset. Deep blue sky, fresh snow on the sidewalks, warm yellow light from shop windows, strings of small white lights between the lamp posts, one set of footprints in the snow. Shot from eye level, like a phone photo held steady. Vertical 9:16. No signs with readable words, no logos, no people."
+    },
+    {
+      "label": "Variation for a small business: the unboxing clip",
+      "text": "Using the photo of my product, make an 8-second vertical clip. Two hands open a plain kraft box on a wooden table, lift out the [PRODUCT] and turn it slowly toward the camera. Soft window light from the left, shallow depth of field. Keep the product's shape, colour, size and label exactly as in the photo. Don't add any extra items, words or logos."
+    }
+  ],
+  "tips": [
+    "Change nothing but the model between runs. Same photo, same prompt, same length, or it isn't a fair test.",
+    "Each model is good at different things. Note which one you picked and why, so next time you can start there.",
+    "Video uses more credits than pictures. Make short clips first and only go longer once you know which model you like.",
+    "For a product, compare every clip to the real thing. If a model changed the label or shape, don't use that clip."
+  ],
+  "tags": ["video", "canva", "winter", "business"]
+}
