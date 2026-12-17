@@ -1,0 +1,40 @@
+{
+  "slug": "sent-for-a-hotdog-snowy-pitch",
+  "title": "\"Sent for a hotdog\": you get beaten so badly you just walk off the snowy field",
+  "published": "2026-12-17T12:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "From one photo: you jog off a snowy soccer field in a long winter coat, stunned, while the game carries on, then stare into the camera.",
+  "why": "\"Sent for a hotdog\" is soccer slang for being beaten so badly by a trick that you might as well leave to buy a snack. An AI trend tracker first saw the AI version on TikTok on December 15, 2026 and ranked it its number one new AI trend on December 16, with nearly all recent clips made with AI and the top one at about 810,000 views. Our sled and ball-spin packs are crashes and bonks; here nobody falls, you just give up in disbelief.",
+  "steps": [
+    "Pick a clear, waist-up or full-body photo of yourself (or a friend who's happy to be in it). A winter coat helps, but the prompt can add one.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and about 8 seconds. Make three or four takes and keep the one where the final stare lands best.",
+    "Post with a short caption like \"my rec league debut\" and label it as AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: walking off the snowy field",
+      "text": "Vertical 9:16 video, about 8 seconds, one continuous handheld shot like a phone filming from the sideline. The person from my photo, in a long dark wool winter coat over a light shirt, jogs off a green artificial-turf soccer field toward the camera. Light snow is falling and there is snow along the edges of the field. Behind them, players in plain blue jerseys keep chasing a bright orange ball. Halfway, the person slows down, mouth slightly open, breathing hard, and looks back at the game in total disbelief. In the last two seconds they turn and stare straight into the lens, frozen in shock. Funny, deadpan mood. Keep their face, hair and build exactly like the photo. No logos, no team crests, no text."
+    },
+    {
+      "label": "Variation: the backyard family game",
+      "text": "Vertical 9:16 video, about 8 seconds, handheld phone look. A snowy backyard with a small soccer net. The person from my photo, in a puffy jacket and toque, walks slowly off the snow toward the camera, shaking their head, while a laughing kid behind them dribbles a red ball into the net. The person stops, looks back once, then stares into the camera with a blank, stunned face. Light snow, soft grey afternoon light, cosy and funny. Keep their face exactly like the photo. No text."
+    },
+    {
+      "label": "Variation: the pet who gave up",
+      "text": "Vertical 9:16 video, about 8 seconds, handheld phone look. The dog from my photo trots off a snowy park field toward the camera, ears down, while other dogs chase a bright orange ball behind it. The dog stops, looks back over its shoulder at the game, then turns and stares into the lens with a stunned, deadpan face. Light snow, soft winter light, funny mood. Keep the dog's colours and markings exactly like the photo. No text."
+    },
+    {
+      "label": "Variation for a small business: the staff game",
+      "text": "Vertical 9:16 video, about 8 seconds, handheld phone look from the sideline. The person from my photo, wearing a plain [apron or shirt colour] under a winter coat, jogs off a snowy indoor-outdoor soccer field toward the camera while coworkers in matching plain shirts keep playing. They slow down, look back in disbelief, then stare into the lens. Leave clear space at the top for text I'll add myself, like \"[holiday hours or event]\". No logos, no text."
+    }
+  ],
+  "tips": [
+    "Say \"one continuous handheld shot\". It keeps the clip from cutting away before the stare.",
+    "The joke is the deadpan face at the end, so ask for \"frozen in shock\" and keep the last two seconds still.",
+    "Only use photos of people who said yes, and label the clip as AI when you post.",
+    "Don't put real team crests or jerseys in the prompt. Plain colours look just as good."
+  ],
+  "tags": ["video", "image-to-video", "funny", "winter", "business"]
+}
