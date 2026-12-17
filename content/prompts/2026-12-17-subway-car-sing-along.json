@@ -1,0 +1,40 @@
+{
+  "slug": "subway-car-sing-along",
+  "title": "Subway car sing-along: you start the chorus and the whole train joins in",
+  "published": "2026-12-17T18:36:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "From one photo: you lead a packed subway car in a happy sing-along, and the riders around you clap and sing too.",
+  "why": "An AI trend tracker first saw the \"La Bamba New York Subway\" AI format on TikTok on December 10, 2026, and on December 11 listed it as new, with 22 accounts posting AI versions in a day and the top one at about 620,000 views. It's based on a real crowd singing on a subway train; the AI version puts you at the centre. Our train platform dance pack is a solo dance on an empty platform; this one is about a full car singing together.",
+  "steps": [
+    "Pick a clear, well-lit photo of your face and shoulders (or a friend who's happy to be in it).",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and about 8 to 10 seconds. Make a few takes and keep the one where the crowd joins in most naturally.",
+    "Add your own music in your editor, using a song you're allowed to use, and label the clip as AI when you post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the whole car sings",
+      "text": "Vertical 9:16 video, about 9 seconds, one continuous shot like a phone held up by a rider, with a slight sway. Inside a busy city subway car at night, warm overhead lights, metal poles and plain seats. The person from my photo stands holding a pole, grinning, and starts singing an upbeat chorus with big, happy arm moves. One by one, the riders around them smile, start clapping on the beat and sing along. By the end the whole car is singing and swaying together, a few people raising their hands. Joyful, warm, real-life feel. Keep the person's face, hair and build exactly like the photo. Riders are invented people, not anyone real. No logos, no transit signs with real names, no text."
+    },
+    {
+      "label": "Variation: winter commute",
+      "text": "Vertical 9:16 video, about 9 seconds, handheld phone look. A subway car on a snowy evening, riders in winter coats, toques and scarves, a little melted snow on the floor. The person from my photo, in a puffy jacket, starts singing a cheerful holiday chorus. The rider next to them laughs, then joins in, and soon the whole car is clapping and singing. Cosy, happy mood, warm light against the dark windows. Keep their face exactly like the photo. No logos, no real station names, no text."
+    },
+    {
+      "label": "Variation: you and your friends",
+      "text": "Vertical 9:16 video, about 9 seconds, handheld phone look. The people from my photo sit together on a subway bench, then jump up and start singing a fun chorus, bouncing to the beat. Other riders look up from their phones, grin, and start clapping along until the car is one big party. Bright, playful mood. Keep everyone's faces exactly like the photo. No logos, no real station names, no text."
+    },
+    {
+      "label": "Variation for a small business: the team holiday sing-along",
+      "text": "Vertical 9:16 video, about 9 seconds, handheld phone look. A subway car decorated with a few simple paper snowflakes. The person from my photo, wearing a plain [shirt or apron colour], starts a cheerful sing-along, and a small group in the same plain colour joins in, then the rest of the riders clap along. Leave clear space at the top for text I'll add myself, like \"[holiday hours or message]\". Warm, friendly mood. No logos, no real station names, no text."
+    }
+  ],
+  "tips": [
+    "Ask for the crowd to join in \"one by one\". It builds the moment instead of everyone singing from the first frame.",
+    "AI video can't sing words well, so add the real audio afterwards and keep mouths moving loosely to the beat.",
+    "Only use photos of people who said yes, and label the clip as AI when you post.",
+    "Leave out real transit maps, station names and logos. A plain subway car reads just as well."
+  ],
+  "tags": ["video", "image-to-video", "music", "friends", "business"]
+}
