@@ -1,0 +1,40 @@
+{
+  "slug": "brief-chatgpt-like-a-video-crew",
+  "title": "Brief it like a video crew: a 30-second animated short, made start to finish in ChatGPT",
+  "published": "2026-12-17T00:40:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT"],
+  "summary": "Write one production brief with the story, look, captions, voice and music, and ask ChatGPT to hand back a finished MP4 animated short.",
+  "why": "Digital Trends reported on December 11, 2026 that GPT-6.3 Astra is rolling out in ChatGPT for Plus, Pro, Business, Edu and Enterprise users. On December 13, a developer posted a 30-second animated short he made with it on his blog: Astra drew the reference pictures, built the animation itself, and added narration, music and captions. A Tom's Guide tester found it works best when you brief it like a video team and ask for an MP4, though results were uneven. Our Kling pack uses a video model; this one has ChatGPT build the whole thing.",
+  "steps": [
+    "Pick one tiny story or one how-to with a clear ending. Thirty seconds is about four or five short scenes.",
+    "Paste the main prompt into ChatGPT and fill in the brackets. Ask for the MP4 file in the same message, or you may only get a script.",
+    "Wait a few minutes. Watch the result, then ask for one change at a time: \"make scene 3 slower\" or \"swap the music for something calmer\".",
+    "If the voice sounds robotic, ask for a version with captions and music only, then record your own voice-over on top."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the production brief",
+      "text": "You are my small video team: writer, illustrator, animator, editor and sound. Make a finished 30-second animated short and give me the MP4 file, not just a script. Story: [ONE OR TWO SENTENCES, e.g. a little snowman wants to see the city lights, sneaks onto a bus, and gets home just before sunrise]. Characters: [WHAT THEY LOOK LIKE]. Look: flat, colourful 2D cut-paper animation with soft shadows and a gentle paper texture. Structure: five scenes of about six seconds each, with a clear funny or warm ending. Sound: cheerful, light background music and a few small sound effects. Narration: one short, friendly line per scene, spoken slowly. Captions: large, white, easy to read, matching the narration. Format: vertical 9:16, 1080 by 1920. Before you build it, show me the five scenes in one line each, then make the video."
+    },
+    {
+      "label": "Variation: your pet's big holiday adventure",
+      "text": "Make a finished 30-second animated short as an MP4. Use the pet in my photo as the main character. Keep its colours, markings and ear shape the same in every scene, drawn in a soft storybook style with rounded shapes and warm winter colours. Story: on Christmas Eve, [PET'S NAME] hears a jingle on the roof, climbs the tree to investigate, knocks off one ornament, and falls asleep in the gift wrap before anyone comes down. Five scenes, gentle music, small sound effects for the jingle and the crash, no narration. One short caption per scene in big, rounded letters. Vertical 9:16."
+    },
+    {
+      "label": "Variation: explain it in 30 seconds",
+      "text": "Make a 30-second animated explainer as an MP4 that teaches one simple thing: [e.g. how to keep a real Christmas tree fresh longer]. Use clean, simple 2D drawings with bold outlines and two or three colours. Five scenes, each showing one step with a big number in the corner. Calm narration, one short sentence per step, plus matching captions. Light, calm background music, quieter under the voice. End with a simple recap screen of all the steps. Vertical 9:16. Check every step is accurate and plain enough for a beginner."
+    },
+    {
+      "label": "Variation for a small business: how we make it",
+      "text": "Make a finished 30-second animated short as an MP4 about my small business: [WHAT YOU SELL AND WHERE]. Show how one product gets made or packed, in five scenes, drawn in a warm, hand-drawn style with soft colours and no logos. Scene 1: the raw materials on a workbench. Scenes 2 to 4: the main steps, with hands at work. Scene 5: the finished product wrapped and ready, with room at the bottom for the words \"[YOUR MESSAGE]\". Short, friendly narration and matching captions, gentle acoustic-style music. Only describe what we really do. Vertical 9:16."
+    }
+  ],
+  "tips": [
+    "Ask for the MP4 by name. Without it, ChatGPT may stop at a storyboard.",
+    "Keep it short. Five clear scenes work better than ten busy ones, and long requests take longer and use more of your limit.",
+    "Describe your characters once, in detail, so they look the same in every scene.",
+    "Watch it all the way through before you post. Fix odd moments with one small request at a time."
+  ],
+  "tags": ["video", "animation", "chatgpt", "storytelling", "business"]
+}
