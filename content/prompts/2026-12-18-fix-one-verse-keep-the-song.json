@@ -1,0 +1,40 @@
+{
+  "slug": "fix-one-verse-keep-the-song",
+  "title": "Fix one verse, keep the song: edit your holiday tune part by part",
+  "published": "2026-12-18T00:38:00Z",
+  "kind": "voice",
+  "tools": ["Flow Music", "Gemini"],
+  "summary": "Make a short holiday song, then change just the verse, the instruments or the style, without starting the whole song over.",
+  "why": "Google DeepMind released Lyria 4 on December 15, 2026. Google's blog says it plans a song section by section, lets you rework one part (like a verse's lyrics or an instrumental bit) while the rest stays the same, swap instruments, or flip the whole track to a new style. It's available now in Google Flow Music, with an early preview in the Gemini app for Google AI Ultra subscribers. Our earlier song packs make a whole song in one go; this one is about fixing it one part at a time.",
+  "steps": [
+    "Open Google Flow Music (or the Gemini app, if you have the preview) and paste the main prompt. Fill in the brackets with your own details.",
+    "Read the song plan before it plays. Change anything you don't like in the plan first, then let it make the song.",
+    "Listen once. Pick the one part that isn't right, like the second verse or the drums, and use an edit prompt for just that part.",
+    "Download the final song. Every track carries a hidden Google watermark, so say it's made with AI when you share it."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: your family's holiday song",
+      "text": "Write and plan a cheerful holiday song, about 90 seconds long, at a relaxed, bouncy pace. Structure: short intro, verse, chorus, second verse, chorus, short outro. Instruments: piano, sleigh bells, light acoustic guitar and soft hand claps. Warm, friendly vocals. Verse one is about our house on a snowy morning: [two or three details, like the dog at the window or pancakes on the stove]. The chorus is easy to sing along to and mentions [your family name or street]. Verse two is about [a family tradition]. Show me the plan with each section's lyrics before you make the song. No real artists' names and no lines from existing songs."
+    },
+    {
+      "label": "Edit prompt: change just one part",
+      "text": "Keep everything the same except the second verse. Rewrite its lyrics so they're about [new detail, like Grandma's shortbread or the first skate on the rink], with the same rhythm and melody as the first verse. Don't change the chorus, the instruments or the length."
+    },
+    {
+      "label": "Edit prompt: new instruments or a new style",
+      "text": "Keep the vocals, melody and lyrics exactly as they are. Replace the piano and guitar with [a small brass band / a cosy fiddle and banjo / soft synths and a slow beat]. Then make a second version of the whole song as [a slow acoustic ballad / an upbeat dance mix]."
+    },
+    {
+      "label": "Variation for a small business: a 45-second holiday jingle",
+      "text": "Plan a 45-second holiday jingle for a small [type of business, like a bakery or a bike shop] in [your town]. Bright, happy pace with sleigh bells and hand claps. Intro, one short verse about [what you sell or do], then a catchy two-line chorus that says \"[your business name]\" and \"[holiday hours or offer]\". Show me the plan with lyrics first. No real artists' names and no lines from existing songs."
+    }
+  ],
+  "tips": [
+    "Fix the song plan before you make any sound. It's quicker to change words in the plan than to remake audio.",
+    "Ask for one change at a time. Google says very small tweaks inside a busy mix are still hard, so edit a whole section.",
+    "Don't name famous singers or songs. Describe the mood, pace and instruments instead.",
+    "Features and access vary by country and plan, so check what Flow Music offers in Canada before you plan around it."
+  ],
+  "tags": ["music", "holiday", "family", "song", "business"]
+}
