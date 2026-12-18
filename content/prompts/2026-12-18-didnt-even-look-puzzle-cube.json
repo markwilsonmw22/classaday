@@ -1,0 +1,40 @@
+{
+  "slug": "didnt-even-look-puzzle-cube",
+  "title": "\"Didn't even look\": you solve a puzzle cube without glancing down",
+  "published": "2026-12-18T06:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "From one photo: you stare into the lens with a blank face while your hands solve a colour puzzle cube, then show it off without ever looking down.",
+  "why": "An AI video trend roundup lists \"Didn't Even Look\" as a December 2026 trend: a TikTok posted on December 13 of someone at night in a lit city square, staring straight at the camera while their hands solve a colour puzzle cube, with about 1.4 million plays within days. An AI template for putting your own photo into it was added on December 16. That's one tracker's count, so treat it as early.",
+  "steps": [
+    "Pick a clear, chest-up photo of yourself (or a friend who's happy to be in it), looking at the camera.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and about 8 to 10 seconds. Make three or four takes; hands are hard for AI, so keep the one where the fingers look most natural.",
+    "Post with a short caption like \"didn't even look\" and label it as AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the no-look solve",
+      "text": "Vertical 9:16 video, about 8 seconds, one continuous handheld shot like a phone held at arm's length. Night, a city square with warm street lights and soft blurred lights behind. The person from my photo, in a dark puffer jacket, a plain knit toque and small wired earbuds, stares straight into the lens with a calm, completely blank face. Low in the frame, their gloved hands quickly twist a scrambled colour puzzle cube. They never look down. In the last two seconds the cube is solved, they lift it up beside their face to show the matching sides, still staring, not smiling. No talking. Keep their face, hair and build exactly like the photo. No logos, no brand names, no text."
+    },
+    {
+      "label": "Variation: cosy at home",
+      "text": "Vertical 9:16 video, about 8 seconds, handheld phone look. A cosy living room at night with a lit holiday tree softly blurred behind. The person from my photo sits on the couch in a knit sweater and stares straight into the lens with a bored, deadpan face while their hands twist a scrambled colour puzzle cube in their lap. They never glance down. At the end they hold up the solved cube next to their cheek, still expressionless, and slowly raise one eyebrow. No talking. Keep their face exactly like the photo. No text."
+    },
+    {
+      "label": "Variation: the pet genius",
+      "text": "Vertical 9:16 video, about 8 seconds, handheld phone look. The cat or dog from my photo sits upright at a kitchen table, staring straight into the camera with a serious, unimpressed face, while its front paws turn a scrambled colour puzzle cube on the table. It never looks down. In the last two seconds the cube is solved and the pet nudges it toward the camera, still staring. Warm evening light, funny deadpan mood. Keep the pet's colours and markings exactly like the photo. No text."
+    },
+    {
+      "label": "Variation for a small business: skills without looking",
+      "text": "Vertical 9:16 video, about 8 seconds, one continuous handheld shot. The person from my photo stands behind a [counter, workbench or salon chair] in a plain [apron or shirt colour], staring straight into the lens with a calm, blank face while their hands [fold a gift box neatly, pipe icing on a cupcake, or wrap a small parcel] without looking down. At the end they lift the finished piece up beside their face, still deadpan. Leave clear space at the top for text I'll add myself, like \"[shop name or holiday hours]\". No logos, no text."
+    }
+  ],
+  "tips": [
+    "Write \"they never look down\" and \"blank face\" in the prompt. The joke is the stare, not the cube.",
+    "Gloves or a slightly blurred hand area help hide the odd fingers AI sometimes makes.",
+    "Say \"colour puzzle cube\" rather than a brand name. It looks the same and keeps the clip free of trademarks.",
+    "Only use photos of people who said yes, and label the clip as AI when you post."
+  ],
+  "tags": ["video", "image-to-video", "funny", "deadpan", "business"]
+}
