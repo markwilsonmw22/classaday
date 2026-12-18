@@ -1,0 +1,40 @@
+{
+  "slug": "muse-scene-by-scene-holiday-clip",
+  "title": "Scene by scene in Muse: plan a 30-second holiday clip, stretch it, then fix one moment",
+  "published": "2026-12-18T18:36:00Z",
+  "kind": "video",
+  "tools": ["Muse", "Meta AI", "Instagram"],
+  "summary": "Use Meta's new Muse Video 2 to turn one photo into a short holiday story with sound, add more seconds, and change one frame without starting over.",
+  "why": "On December 16, 2026, Meta announced Muse Video 2 and Muse Image 2. Muse can now make clips up to 30 seconds with matching sound, build several scenes from one request, extend a clip from its last frame, and let you pick one moment in a video and ask for a change there. TrendTemplate listed Muse Video 2 as a new trend on December 18. Meta didn't say which countries get it first, so check if it's in your app yet.",
+  "steps": [
+    "Open Muse or the Meta AI app and start a video. Upload one clear photo to set the look, or make a still first with Muse Image 2.",
+    "Paste the main prompt. It asks for three short scenes in one go. Watch the result with the sound on.",
+    "If it ends too soon, choose extend and paste the extend prompt. The new part should carry on the same light, motion and sound.",
+    "Find the one moment you don't like, pick that frame, and use the fix-one-moment prompt. Then share it to your Story or a chat."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: three scenes from one photo",
+      "text": "Use this photo to set the look and the people. Make a 20-second vertical video in three scenes. Scene 1: a snowy front step at dusk, boots stamping off snow, the door opens and warm light spills out. Scene 2: inside, the same people laugh around a kitchen table with mugs and a plate of cookies. Scene 3: a slow push in on the window, snow falling outside and small lights glowing. Keep every face, outfit and the room the same in every scene. Soft, natural sound: crunching snow, a door, quiet laughter, a kettle. No music with words, no text, no logos, no extra people."
+    },
+    {
+      "label": "Extend prompt: add ten more seconds",
+      "text": "Continue this clip from its last frame for 10 more seconds. Keep the same light, colours, camera speed and sound. The snow keeps falling, the window lights slowly dim, and the camera drifts back to show the whole house from the street. End on a calm, still shot. No new people, no text."
+    },
+    {
+      "label": "Fix one moment: change a single frame",
+      "text": "At this moment only, make the light warmer and a little brighter, like a lamp just switched on. Keep the people, their faces, their positions and everything before and after this moment exactly the same."
+    },
+    {
+      "label": "Variation for a small business: open for the holidays",
+      "text": "Use this photo of my shop to set the look. Make a 15-second vertical video in three scenes. Scene 1: snow falling outside the front window at opening time, the lights inside switch on. Scene 2: a slow pan across the shelves or counter, showing the real products as they are in the photo. Scene 3: the door from outside, a warm glow and fresh footprints on the step. Gentle shop sounds: a door chime, soft footsteps, snow. Don't change the products, signs or colours. No text, no logos, no people."
+    }
+  ],
+  "tips": [
+    "Write each scene as one short line. Three clear scenes work better than one long paragraph.",
+    "Check faces and hands in every scene. If someone looks different, fix that moment instead of making the whole video again.",
+    "Meta adds a hidden AI label to Muse videos. Say it's made with AI in your caption too.",
+    "Only use photos of people who said yes. For a shop video, compare the products to the real thing before you post."
+  ],
+  "tags": ["video", "muse", "holiday", "storytelling", "business"]
+}
