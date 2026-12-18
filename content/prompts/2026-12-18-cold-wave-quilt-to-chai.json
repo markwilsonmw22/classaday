@@ -1,0 +1,40 @@
+{
+  "slug": "cold-wave-quilt-to-chai",
+  "title": "Cold wave wake-up: kick off the quilt, then hot chai on a foggy balcony",
+  "published": "2026-12-18T12:38:00Z",
+  "kind": "video",
+  "tools": ["Veo", "Kling", "Runway", "Higgsfield"],
+  "summary": "From one selfie: you're buried under a thick winter quilt, fling it off, and step out wrapped in a shawl with a steaming cup on a misty morning balcony.",
+  "why": "A trend write-up dated December 12 describes the \"Sheet Lehar\" (cold wave) Reel from India: creators sleep under a thick quilt, throw it off, wrap up in a shawl and pose on a foggy balcony with chai. It says live-action versions posted on December 5 drew tens of thousands of likes, and an AI how-to Reel on December 8 turned it into a prompt trend. It's mainly on Instagram Reels; we found no view counts for the AI versions.",
+  "steps": [
+    "Pick a clear selfie of yourself (or a friend or family member who's happy to be in it), face fully visible.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt. Set vertical 9:16 and about 10 seconds.",
+    "If your tool can only make short clips, make the two scenes separately and join them with a quick cut on the quilt flip.",
+    "Add a cosy winter song from your app's music library, and label the video as AI when you post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: quilt flip to foggy balcony",
+      "text": "Vertical 9:16 video, about 10 seconds, two scenes with one quick cut. Scene 1 (0 to 4 seconds): a cosy bedroom on a cold winter morning, a warm bedside lamp, fog on the window. The person from my photo is tucked under a thick, heavy quilt pulled up to the chin, hair spread on a white pillow, eyes opening slowly. They grab the quilt and fling it off in one big move. Cut. Scene 2 (4 to 10 seconds): a small home balcony with potted plants on a foggy morning, soft grey-white light. The same person stands wrapped in a warm woven shawl over a festive outfit, hair moving in the cold breeze, holding a small clay cup of steaming chai at chest height. They take a slow sip and give the camera a calm, happy look. Keep their face, hair and build exactly like the photo. No text."
+    },
+    {
+      "label": "Variation: Canadian deep freeze",
+      "text": "Vertical 9:16 video, about 10 seconds, two scenes with one quick cut. Scene 1: a dim bedroom at dawn, frost patterns on the window, the person from my photo buried under a puffy duvet and two extra blankets, only their eyes showing. They kick everything off in one dramatic move. Cut. Scene 2: a snowy apartment balcony with a string of warm lights, breath visible in the air. The same person stands in a chunky knit cardigan, a wool toque and thick socks in slippers, holding a big steaming mug of tea with both hands. They sip, shiver once, then grin at the camera. Keep their face exactly like the photo. No logos, no text."
+    },
+    {
+      "label": "Variation: the pet's cold morning",
+      "text": "Vertical 9:16 video, about 8 seconds, two scenes with one quick cut. Scene 1: the cat or dog from my photo is snuggled under a tiny knitted blanket on a cushion, only its nose showing, frost on the window behind. It wriggles and pushes the blanket off with its paws. Cut. Scene 2: the same pet sits on a foggy balcony in a little knitted scarf, next to a small steaming cup on a saucer, looking out at the mist and then turning to the camera. Keep the pet's colours and markings exactly like the photo. No text."
+    },
+    {
+      "label": "Variation for a small business: first hot drink of the day",
+      "text": "Vertical 9:16 video, about 10 seconds, two scenes with one quick cut. Scene 1: a sleepy customer, the person from my photo, wrapped in a thick blanket on a couch in a cold, foggy morning light, too cosy to move. They throw the blanket off. Cut. Scene 2: inside a warm, softly lit [café, bakery or tea shop] with fogged-up front windows, the same person in a scarf holds a steaming [your drink] in both hands and smiles at the camera. Leave clear space at the top for text I'll add myself, like \"[opening time or winter special]\". No logos, no text."
+    }
+  ],
+  "tips": [
+    "The quilt flip is the hook. Ask for \"one big move\" so it reads clearly in the first few seconds.",
+    "Say \"foggy\" and \"soft grey-white light\" for the balcony. That misty look is what makes the second scene feel cold.",
+    "Pick music from your app's library rather than uploading a song file, so the post isn't muted.",
+    "Only use photos of people who said yes, and label the video as AI when you post."
+  ],
+  "tags": ["video", "image-to-video", "winter", "cosy", "business"]
+}

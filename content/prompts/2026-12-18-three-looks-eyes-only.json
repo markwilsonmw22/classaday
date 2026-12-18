@@ -1,0 +1,40 @@
+{
+  "slug": "three-looks-eyes-only",
+  "title": "Three looks, eyes only: \"help me\", \"they're cute\", \"so annoying\" without a word",
+  "published": "2026-12-18T12:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "From one photo: a close-up of you acting out three messages using only your eyes, then you add the captions and see if friends can guess them.",
+  "why": "A TikTok trend tracker lists the \"eye trend acting challenge\" as fresh on December 18: people act out three messages (help me, he's cute, he's annoying) using only their eyes. It counts 216 creators in the last 7 days against 1 the week before, with posting peaking on December 14. This pack is an AI version you can make from a photo.",
+  "steps": [
+    "Pick a clear, front-facing close-up photo of yourself (or a friend who said yes). Eyes open, plain face, good light.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt. Set vertical 9:16 and about 9 seconds.",
+    "Make two or three takes and keep the one where the eyes change clearly and the rest of the face stays still.",
+    "In your editor, add the three captions as hidden text or on a final slide, and ask viewers to guess. Label the clip as AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: three messages, eyes only",
+      "text": "Vertical 9:16 video, about 9 seconds, one locked-off close-up shot from the eyebrows to the chin. The person from my photo sits in soft indoor light against a plain wall. Their mouth stays closed and still the whole time; only the eyes and eyebrows act. Part 1 (0 to 3 seconds): eyes go wide and flick sideways twice, eyebrows pinched up, a silent \"help me\". Part 2 (3 to 6 seconds): eyes slide slowly to one side, a slight lift of one eyebrow, a small sparkle of interest, a silent \"they're cute\". Part 3 (6 to 9 seconds): a slow, heavy eye roll up and to the side, then a flat, tired stare back at the lens, a silent \"so annoying\". Small, natural movements, like a real actor. No talking, no hand gestures. Keep their face exactly like the photo. No text."
+    },
+    {
+      "label": "Variation: holiday dinner edition",
+      "text": "Vertical 9:16 video, about 9 seconds, one close-up shot of the person from my photo at a busy holiday dinner table, warm candle light and blurred family behind. Mouth closed and still; only the eyes act. First 3 seconds: wide eyes darting toward the kitchen, a silent \"get me out of here\". Next 3 seconds: eyes drop to the dessert plate and soften, a silent \"I want that pie\". Last 3 seconds: a slow eye roll toward someone off screen, then a deadpan stare into the lens. No talking. Keep their face exactly like the photo. No text."
+    },
+    {
+      "label": "Variation: your pet's three looks",
+      "text": "Vertical 9:16 video, about 9 seconds, one close-up of the cat or dog from my photo lying on a couch blanket, soft evening light. Only the eyes and ears move. First 3 seconds: eyes wide, flicking sideways at a loud sound, a silent \"help me\". Next 3 seconds: eyes lock on a treat just out of frame and go soft and hopeful. Last 3 seconds: a slow, unimpressed half-blink straight at the camera. No talking. Keep the pet's colours and markings exactly like the photo. No text."
+    },
+    {
+      "label": "Variation for a small business: the counter, eyes only",
+      "text": "Vertical 9:16 video, about 9 seconds, one close-up of the person from my photo behind a [shop counter, café bar or salon chair], wearing a plain [apron or shirt colour]. Mouth closed and still; only the eyes act. First 3 seconds: eyes wide at a long line of customers, a silent \"help me\". Next 3 seconds: eyes slide to a fresh tray of [your product] and light up. Last 3 seconds: a slow, knowing look into the lens and a tiny raised eyebrow. Leave clear space at the top for text I'll add myself, like \"[holiday hours or today's special]\". No logos, no text."
+    }
+  ],
+  "tips": [
+    "Write \"mouth closed and still\" in the prompt. If the whole face moves, the guessing game stops working.",
+    "Timing each part in seconds helps the tool change the look on the beat. Trim in your editor if one look runs long.",
+    "Put the answers on a last slide or in the first comment so people guess before they see them.",
+    "Only use photos of people who said yes, and label the clip as AI when you post."
+  ],
+  "tags": ["video", "image-to-video", "acting", "funny", "business"]
+}
