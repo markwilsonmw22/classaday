@@ -1,0 +1,40 @@
+{
+  "slug": "2026-accomplishment-cake",
+  "title": "Your 2026 accomplishment cake: one candle for every win this year",
+  "published": "2026-12-19T00:40:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Veo"],
+  "summary": "Make a picture of a cake topped with little flags or candles, one for each thing you did in 2026, then light it up in a short clip.",
+  "why": "Chatfuel's weekly Reels trend report, updated December 15, 2026, lists the \"2026 accomplishment cake\": a plain cake where each candle or paper flag stands for one win from the year, ending on the whole cake lit. It says most posts on the TikTok tag page are from December 5 to 15, and one example had 558K views. Our year-in-stats and year-as-a-book packs are recaps too; this one puts your wins on a cake.",
+  "steps": [
+    "Write down four to eight wins from your year. Keep each one short: three or four words fits best on a little flag.",
+    "Paste the main prompt into ChatGPT or Gemini and swap in your wins. Check every flag's spelling and ask it to fix any word that came out wrong.",
+    "Want it to move? Upload the finished picture to an image-to-video tool with the candle-lighting prompt. Set vertical 9:16.",
+    "Post the cake with the title \"Our 2026 accomplishment cake\" and say each win out loud or as a caption, one per slide or cut."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the cake with your wins",
+      "text": "A vertical 4:5 photo of a simple round homemade cake on a wooden kitchen table, smooth white icing, a few sprinkles, soft warm window light. Standing in the top of the cake are six small paper flags on toothpicks, each with one short handwritten win: \"[win 1]\", \"[win 2]\", \"[win 3]\", \"[win 4]\", \"[win 5]\", \"[win 6]\". Between the flags are thin unlit birthday candles. Neat, friendly handwriting in black marker, every word spelled exactly as written. Slightly from above so all the flags are easy to read. Cosy, real, a little imperfect, like a phone photo at home. No other text."
+    },
+    {
+      "label": "Variation: light it up (image-to-video)",
+      "text": "Vertical 9:16 video, about 8 seconds, starting from my photo of the cake with little paper flags. A hand comes in from the side with a long match and lights the candles one by one, left to right, a small warm glow growing with each one. The room light dims slightly as more candles burn. At the end the camera slowly pushes in on the fully lit cake. Keep every flag and its writing exactly as in the photo. Gentle, cosy, no people's faces, no extra text."
+    },
+    {
+      "label": "Variation: a family or friends cake",
+      "text": "A vertical 4:5 photo of a big rectangular sheet cake on a festive table with a plaid cloth and some pine branches, evening lamp light. Across the top, one small paper flag for each person, each with their name and their best moment of the year: \"[name]: [win]\", \"[name]: [win]\", \"[name]: [win]\", \"[name]: [win]\". Thin gold candles between the flags, lit and glowing. Clear handwriting in dark ink, every word spelled exactly as written. Shot from slightly above. Warm and happy, no people in the frame, no other text."
+    },
+    {
+      "label": "Variation for a small business: the year your shop had",
+      "text": "A vertical 4:5 photo of a neat cake on the counter of a [type of business, for example salon, café or studio], the space softly blurred behind it, bright clean light. On top are small paper flags, each with one real win from the year: \"[for example: first 100 clients]\", \"[new chair or new space]\", \"[course finished]\", \"[new product]\", \"[thank you note]\". Candles between them, lit. Clear handwriting, every word spelled exactly as written. Leave plain space at the bottom for text I'll add myself, like \"thank you for 2026\" and my first open dates in 2027. No logos, no other text."
+    }
+  ],
+  "tips": [
+    "Fewer, shorter wins come out cleaner. Six flags of three or four words is the sweet spot; AI tends to misspell long lines.",
+    "Only list real wins. The trend works because the wins are true and specific, like \"ran my first 10K\" or \"first 100 clients\".",
+    "End your post on the full, lit cake, then add one useful line, like your first free dates in January.",
+    "If one flag comes out wrong, ask the tool to change just that flag and keep the rest of the picture the same."
+  ],
+  "tags": ["year-in-review", "new-year", "cake", "image-to-video", "business"]
+}

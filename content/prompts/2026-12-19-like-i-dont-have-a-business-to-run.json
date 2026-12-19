@@ -1,0 +1,40 @@
+{
+  "slug": "like-i-dont-have-a-business-to-run",
+  "title": "\"Like I don't have a business to run\": your shadow hurries off while the to-do list piles up",
+  "published": "2026-12-19T00:41:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "ChatGPT"],
+  "summary": "A fast-walking shadow on a snowy sidewalk, with one long, honest line about where you're going and everything that's waiting for you.",
+  "why": "Chatfuel's weekly Reels trend report, updated December 15, 2026, lists \"Like I don't have a business to run\" as spotted on December 11: a shadow walking fast on the pavement, with a long line of text about where you're headed and what's waiting, like 87 unread emails. The example it gives had 303K views in four days. No face is needed, so this pack makes the shadow clip for you and helps you write the line.",
+  "steps": [
+    "Use the text prompt in ChatGPT to write your line: where you're going, and two or three real things waiting for you.",
+    "Paste the main video prompt into a video tool. Set vertical 9:16 and 10 to 15 seconds. Make two takes and keep the smoothest walk.",
+    "In your editor, put the long line on screen for the whole clip. Leave it up long enough to read twice.",
+    "Put the useful details in the caption, like your last order date, free spots or holiday hours. Label the clip as AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the hurrying shadow",
+      "text": "Vertical 9:16 video, 12 seconds, camera pointed down at a snowy city sidewalk on a bright, cold winter afternoon. The long, sharp shadow of one person walking fast stretches across the snow and salt, coat flapping, a tote bag swinging. The camera moves along with the shadow at walking pace, handheld, like a phone held at waist height. We never see the person, only their shadow and the tips of their winter boots at the bottom edge. Small details pass by: a crack in the sidewalk, a fallen mitten, footprints in slush. Natural sound of boots crunching and distant traffic. Leave the top half of the frame fairly plain for text. No faces, no text."
+    },
+    {
+      "label": "Text prompt: write your line",
+      "text": "Help me write one line of on-screen text for a short video of my shadow walking fast. Use this pattern: \"Me on my way to [where I'm going] like I don't have [the thing I'm ignoring]...\", then list two or three real things waiting for me. Here's my situation: [where you're going, for example my kid's school concert or the gym], and what's waiting: [for example 40 orders to pack, 87 unread emails, a mountain of laundry]. Give me five versions. Keep each one under 30 words, funny but kind, plain English, no hashtags."
+    },
+    {
+      "label": "Variation: the parent edition",
+      "text": "Vertical 9:16 video, 12 seconds, looking down at a sunny suburban sidewalk lined with snowbanks. The shadow of one adult walks quickly, holding a small shadow hand of a child skipping beside them, a lunch bag swinging. The camera follows the shadows at walking pace, slightly shaky like a phone. Only shadows and boot tips are visible, never faces. Crunching snow and a school bell in the distance. Leave the top half fairly plain for text. No text."
+    },
+    {
+      "label": "Variation for a small business: rushing back to the shop",
+      "text": "Vertical 9:16 video, 12 seconds, looking down at a sidewalk outside a row of small shops on a cold, bright day. The shadow of one person walks briskly, carrying a big box under one arm and a coffee in the other hand. The camera follows at walking pace, handheld. Shop doorways and a sandwich-board sign slide past at the edge of the frame, with no readable words. Only the shadow and boot tips are visible, no faces. Leave the top half plain for text I'll add, like \"Me on my way to the post office like I don't have [number] orders to pack...\". No logos, no text."
+    }
+  ],
+  "tips": [
+    "Keep the list real and specific. \"87 unread emails\" is funnier than \"lots of emails\".",
+    "Low winter sun makes long shadows. Ask for \"bright afternoon\" or \"low sun\" in the prompt if the shadow comes out short.",
+    "If you'd rather film it yourself, the AI line-writer still works: walk with your phone pointed down for 15 seconds.",
+    "Use a sound you're allowed to use on your account, or your own voice reading the line."
+  ],
+  "tags": ["video", "small-business", "relatable", "winter", "business"]
+}
