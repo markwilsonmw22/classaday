@@ -1,0 +1,40 @@
+{
+  "slug": "flip-through-2026-scrapbook-recap",
+  "title": "Flip through 2026: your year as scrapbook pages that turn one by one",
+  "published": "2026-12-19T06:43:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Veo"],
+  "summary": "Turn your best photos from 2026 into handmade-looking scrapbook pages, then animate the pages flipping for a year-in-review Reel.",
+  "why": "Later's Instagram Reels trends list added \"Yearly recap\" on December 18, 2026: a scrapbook-style year in review where the pages flip up one by one to show moments from the year. Our \"Welcome to my page\" pack makes a single scrapbook intro; this one turns the whole year into a book you flip through.",
+  "steps": [
+    "Pick 8 to 12 real photos from your year and sort them into four groups: winter, spring, summer and fall (or by month if you like).",
+    "Upload one group at a time to ChatGPT or Gemini with the main prompt. You get one scrapbook page per group. Check that faces and text look right before you move on.",
+    "Make a cover with the cover prompt, then upload each page to an image-to-video tool with the page-flip prompt. Set vertical 9:16.",
+    "Put the clips in order in your editor, cover first, and add a trending year-recap sound from the Reels audio tab."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: one scrapbook page from your photos",
+      "text": "Make a vertical 4:5 photo of an open scrapbook page lying flat on a wooden table, seen from straight above, soft daylight. Use the photos I uploaded as printed snapshots on the page, slightly tilted, held down with strips of washi tape and paper corners. Keep every person's face and every detail in my photos exactly as they are; don't redraw or change anyone. Around the photos add little handmade touches: a torn ticket stub, a pressed leaf, a few doodled stars, and a handwritten label in black pen that says \"[season or month], 2026\". Kraft paper background, a little worn, real and cosy. Spell every word exactly as written. No other text, no logos."
+    },
+    {
+      "label": "Variation: the cover",
+      "text": "A vertical 4:5 photo of a closed handmade scrapbook on a wooden table, seen from slightly above, warm lamp light. The cover is thick cream card with a fabric spine, a few stickers of stars and suns, and big hand-cut paper letters that spell \"2026\". Under it, smaller handwriting in black pen says \"[your name or a short title, for example: our year]\". A bit of ribbon sticks out from the pages. Spell every word exactly as written. Cosy and real, no other text, no logos."
+    },
+    {
+      "label": "Variation: the page flip (image-to-video)",
+      "text": "Vertical 9:16 video, about 5 seconds, starting from my photo of the scrapbook page. Seen from above, a hand reaches in from the right, lifts the corner of the page and turns it over smoothly, with a soft paper sound. The page bends naturally as it turns and the next blank kraft page shows underneath. The camera stays still. Keep the photos, tape and handwriting on the first page exactly as they are. Warm daylight, no extra text."
+    },
+    {
+      "label": "Variation for a small business: the year your shop had",
+      "text": "Make a vertical 4:5 photo of an open scrapbook page on a [type of business, for example café, salon or studio] counter, seen from straight above, bright clean light. Use the photos I uploaded as printed snapshots on the page, slightly tilted, held with washi tape. Keep every photo exactly as it is. Add small handmade touches that fit my business, like [a paper coffee sleeve, a fabric swatch or a sketch], and a handwritten label in black pen that says \"[month or season], 2026: [one real highlight, for example: opened our second room]\". Spell every word exactly as written. No logos, no other text."
+    }
+  ],
+  "tips": [
+    "Use your own real photos on the pages. Asking the tool to keep faces exactly as they are stops it from redrawing people.",
+    "Three or four photos per page reads best on a phone. More than that gets crowded.",
+    "Keep the labels short, like \"Summer, 2026\". AI misspells long handwritten lines more often.",
+    "End on the last page with one line for 2027, like a goal or your first open dates in January."
+  ],
+  "tags": ["year-in-review", "scrapbook", "image-to-video", "reels", "business"]
+}
