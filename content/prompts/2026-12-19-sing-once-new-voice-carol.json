@@ -1,0 +1,40 @@
+{
+  "slug": "sing-once-new-voice-carol",
+  "title": "Sing it once, swap the voice: your carol comes back as a booming baritone or a tiny elf",
+  "published": "2026-12-19T12:38:00Z",
+  "kind": "voice",
+  "tools": ["ElevenLabs", "ChatGPT", "Claude"],
+  "summary": "Record yourself singing an old carol, even badly, then turn it into a totally different singing voice that keeps your tune and timing.",
+  "why": "ElevenLabs released Voice Changer v2 on December 14, 2026, and its changelog says it's now the default in the app. It follows your rhythm and pitch more closely, has a singing mode that keeps your melody, and lets you shift the pitch up or down. Our other voice packs read a message or make a new song; this one keeps your own performance and only changes the voice.",
+  "steps": [
+    "Pick an old carol that's free to use, like \"Deck the Halls\" or \"Jingle Bells\", or use the lyrics prompt to write new words to the tune. Singing uploads are checked for copyrighted songs, so skip modern hits.",
+    "Record yourself singing 20 to 40 seconds on your phone in a quiet room. Timing matters more than talent.",
+    "In ElevenLabs, use a voice from the library or make one with the voice description prompts below. Open the voice changer, choose singing mode (it may be under an Expressive option), upload your recording and pick that voice. Try the pitch control if the new voice sounds strained.",
+    "Play the before and after back to back for the reveal, and say in the caption that the second voice is AI."
+  ],
+  "prompts": [
+    {
+      "label": "Lyrics: new words to an old tune",
+      "text": "Write new lyrics to the tune of the traditional carol \"[carol name, for example Deck the Halls]\". Keep the same number of syllables on each line so I can sing it easily. Make it about [your subject, for example our dog who steals socks, or our family's chaotic Christmas morning]. Two short verses, funny and kind, plain English, Canadian spelling. Add a note on any line that's hard to fit to the tune."
+    },
+    {
+      "label": "Voice description: the booming baritone",
+      "text": "A big, warm, rich baritone singing voice of a cheerful older man. Deep and round, with a slow, grand vibrato, like a soloist in a candlelit concert hall. Clear words, a little theatrical, full of holiday cheer. Calm and confident, never harsh or shouty."
+    },
+    {
+      "label": "Voice description: the tiny elf",
+      "text": "A small, bright, very high singing voice with a playful, bouncy feel, like a cheerful little workshop helper. Light and clear, slightly breathy, with quick little giggles between lines. Friendly and sweet, never squeaky enough to hurt the ears."
+    },
+    {
+      "label": "Variation for a small business: the holiday hours carol",
+      "text": "Write four short lines to the tune of the traditional carol \"Jingle Bells\" that tell customers our holiday hours and one reason to visit. Our business: [what you sell]. Our hours: [your real holiday hours, including any days you're closed]. Keep the same syllable count as the original lines so it's easy to sing. Friendly and clear, no prices, no hashtags. Then suggest which kind of singing voice would suit our shop, in one sentence."
+    }
+  ],
+  "tips": [
+    "Use only your own voice, or the voice of a friend or family member who said yes. Never make it sound like a real singer or a public figure.",
+    "Sing at a steady speed with clear words. The new voice copies your timing, so rushed lines stay rushed.",
+    "A Canadian accent option is there if you want the new voice to sound local. Try a light setting first.",
+    "Keep your original recording. The side-by-side reveal is half the fun."
+  ],
+  "tags": ["voice", "elevenlabs", "christmas", "music", "business"]
+}

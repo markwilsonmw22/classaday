@@ -1,0 +1,40 @@
+{
+  "slug": "glowing-smile-high-note",
+  "title": "Glowing smile: you sing one sweet high note and your mouth lights up like magic",
+  "published": "2026-12-19T12:38:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Gemini", "ChatGPT"],
+  "summary": "A close-up lip-sync where your smile glows with soft rainbow light and sparkles, plus a silly line about your made-up \"magic\" toothpaste.",
+  "why": "Virlo's TikTok trend page, updated December 19, 2026, lists the \"unicorn toothpaste glow effect\" as first seen on November 30. Creators posting it in the last seven days jumped from 5 to 141, with about 65.7 million total views and a top video at 8.1 million. People lip-sync a short, high-pitched love line while a filter makes their mouth glow, with on-screen text naming a made-up magical toothpaste. The filter lives in one app, so this pack makes the same look with AI video.",
+  "steps": [
+    "Pick a clear, front-facing selfie with your mouth closed or smiling. Plain, dim backgrounds work best because the glow shows up more.",
+    "Paste the main prompt into an image-to-video tool with your selfie. Set vertical 9:16 and about 6 seconds. Make two or three takes.",
+    "Keep the take where the glow starts right as your mouth opens. Add a sound you're allowed to use and line up the note with the glow.",
+    "Add your on-screen line, like \"When the sparkle toothpaste kicks in\". Label the clip as AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the glowing high note",
+      "text": "Vertical 9:16 video, 6 seconds, from the photo I uploaded. Keep my face, hair and clothes exactly the same. Tight close-up, soft and dim cosy room behind me, slightly out of focus. I look at the camera, take a small breath and sing one sweet, high note, mouth opening into an O shape. As my mouth opens, a soft glow shines out from inside it: pastel pink, lilac and pale blue light, like a little rainbow nightlight. The glow lights up my chin and cheeks from below, and a few tiny sparkles drift out and fade. On the last second I close my mouth into a proud little smile and the glow fades. Natural skin, gentle handheld feel, no text."
+    },
+    {
+      "label": "Start frame: make the glowing still first",
+      "text": "Edit the selfie I uploaded. Keep my face, hair and clothes exactly the same. Make the room behind me dimmer and cosier, with soft blurry fairy lights. My mouth is open in a small O, as if singing a high note, and a soft pastel rainbow glow shines from inside my mouth, lighting my chin and cheeks from below. Add a few tiny sparkles floating near my lips. Keep it natural and playful, like a photo taken on a phone at night. Vertical 9:16, no text."
+    },
+    {
+      "label": "Variation: your pet hits the high note",
+      "text": "Vertical 9:16 video, 6 seconds, from the photo of my pet I uploaded. Keep my pet's face, fur colours and markings exactly the same. Close-up on a cosy couch in a dim room. My pet tilts its head, opens its mouth as if singing one long, high note, and a soft pastel rainbow glow shines out from its mouth, lighting its whiskers and chin. Tiny sparkles drift up and fade. At the end it closes its mouth, blinks slowly and looks very pleased with itself. Natural, gentle movement, no text."
+    },
+    {
+      "label": "Variation for a small business: the sparkle treat",
+      "text": "Vertical 9:16 video, 7 seconds, from the photo I uploaded of me holding one of my shop's treats. Keep my face, clothes and the treat exactly the same. Close-up in a warm, softly lit shop with blurry holiday lights behind me. I take one small bite, look surprised, then open my mouth to sing a short high note, and a soft glow in the treat's colours shines out from my mouth, with a few tiny sparkles. I finish with a wink and hold the treat up to the camera. No logos, no text. I'll add my own line, like \"Me after one bite of our [treat name]\"."
+    }
+  ],
+  "tips": [
+    "Dim light is your friend. The glow is easier to see when the room around you is darker.",
+    "Keep it obviously silly. Don't make whitening or health claims about real toothpaste or any product.",
+    "If the glow looks like a flashlight, add \"soft, gentle, like a nightlight\" to the prompt.",
+    "Use a sound you're allowed to use on your account, or hum the high note yourself."
+  ],
+  "tags": ["video", "image-to-video", "lip-sync", "funny", "business"]
+}
