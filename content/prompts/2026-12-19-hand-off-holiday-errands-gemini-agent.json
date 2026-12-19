@@ -1,0 +1,40 @@
+{
+  "slug": "hand-off-holiday-errands-gemini-agent",
+  "title": "Hand off the holiday errands: let the new Gemini agent check hours, call around and remind you",
+  "published": "2026-12-19T18:44:00Z",
+  "kind": "text",
+  "tools": ["Gemini"],
+  "summary": "The new free Gemini agent is now in Canada. Give it your last-week-before-Christmas errands and let it look things up, call shops and send reminders.",
+  "why": "Google launched a new Gemini agent on December 14, 2026, free for adults with personal accounts in Canada, the US, Australia and South Korea. Google's Canadian blog says it can look up hours, compare products, add deadlines to your calendar, draft emails and call local businesses for you (English only, not in Quebec), and it asks before it sends a message or buys anything. Our earlier Gemini Live pack was a voice helper on camera; this one hands whole tasks to the agent.",
+  "steps": [
+    "Open the Gemini app and choose the new Agent tab. Finish the setup it asks for, like connecting Gmail and Calendar, if you want it to use them.",
+    "Paste the main prompt with your real errands. Keep it to five or six tasks at first.",
+    "Watch the Activity view while it works. Check every draft and every call summary before you say yes to anything.",
+    "Ask it for one short list at the end: what's done, what still needs you, and when."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the errand list",
+      "text": "I live in [your town or neighbourhood]. Help me get these holiday errands done before [date]: 1) [errand, for example find a bakery near me that still takes orders for a holiday cake], 2) [errand, for example check which grocery stores near me are open on December 26], 3) [errand, for example compare three warm winter boots for a 10-year-old under $80], 4) [errand]. For each one, tell me what you found and where it came from. Don't buy anything or send any message without asking me first. Finish with a short list: done, waiting on me, and deadlines."
+    },
+    {
+      "label": "Variation: call around for me",
+      "text": "Please call up to three [type of business, for example shoe repair shops or tailors] near [your town] and ask: are you open between December 24 and January 2, can you [the job, for example fix a broken winter boot zipper] before [date], and roughly how much will it cost? Say you're calling for me, an assistant, and keep each call short and polite. Then give me a simple comparison and book nothing until I choose."
+    },
+    {
+      "label": "Variation: the holiday reminder plan",
+      "text": "Look at my calendar for December 20 to January 3. Add reminders for: [task, for example take the turkey out of the freezer], [task, for example drop gifts at Grandma's], [task, for example return the library books]. Pick sensible times based on what's already on my calendar, show me the plan first, and only add them after I say yes."
+    },
+    {
+      "label": "Variation for a small business: the holiday hours check-in",
+      "text": "I run [type of business] in [town]. Our holiday hours are [your real hours, including closed days]. Draft a short, friendly email to our regular customers with these hours and one reason to visit, plus a matching two-line post for social media. Then make a checklist of places I need to update the hours, like my website and online maps listing. Show me everything as drafts. Don't send or post anything."
+    }
+  ],
+  "tips": [
+    "It's free for personal accounts if you're 18 or older. Work and school accounts can't use it yet.",
+    "Phone calls work in English only and not in Quebec. Elsewhere, you can still ask it to look things up and draft messages.",
+    "Read every draft before you approve it. You're still the one sending it.",
+    "Use first names only for family in your prompts, and leave out passwords or card numbers."
+  ],
+  "tags": ["gemini", "agent", "holiday", "canada", "business"]
+}

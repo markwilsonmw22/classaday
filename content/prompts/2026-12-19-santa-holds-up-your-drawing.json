@@ -1,0 +1,40 @@
+{
+  "slug": "santa-holds-up-your-drawing",
+  "title": "Santa holds up your drawing: your child's picture, admired in the North Pole workshop",
+  "published": "2026-12-19T18:43:00Z",
+  "kind": "video",
+  "tools": ["Gemini", "ChatGPT", "Kling", "Veo"],
+  "summary": "Photograph a drawing your child made, then make a short, cosy clip of Santa in his workshop holding it up with a proud smile.",
+  "why": "An AI trend tracker listed \"Santa Holding Kids Drawing\" among the new TikTok AI templates added the week of December 16, 2026: a cosy North Pole workshop scene where Santa holds up a child's drawing. We didn't find view counts for it yet. Our other Santa pack is a crane gag; this one is about the drawing.",
+  "steps": [
+    "Lay the drawing flat in daylight and take a straight-on photo. Crop out the table so only the paper shows.",
+    "In Gemini or ChatGPT, upload the drawing photo and use the main prompt to make a still of Santa holding it. Check that the drawing still looks like your child's, lines and colours and all.",
+    "Upload that still to Kling or Veo with the video prompt to make a 5 to 8 second clip.",
+    "Show your child the clip, or film their reaction to it. Say in the caption that the clip was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the workshop still",
+      "text": "Make a warm, realistic photo of a jolly, white-bearded Santa in a red suit, sitting at a wooden workbench in a cosy toy workshop. He holds up the drawing from my photo with both hands, facing the camera, and smiles proudly at it. Keep the drawing exactly as it is: same lines, same colours, same paper, slightly crinkled. Behind him: shelves of wooden toys, soft fairy lights, a window with falling snow. Warm golden light, shallow depth of field, vertical 9:16. No text or logos."
+    },
+    {
+      "label": "Video prompt: the proud moment",
+      "text": "Slow push-in on Santa at his workbench. He looks at the drawing, his eyes go wide, and he gives a big, happy laugh. He turns the drawing toward the camera, taps it gently, and nods as if to say \"well done\". Then he pins it to the wall above his bench, next to other drawings. Soft snow outside the window, gentle flicker of fairy lights. The drawing stays exactly the same in every frame. 8 seconds, no text."
+    },
+    {
+      "label": "Variation: a thank-you letter in the same scene",
+      "text": "Write a short thank-you note from Santa to [child's first name only] about their drawing of [what they drew]. Mention two real details from the drawing: [detail 1] and [detail 2]. Three or four short sentences, warm and playful, easy for a young child to read. No promises about presents."
+    },
+    {
+      "label": "Variation for a small business: the colouring contest wall",
+      "text": "Make a warm, realistic photo of a jolly, white-bearded Santa in a red suit standing in front of a wooden wall covered in children's drawings, pinned up with clothespins and fairy lights. He points proudly at the wall and smiles. Leave a clear space at the top for my own text. Cosy, bright, vertical 9:16. No children in the picture, no text or logos."
+    }
+  ],
+  "tips": [
+    "Use only the drawing, not a photo of your child. If you film their reaction, keep it for family, or share it only if you're comfortable with that.",
+    "If the AI redraws the picture too neatly, say \"keep every wobbly line and colour exactly as in my photo\" and try again.",
+    "Small business: run a real colouring contest in your shop, ask parents before you post any drawing, and use first names only.",
+    "Keep the clip short. The look on Santa's face is the whole story."
+  ],
+  "tags": ["christmas", "santa", "kids", "image-to-video", "business"]
+}
