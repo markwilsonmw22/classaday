@@ -1,0 +1,40 @@
+{
+  "slug": "six-photos-one-cast-reference-video",
+  "title": "Six photos, one cast: tag your people, pet and place with @ and they stay themselves",
+  "published": "2026-12-20T06:55:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Higgsfield"],
+  "summary": "Upload up to six photos (you, your pet, a sweater, your kitchen), call each one with @ in the prompt, and get a clip where they all look right.",
+  "why": "On December 17, 2026, Higgsfield added a Reference mode to Kling 4.5 Preview. Its changelog says up to six images can guide one video, each named in the prompt with @, for clips of 3 to 45 seconds. remio covered it on December 18. We didn't find view counts yet. Our 45-second holiday film pack starts from words only; this one starts from your own photos.",
+  "steps": [
+    "Pick up to six clear photos: one per person or pet, plus any prop or place you want in the clip. Plain backgrounds work best.",
+    "In Higgsfield, go to Video, then Kling 4.5 Preview, then Reference, and upload them.",
+    "Write your prompt and call each photo by its @ name where it appears in the action.",
+    "Make a 480p draft first. If someone looks off, swap in a better photo and try again before the 1080p version."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: Christmas morning, the whole crew",
+      "text": "A 15-second video. @image1 is me, @image2 is my dog, @image3 is my living room, @image4 is a red knit sweater. Christmas morning in @image3, soft snow outside the window and the tree lit. @image1 comes down the stairs wearing @image4, still half asleep, holding a mug. @image2 is already sitting by the tree, tail wagging, with a torn piece of wrapping paper in its mouth. @image1 stops, laughs and kneels down, and @image2 runs into their arms. Warm morning light, handheld camera, natural sounds of paper rustling and a happy bark. Vertical 9:16, no text."
+    },
+    {
+      "label": "Variation: the family gift swap",
+      "text": "A 20-second video. @image1 and @image2 are two people in my family, who agreed to this. @image3 is our kitchen table. @image4 is a small wrapped box with a gold bow. They sit across from each other at @image3, each sliding a gift over. @image1 opens @image4 slowly, and it's a pair of very ugly holiday socks. A beat of silence. Then @image2 pulls out a matching pair from a pocket and they both burst out laughing. Cosy evening light, close-ups on faces, then a wide shot. Natural sound. Vertical 9:16, no text."
+    },
+    {
+      "label": "Variation: you and your pet in a winter scene you've never been to",
+      "text": "A 12-second video. @image1 is me, @image2 is my cat, @image3 is a snowy cabin in the woods. @image1 walks up to the door of @image3 with @image2 riding on their shoulder, both bundled up. Snow falls in big soft flakes. @image1 opens the door and warm light spills out; @image2 jumps down and trots inside first. Calm, slow camera that follows from behind. Soft wind and crunching snow. Vertical 9:16, no text."
+    },
+    {
+      "label": "Variation for a small business: your product, your shop, your hands",
+      "text": "A 15-second video. @image1 is my product, @image2 is my shop counter, @image3 is a gift bag in our colours. Close-up of hands placing @image1 on @image2, tucking it into @image3 with tissue paper and tying the handles with ribbon. The camera pulls back to show the shop with string lights and snow outside the window. Warm, bright, clean lighting. Soft holiday music. Vertical 9:16. Leave space at the top for \"[YOUR MESSAGE]\" to be added later, no logos, no other text."
+    }
+  ],
+  "tips": [
+    "Use the @ name every time a person, pet or object shows up in the action, not just once at the top.",
+    "Six is the limit. A short clip with three or four references usually looks cleaner than one that uses all six.",
+    "Only upload photos of people who agreed, and never use a photo of a celebrity or anyone you don't know.",
+    "Use your own product photo in the shop version, so what people see is what they'll get."
+  ],
+  "tags": ["video", "kling", "christmas", "pets", "business"]
+}

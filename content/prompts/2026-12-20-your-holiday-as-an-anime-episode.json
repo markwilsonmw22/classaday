@@ -1,0 +1,40 @@
+{
+  "slug": "your-holiday-as-an-anime-episode",
+  "title": "Your holiday as an anime episode: one short script, scenes with sound",
+  "published": "2026-12-20T06:50:00Z",
+  "kind": "video",
+  "tools": ["Higgsfield", "ChatGPT", "Claude"],
+  "summary": "Write a tiny holiday script, turn your family, pet or shop into anime characters, and make scenes up to 45 seconds long, with sound.",
+  "why": "On December 19, 2026, Higgsfield launched Anime Studio. Its changelog and blog say it turns a script or idea into anime scenes of 3 to 45 seconds with sound, with 30+ art styles, saved character looks you call back with @, and English or Japanese voices. It's a day old, so we didn't find view counts yet. It's on paid Higgsfield plans only.",
+  "steps": [
+    "Write a short script with two or three scenes, or paste the script helper below into ChatGPT or Claude and fill in your idea.",
+    "In Anime Studio, upload the script and use \"Extract assets\" to pull out the characters, places and props.",
+    "Make each character once in Anime Cast and save the look, so they stay the same in every scene.",
+    "Generate each scene at 480p first. When the timing works, make the one you'll post at 1080p."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the first snow of the holidays",
+      "text": "A 20-second anime scene with sound. Characters: a teenage girl in a long red scarf and a puffy navy coat, and her small white dog with a green knit sweater. Setting: a quiet residential street at dusk, houses strung with warm yellow lights, the first snow of the year starting to fall. Action: she steps out the front door with a hot drink, stops, and looks up as the first flakes land on her nose. The dog bounces around her feet trying to catch the snow. She laughs, sets the cup on the step and holds out her hands. Close-up on a snowflake melting on her glove, then a wide shot of the whole street glowing. Soft, hand-drawn look with clean lines, gentle pastel colours, a slow and calm tempo. Light piano and the sound of snow crunching. Vertical 9:16, no text."
+    },
+    {
+      "label": "Script helper (paste into ChatGPT or Claude)",
+      "text": "Help me write a short anime script for an AI video tool. My idea: [ONE SENTENCE IDEA]. Characters: [WHO, WITH WHAT THEY LOOK LIKE AND WEAR]. Write two or three scenes, each 10 to 20 seconds long. For each scene, give the place, the time of day, what the characters do in plain actions I can see, and at most one short line of dialogue. Add the mood, the pace and the sounds. Keep it warm and family friendly. Don't copy any existing show, character or studio."
+    },
+    {
+      "label": "Variation: your pet saves Christmas Eve",
+      "text": "A 30-second anime scene in an action style with bold lines and dramatic speed lines. Character: a chubby orange cat with a big fluffy tail and a tiny red cape. Setting: a cosy living room on Christmas Eve, the tree lit, one gift box about to fall off a high shelf. Action: the cat's eyes go wide, a dramatic close-up, then it leaps across the couch in slow motion, cape flowing, and catches the box just before it hits the floor. It lands, looks at the camera, and gives one proud blink. Fast tempo with a big slow-motion moment in the middle, bright warm colours, a heroic little music sting and a soft thud at the end. Vertical 9:16, no text."
+    },
+    {
+      "label": "Variation for a small business: the last order before Christmas",
+      "text": "A 25-second anime scene in a calm, slice-of-life style. Character: a shop owner in a dark green apron and round glasses. Setting: a small, cosy shop late on December 23, snow falling outside the big front window, string lights glowing. Action: the owner ties a bow on the last wrapped order, places it carefully on the counter, then turns the sign on the door to \"Closed\". They look back at the quiet, tidy shop and smile. The last shot holds on the snowy window, with space for \"[YOUR HOLIDAY MESSAGE]\" to be added later. Warm golden light, soft colours, slow tempo, gentle music and the bell on the door. Vertical 9:16, no logos, no text."
+    }
+  ],
+  "tips": [
+    "Save each character's look once and call it back with @. That keeps faces and outfits the same from scene to scene.",
+    "Match the tempo to the story: slow for cosy moments, rapid for a funny chase.",
+    "Describe the look you want in words (clean lines, pastel colours, bold speed lines) instead of naming a show or a studio.",
+    "If you base a character on a real friend or family member, ask them first, and keep kids' videos private."
+  ],
+  "tags": ["anime", "video", "christmas", "storytelling", "business"]
+}
