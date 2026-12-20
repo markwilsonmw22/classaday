@@ -1,0 +1,40 @@
+{
+  "slug": "world-juniors-fan-portrait",
+  "title": "World Juniors fan portrait: you in your country's colours, ready for puck drop",
+  "published": "2026-12-20T00:36:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT"],
+  "summary": "Make a cheering fan portrait of you, your family or your pet in your team's colours before the World Junior hockey tournament starts on December 26.",
+  "why": "On December 11, 2026, Google's blog named sports tributes one of 14 of the most popular Nano Banana trends of 2026, including fans shown in national jerseys. The World Junior hockey championship runs December 26, 2026 to January 5, 2027 in Edmonton and Red Deer, Alberta, with Canada's first game on Boxing Day.",
+  "steps": [
+    "Pick a clear, well-lit photo of yourself, your family or your pet, facing the camera.",
+    "Paste the main prompt and swap in your country's colours. Plain colours and simple stripes work best.",
+    "If a logo, crest or real name sneaks onto the sweater, ask: 'Remove every logo and crest, keep the plain colours.'",
+    "Post it before puck drop on December 26, or use it as your profile picture for the tournament."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: you in the stands",
+      "text": "Use my photo. Show me as an excited hockey fan in a packed arena, mid-cheer with both arms up. I'm wearing a [COLOUR 1] and [COLOUR 2] hockey sweater with simple stripes on the sleeves and a plain [SYMBOL, e.g. maple leaf] on the chest. No crest, no logos, no letters. Bright arena lights, a blurred crowd waving scarves in the same colours behind me, and a little ice and glass visible at the bottom. Keep my face, hair and expression just like the photo. Sharp, colourful sports-photo style. Portrait 4:5."
+    },
+    {
+      "label": "Variation: the whole family on the couch",
+      "text": "Use this family photo. Show everyone on a living room couch watching a hockey game on a TV that we see from behind, so the screen is just bright light. Everyone wears a [COLOUR 1] and [COLOUR 2] hockey sweater with plain stripes and no logos or crests. One person jumps up with arms raised, one hides behind a pillow, one holds a big bowl of popcorn. Winter evening, warm lamp light, snow outside the window. Keep every face recognizable. Landscape 3:2. No real players, no team names, no brand names."
+    },
+    {
+      "label": "Variation: your pet, ready for the game",
+      "text": "Use my pet's photo. Show my [PET TYPE] sitting proudly on a couch cushion wearing a tiny knitted [COLOUR 1] and [COLOUR 2] hockey sweater with plain stripes and no logo. A small toy puck and a mini hockey stick lie in front of it. Cosy living room, soft window light, a little scarf in the same colours on the armrest. Keep my pet's face, markings and fur colour exactly. Square 1:1."
+    },
+    {
+      "label": "Variation for a small business: game-day special",
+      "text": "Make a bright game-day poster for [BUSINESS TYPE, e.g. a family pizza shop]. Show [A REAL PRODUCT, e.g. a large pizza] on a counter next to a hockey stick, a puck and a scarf in [COLOUR 1] and [COLOUR 2]. Leave clear space at the top for the headline \"Game night is on\". Leave a blank band at the bottom for my own offer text. No team names, crests, logos or real players. Portrait 4:5."
+    }
+  ],
+  "tips": [
+    "Team names, crests and real players' names are trademarks or real people. Stick to plain colours and simple symbols.",
+    "If the sweater comes out blank and boring, ask for 'thicker stripes on the sleeves and the hem'.",
+    "Only post an offer you'll really run, with the real dates and price.",
+    "Cheering for two teams in one house? Ask for a split sweater, one colour on each side."
+  ],
+  "tags": ["hockey", "world-juniors", "canada", "sports", "business"]
+}

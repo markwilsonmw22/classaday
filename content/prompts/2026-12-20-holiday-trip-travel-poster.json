@@ -1,0 +1,40 @@
+{
+  "slug": "holiday-trip-travel-poster",
+  "title": "Your holiday trip as a travel poster: bold headline, big sky, you in the scene",
+  "published": "2026-12-20T00:36:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT"],
+  "summary": "Turn the place you're heading for the holidays, or your own hometown, into an illustrated travel poster with a bold headline.",
+  "why": "On December 11, 2026, Google's blog named travel posters one of 14 of the most popular Nano Banana trends of 2026, with destinations shown as illustrated posters, panoramas and scrapbook collages under bold headlines. It fits the week when many people travel home for the holidays.",
+  "steps": [
+    "Pick the place: where you're going for the holidays, the town you grew up in, or the spot you're staying put in.",
+    "Paste the main prompt, swap in the place name and two or three things it's known for. Add your photo if you want to be in it.",
+    "Check the headline spelling. If a letter is off, ask: 'Spell the headline exactly [PLACE], nothing else changes.'",
+    "Post it as a 'see you soon' story, a travel-day update or a printable for the fridge."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the classic illustrated poster",
+      "text": "Make a vintage-style travel poster for \"[PLACE NAME]\". Flat, screen-printed look with five or six bold colours and clean shapes. Show [2 or 3 things the place is known for, e.g. a snowy harbour, a lighthouse, a frozen lake with skaters]. A big, wide winter sky fills the top third. At the top, the headline \"[PLACE NAME]\" in tall, chunky capital letters. At the bottom, a small line: \"Home for the holidays\". Portrait 2:3. Spell every word exactly. No logos or brand names."
+    },
+    {
+      "label": "Variation: you in the poster",
+      "text": "Use my photo. Make a vintage-style illustrated travel poster for \"[PLACE NAME]\" with me as the person in the scene, seen from slightly behind and to the side, looking out at [the view, e.g. snowy mountains at sunset]. Keep my hair, face shape and coat colour recognizable, drawn in the same flat poster style as everything else. Bold headline \"[PLACE NAME]\" across the top. Warm orange and deep blue palette. Portrait 2:3. Spell the headline exactly."
+    },
+    {
+      "label": "Variation: three stops, one panorama",
+      "text": "Make a wide panorama travel poster that shows my holiday trip in three scenes flowing left to right: [STOP 1, e.g. a busy airport at dawn], [STOP 2, e.g. a long highway through snowy fields], [STOP 3, e.g. a small town with lit-up houses]. A thin road or rail line ties the scenes together. Flat, retro poster style with soft grain. Headline across the top: \"[TRIP NAME, e.g. The Long Way Home]\". Landscape 3:1. Spell every word exactly. No logos."
+    },
+    {
+      "label": "Variation for a small business: come visit us",
+      "text": "Make a vintage-style illustrated travel poster that makes [BUSINESS TYPE, e.g. our small bakery on a snowy main street] look like a destination worth the trip. Show the shopfront with warm light in the windows, a few people walking up with scarves on, and [1 or 2 things we really sell, e.g. a tray of cinnamon buns] in the foreground. Headline: \"[TOWN NAME]\". Small line at the bottom: \"Open over the holidays\". Portrait 2:3. Spell every word exactly. No other logos or brand names."
+    }
+  ],
+  "tips": [
+    "Name real things the place has, like a harbour, a ski hill or a long bridge, so it feels like that place and not a stock village.",
+    "Keep the headline short. One or two words comes out cleaner than a full sentence.",
+    "Ask for 'five or six colours only' if the poster looks too busy.",
+    "For a business, only show hours and products that are true for this season."
+  ],
+  "tags": ["travel", "poster", "gemini", "holiday", "business"]
+}
