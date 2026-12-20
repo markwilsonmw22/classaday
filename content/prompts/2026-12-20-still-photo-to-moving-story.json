@@ -1,0 +1,40 @@
+{
+  "slug": "still-photo-to-moving-story",
+  "title": "Still photo, moving Story: snow falls, lights twinkle and your holiday picture comes alive",
+  "published": "2026-12-20T12:37:00Z",
+  "kind": "video",
+  "tools": ["Instagram", "Muse", "Kling", "Veo"],
+  "summary": "Turn one holiday photo into a short moving Story clip: gentle snow, twinkling lights, a slow camera push. Prompts for you, your pet and your shop.",
+  "why": "Digital Trends (December 16, 2026), Canaltech (December 17) and Android Headlines (December 18) report that Instagram's Restyle can now turn a still photo into a styled, moving Story clip. It arrived alongside Meta's new Muse Video 2 and Muse Image 2 models. Our earlier Muse packs were about planning longer clips; this one is about bringing a single photo to life.",
+  "steps": [
+    "Pick one photo with a clear subject and a little space around it: a tree, a snowy window, a family moment or your pet.",
+    "In Instagram, add the photo to your Story and look for Restyle in the editing tools. If you don't see the motion option yet, use the same prompt in any photo-to-video tool, such as Muse, Kling or Veo.",
+    "Paste one of the prompts below and swap in your details. Ask for small, gentle movement so faces stay natural.",
+    "Watch it once before you post. If anything looks strange, try again with less movement or a shorter clip."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: a quiet holiday moment",
+      "text": "Bring this photo to life as a short, calm clip. Keep everyone exactly as they are in the photo, with natural faces and only small movements: a slow blink, a soft smile, a little head turn. Add light snow falling outside the window and gentle twinkling on the string lights. The camera pushes in very slowly. Warm, cosy evening light. No new people, no text, no logos. Vertical 9:16, about 5 seconds."
+    },
+    {
+      "label": "Variation: your pet by the tree",
+      "text": "Animate this photo of my [PET TYPE]. Keep its face, markings and fur exactly the same. It slowly tilts its head, its ears twitch once and its tail gives a small wag. The tree lights behind it twinkle softly, and one ornament sways a little. The camera stays still. Soft, warm living room light. Vertical 9:16, about 5 seconds."
+    },
+    {
+      "label": "Variation: old-movie mood",
+      "text": "Turn this photo into a short clip that feels like an old holiday film. Keep every face exactly as in the photo. Add soft film grain, a slight warm glow and gentle flicker. Snow drifts down slowly and breath shows faintly in the cold air. The camera drifts slowly to the side. No text, no logos, no new people. Vertical 9:16, about 6 seconds."
+    },
+    {
+      "label": "Variation for a small business: your window, alive",
+      "text": "Animate this photo of my [BUSINESS TYPE, e.g. bakery] window or counter. Keep every product exactly as it is, with the same colours and shapes. Add steam rising gently from [A REAL PRODUCT, e.g. a cup of hot chocolate], light snow falling outside the glass and a soft twinkle on the decorations. The camera pushes in slowly toward the products. Leave clear space at the top for my own text. No logos, no prices, no people added. Vertical 9:16, about 5 seconds."
+    }
+  ],
+  "tips": [
+    "Small movements look real. Big ones, like walking or dancing, are where faces and hands start to warp.",
+    "Only use photos of people who are happy to be animated, and never someone else's photo.",
+    "Add your own words with Instagram's text tool after, so spelling and prices stay exactly right.",
+    "If the colours shift, add 'keep the original colours and lighting' to the prompt."
+  ],
+  "tags": ["instagram", "image-to-video", "stories", "christmas", "business"]
+}
