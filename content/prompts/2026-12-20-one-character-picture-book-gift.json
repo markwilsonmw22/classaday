@@ -1,0 +1,40 @@
+{
+  "slug": "one-character-picture-book-gift",
+  "title": "One character, six pages: a little picture book starring your pet or your family",
+  "published": "2026-12-20T18:37:00Z",
+  "kind": "image",
+  "tools": ["Gemini"],
+  "summary": "Turn your pet, your kid's drawing or your family into the star of a short picture book. Make page one, then keep the same character on every page after it.",
+  "why": "Google released Nano Banana 3 in the Gemini app on December 8, 2026. Tom's Guide (December 9) lists an illustrated children's book as one of the first things to try, because Google says the model keeps a character looking the same across several images. Our earlier Nano Banana 3 pack was about changing one object in a photo; this one is about telling a story over several pages.",
+  "steps": [
+    "Pick your star: a clear photo of your pet, a drawing your child made, or a family photo (only with everyone's okay). Add it to Gemini with the first prompt below.",
+    "Make page one and check it closely. If the character looks right, say \"keep this character exactly the same\" before every new page.",
+    "Ask for pages two to six one at a time with the story prompt. Fix any page that drifts before you move on.",
+    "Put the pages in order in a free layout tool or a slideshow, add a cover, and print it or share it as a swipe carousel."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: page one",
+      "text": "Use the [pet, person or drawing] in this photo as the main character of a children's picture book. Draw them in a soft, hand-painted style with warm colours, gentle outlines and a cosy winter feel. Keep their real markings, colours and shape so they are easy to recognize. Page one: [scene, for example: our dog wakes up on a snowy morning and sees a mysterious box by the door]. Leave a clear space at the bottom for one or two lines of text. Square page."
+    },
+    {
+      "label": "Story prompt: the next pages",
+      "text": "Keep the same character, the same art style and the same colours as page one. Do not change their face, size or markings. Page [number]: [what happens, for example: she pushes the box across the kitchen floor with her nose]. Put the text \"[your line of story]\" in the space at the bottom in a simple, rounded font that's easy for kids to read."
+    },
+    {
+      "label": "Variation: plan the story first",
+      "text": "Help me plan a six-page picture book for a [age]-year-old. The star is [name], our [type of pet or person], who loves [two things they love]. The story happens over the winter holidays in [your town or region]. Give me a title and, for each page, one short scene to draw and one or two lines of text. Keep the sentences short and the ending warm."
+    },
+    {
+      "label": "Variation for a small business: a mascot story",
+      "text": "Use the [shop pet or mascot] in this photo as the hero of a short six-page picture book about our [type of business]. Same hand-painted style on every page. The story: the mascot helps get the shop ready for the holidays, from opening the door in the morning to the last customer of the day. Keep the mascot looking exactly the same on every page and leave space for a short line of text on each one."
+    }
+  ],
+  "tips": [
+    "Make one page at a time and say \"same character, same style\" every time. Long asks for all six pages at once drift more.",
+    "Use one clear, well-lit photo. Cluttered photos or several animals in one shot can mix up the character.",
+    "If you add text in the image, read every word before you print. Retype any line that comes out wrong.",
+    "Only use photos of people who said yes. Features and limits depend on your plan, and Google says the new image tools are for people 18 and up."
+  ],
+  "tags": ["gemini", "picture-book", "pets", "gift-ideas", "business"]
+}
