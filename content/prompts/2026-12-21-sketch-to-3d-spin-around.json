@@ -1,0 +1,40 @@
+{
+  "slug": "sketch-to-3d-spin-around",
+  "title": "Sketch to 3D: one drawing or photo becomes a model you can spin all the way around",
+  "published": "2026-12-21T00:37:00Z",
+  "kind": "video",
+  "tools": ["Runway"],
+  "summary": "Turn a child's drawing, a homemade ornament or one product photo into a 3D model, then film it from any angle with the shape staying the same.",
+  "why": "In mid-December 2026, Runway added a 3D modelling mode to Runway Agent that builds a model from one photo, sketch or prompt and then renders stills and video from any camera angle using that same model. Runway's December release notes list it on December 15, and AlphaSignal covered it on December 16, noting it's weaker on busy scenes and fine text.",
+  "steps": [
+    "Take one clear photo of the drawing or object on a plain background, in good light.",
+    "Open Runway Agent, upload the photo and paste the main prompt. Ask for a 3D model first, then the video.",
+    "Once the model looks right, ask for new angles or moves. Every shot uses the same model, so the shape stays put.",
+    "Download the clip for a reel or a gift card. Keep the original drawing next to it for a before-and-after."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the drawing comes off the page",
+      "text": "Build a 3D model from this drawing. Keep the exact shapes, colours and wobbly lines of the original, as if it were sculpted from soft clay by hand. Don't add details that aren't in the drawing. Then make an 8-second video: the model sits on a wooden kitchen table in warm morning light, and the camera slowly circles all the way around it once. Soft shadows, shallow depth of field."
+    },
+    {
+      "label": "Variation: ornament on the tree",
+      "text": "Make a 3D model of this homemade ornament from my photo. Keep its real size, colours and any uneven edges. Then show it hanging on a lit Christmas tree branch. Start close on the front, then turn slowly to show the back and sides, with tree lights twinkling softly out of focus behind it. 6 seconds, gentle and cosy."
+    },
+    {
+      "label": "Variation: three shots, one model",
+      "text": "Using the 3D model you just made, render three stills: one from the front at eye level, one from straight above, and one low from the side looking up so it looks big and heroic. Same model, same lighting, plain light-grey background. Then make a 5-second clip that moves smoothly between those three angles."
+    },
+    {
+      "label": "Variation for a small business: product turntable",
+      "text": "Build a 3D model of [PRODUCT, e.g. our handmade ceramic mug] from this one photo. Keep the true shape, colour and glaze. Then make a 6-second turntable video: the product spins slowly once on a plain off-white surface with soft studio light from the left. Then render a still from a low three-quarter angle for our shop page. Don't change, add or invent any text or labels on the product."
+    }
+  ],
+  "tips": [
+    "One object, plain background. Busy scenes come out messier.",
+    "Fine text and labels can come out wrong. Check any writing, and fix labels in a photo editor if needed.",
+    "For a product, only show it as it really is. Don't let the model add features it doesn't have.",
+    "Ask for the model first and check it from a few angles before you spend credits on video."
+  ],
+  "tags": ["3d", "runway", "drawing", "image-to-video", "business"]
+}

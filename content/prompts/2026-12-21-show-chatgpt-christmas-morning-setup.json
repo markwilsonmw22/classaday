@@ -1,0 +1,40 @@
+{
+  "slug": "show-chatgpt-christmas-morning-setup",
+  "title": "Show it, don't type it: ChatGPT watches through your camera while you set up the new gift",
+  "published": "2026-12-21T00:37:00Z",
+  "kind": "voice",
+  "tools": ["ChatGPT"],
+  "summary": "Use ChatGPT Voice's new live camera and screen sharing to get talked through a new gadget, toy or app on Christmas morning, step by step.",
+  "why": "On December 18, 2026, OpenAI released GPT-Live-1.2 for ChatGPT Voice. Plus, Pro, Business and Enterprise users can now turn on live video or share their screen in the iPhone and Android apps, and tech sites including The Decoder covered it the same day. It lands just before the week when many people unbox gadgets, toys and flat-pack gifts.",
+  "steps": [
+    "Update the ChatGPT app on your phone and start a voice chat. The camera stays off until you tap the video icon.",
+    "Say the main prompt out loud, then point the camera at the box, the parts or the device.",
+    "Go one step at a time. Say 'done' or 'next' when you finish a step, and hold the camera still for a second so it can see.",
+    "For a new app or phone setting, open the + menu and choose Share screen instead of the camera."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: talk me through the setup",
+      "text": "I'm about to set up [THE GIFT, e.g. a new smart speaker / a kids' building set / a coffee maker]. I'll show you the box and the parts with my camera. First, tell me what's in front of me and whether anything looks missing. Then give me one step at a time, in short sentences. Wait for me to say 'done' before the next step. If you can't see something clearly, ask me to move closer instead of guessing."
+    },
+    {
+      "label": "Variation: the new phone or app, by screen share",
+      "text": "I'm sharing my screen. I just got [DEVICE OR APP, e.g. a new phone / a photo printing app] and want to set it up for [WHO, e.g. my dad, who likes big text and few notifications]. Tell me which setting to tap next, one at a time. Say the name of the button exactly as it shows on screen. Stop and ask before anything that buys something, signs me up or shares my contacts."
+    },
+    {
+      "label": "Variation: helper for the kids' toy build",
+      "text": "My kids and I are building [TOY, e.g. a marble run] together. Look at the instruction page and the pieces with my camera. Read each step out in a fun, simple way a seven-year-old can follow, and give them a small job each time, like 'find the two long blue pieces'. Cheer when they finish a step. Keep each turn under 20 seconds."
+    },
+    {
+      "label": "Variation for a small business: show a customer how it works",
+      "text": "I sell [PRODUCT, e.g. handmade candle warmers]. I'm going to film myself setting one up while you watch. After each step, write one short, clear line I can use in a 'how to set it up' card or reel for customers. Use plain words and keep it under 12 words per line. At the end, list the steps in order, and flag any step where my hands hid what I was doing."
+    }
+  ],
+  "tips": [
+    "Good light and a steady phone help a lot. It can miss fast movements and misread small print.",
+    "Check each step yourself. It can wrongly say you finished a step you skipped.",
+    "Don't use it for wiring, medicine labels or money forms. Follow the printed instructions for anything risky.",
+    "Live video is for Plus and paid plans in the phone apps only. Free and Go get the voice upgrade without the camera."
+  ],
+  "tags": ["chatgpt", "voice", "christmas", "how-to", "business"]
+}
