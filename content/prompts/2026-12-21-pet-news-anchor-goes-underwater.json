@@ -1,0 +1,40 @@
+{
+  "slug": "pet-news-anchor-goes-underwater",
+  "title": "Back to you in the studio: your dog reads the news, then reports live from under the sea",
+  "published": "2026-12-21T18:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "Your dog barks the headlines at a news desk, then cuts to a live report from a coral reef in a little dive mask. Two clips, one silly story.",
+  "why": "A TikTok of a dog news anchor who barks the headlines and then reports from underwater in scuba gear was posted on December 11, 2026. A trend roundup from the template site Starrd counted about 2.4 million plays by December 18 and added it as a template. Our October pet news anchor pack stayed at the desk; the new twist is the cut to an underwater live shot.",
+  "steps": [
+    "Take a clear, bright photo of your dog looking at the camera. Ears and markings should be easy to see.",
+    "Make the studio shot first, using your photo as the reference, then animate it.",
+    "Make the underwater shot from the same photo so your dog looks the same in both.",
+    "Cut the two clips together with a quick swoosh, and add your own headline text in your editor."
+  ],
+  "prompts": [
+    {
+      "label": "Clip 1: the studio",
+      "text": "Use my attached photo of my dog as the reference and keep the dog exactly the same: breed, colouring, markings and ear shape. The dog sits upright behind a glossy red TV news desk in a tiny black suit, white shirt and red tie. Bright studio lights, a blue screen of city lights behind, an empty banner along the bottom. The dog looks straight at the camera and barks in short, serious bursts, as if reading the top story, then turns its head as if to say \"over to our reporter.\" Slow push in. Vertical 9:16, 6 seconds, no text on screen."
+    },
+    {
+      "label": "Clip 2: live from the reef",
+      "text": "Use my attached photo of my dog as the reference and keep the dog exactly the same. The same dog floats underwater in a small black wetsuit and a clear dive mask, holding a tiny microphone in one paw. Bubbles drift up past its face. Behind it: a bright coral reef, a slow sea turtle gliding by and a calm shark far in the background. The dog barks a short report to the camera with total confidence, then a fish swims right past its nose and it does a double take. Clear blue light, gentle sway, vertical 9:16, 6 seconds, no text on screen."
+    },
+    {
+      "label": "Variation: live from the snowbank",
+      "text": "Use my attached photo of my dog as the reference and keep the dog exactly the same. The dog stands in a deep snowbank on a quiet Canadian street during a storm, wearing a tiny red parka and a toque, holding a little microphone. Snow blows sideways and piles on its head. The dog barks a serious weather report to the camera, then a big clump of snow slides off a roof behind it. Overcast winter light, vertical 9:16, 6 seconds, no text on screen."
+    },
+    {
+      "label": "Variation for a small business: the shop's weekly update",
+      "text": "Use my attached photo of our shop dog as the reference and keep the dog exactly the same. The dog sits behind a small news desk set up inside a cosy [TYPE OF SHOP], with shelves of our products softly blurred behind. It wears a tiny blazer and barks three short bursts at the camera, nodding after each, as if reading this week's news. Then it picks up a paper with its mouth and drops it on the desk. Warm light, vertical 9:16, 6 seconds, no text on screen. I will add my real updates as captions."
+    }
+  ],
+  "tips": [
+    "Put the headlines and the ticker in your editor. AI video often scrambles words.",
+    "If the dog looks different in clip 2, make a still image of it underwater first, then animate that image.",
+    "Keep it clearly silly. Don't make it look like real news about a real event.",
+    "A shop dog news desk is an easy weekly post for pet stores, groomers and cafés."
+  ],
+  "tags": ["pets", "video", "image-to-video", "funny", "business"]
+}

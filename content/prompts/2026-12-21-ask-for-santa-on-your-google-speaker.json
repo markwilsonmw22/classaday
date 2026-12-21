@@ -1,0 +1,40 @@
+{
+  "slug": "ask-for-santa-on-your-google-speaker",
+  "title": "\"Hey Google, can I talk to Santa?\": a jolly voice on your home speaker until Boxing Day",
+  "published": "2026-12-21T18:37:00Z",
+  "kind": "voice",
+  "tools": ["Gemini for Home", "Google Home"],
+  "summary": "Santa's voice is back on Google speakers and displays. Here are good questions for kids to ask, plus a Christmas Eve plan for the Santa Tracker.",
+  "why": "Google said in mid-December 2026 that Santa's voice is back in Gemini for Home on smart speakers and displays, in English, until December 26, with jokes and chats about reindeer and the North Pole. Its Santa Tracker returns on December 24, when kids can ask Gemini where Santa is. Our crackly North Pole call pack made your own recording; this one uses the free voice that's already on your speaker.",
+  "steps": [
+    "Check your speaker or display is set to English and updated. Google didn't list countries, so if Santa doesn't answer, it may not have reached your area yet.",
+    "Say the opening line below, then let your kids take turns with their own questions.",
+    "On December 24, ask where Santa is now, and check again before bed.",
+    "If you film the moment for family, ask everyone in the room first and keep kids' videos private."
+  ],
+  "prompts": [
+    {
+      "label": "Opening line",
+      "text": "Hey Google, can I talk to Santa?"
+    },
+    {
+      "label": "Questions kids love to ask",
+      "text": "Hey Google, ask Santa which reindeer is the fastest. / Hey Google, ask Santa what the elves eat for breakfast. / Hey Google, ask Santa to tell me a joke. / Hey Google, how many days until Christmas?"
+    },
+    {
+      "label": "Christmas Eve: track the sleigh",
+      "text": "Hey Google, where is Santa right now? / Hey Google, how long until Santa gets to Canada? / Hey Google, is it time for bed yet?"
+    },
+    {
+      "label": "After the chat: make a keepsake (paste into the Gemini app)",
+      "text": "My kids just chatted with Santa on our home speaker. Here's what they asked and what made them laugh: [WRITE IT HERE]. Turn it into a short, cheerful \"Letter from the North Pole\" to read at breakfast tomorrow. Keep it under 120 words, use their first names only, mention one thing each of them asked about, and end with a gentle reminder to be kind to each other over the holidays."
+    }
+  ],
+  "tips": [
+    "Say \"Hey Google\" before every question. Santa answers one at a time.",
+    "Little ones do better with one short question each. Write a few on sticky notes beforehand.",
+    "It's free and runs until December 26, so try it during a quiet moment, not in the middle of gift-opening chaos.",
+    "If Santa isn't on your speaker, our North Pole voice message pack shows how to make your own."
+  ],
+  "tags": ["christmas", "santa", "voice", "kids", "family"]
+}
