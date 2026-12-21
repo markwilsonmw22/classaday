@@ -1,0 +1,40 @@
+{
+  "slug": "timed-to-the-second-60-second-clip",
+  "title": "Timed to the second: a 60-second clip where you choose when every shot cuts",
+  "published": "2026-12-21T06:40:00Z",
+  "kind": "video",
+  "tools": ["PixVerse", "ChatGPT", "Gemini"],
+  "summary": "Write a time next to each shot, like [12.0s], and PixVerse V7 cuts right there. Great for a New Year countdown or a product reveal on the beat.",
+  "why": "PixVerse announced its V7 video model on December 14 and 15, 2026. Its blog says a beta mode makes up to 60 seconds of video with sound in one go, with up to 40 shots, and that you can place cuts, actions and sound by writing times like [0.5s] in the prompt, down to a tenth of a second. It's brand new, so we didn't find view counts yet. Our 45-second holiday film pack lets the model plan the shots; this one lets you set the exact second each one lands.",
+  "steps": [
+    "Pick your song or beat first and note the seconds where it hits (most music apps show the time as it plays).",
+    "Write one line per shot, each starting with its time in square brackets. Use the helper prompt below if you want ChatGPT or Gemini to lay it out for you.",
+    "Run it in PixVerse V7 and check that the cuts land where you wrote them. If one is late, move its time a little and try again.",
+    "Add your music when you post, or keep the sound the model made."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: New Year's Eve, ten seconds to midnight",
+      "text": "A 60-second vertical 9:16 video of a cosy New Year's Eve house party, warm string lights, snow outside the window. [0.0s] Wide shot: friends in sweaters laughing around a kitchen island covered in snacks. [8.0s] Close-up: hands clinking mugs of hot chocolate. [16.0s] A dog in a little scarf weaves between legs. [24.0s] Someone opens the balcony door and cold air puffs in. [32.0s] Everyone crowds near the window, looking at the clock on the wall. [40.0s] Slow push-in on the clock as the second hand ticks. [50.0s] Quick cut every second: a new close-up of a smiling face, a sparkler, a party hat, a raised mug. [59.0s] Fireworks burst over the snowy street outside and everyone cheers. Natural party sound, a soft beat that builds, no text on screen."
+    },
+    {
+      "label": "Timing helper (paste into ChatGPT or Gemini)",
+      "text": "Help me write a prompt for a 60-second AI video with exact cut times. My idea: [ONE SENTENCE IDEA]. The big moments in my music land at these seconds: [LIST OF TIMES]. Write one line per shot. Start each line with its time in square brackets, like [12.0s], then say what we see in plain words. Put a cut on every time I listed. Describe the people and setting at the top so they stay the same. End with: vertical 9:16, no text on screen."
+    },
+    {
+      "label": "Variation: your winter week in 60 seconds",
+      "text": "A 60-second vertical 9:16 video of one snowy week, one shot per beat. [0.0s] Morning light through frosty glass. [6.0s] Boots crunching on a fresh snowy sidewalk. [12.0s] A mitten scraping ice off a car window. [18.0s] Steam rising from a bowl of soup at a kitchen table. [24.0s] Kids pulling a sled up a hill. [30.0s] A hockey puck sliding across an outdoor rink at dusk. [36.0s] A wood stove door opening, orange glow. [42.0s] Snow falling past a street lamp at night. [50.0s] Faster cuts every two seconds: mugs, scarves, footprints, lit windows. [58.0s] Slow fade on a quiet snowy street. Soft, real sound under a gentle beat, no text."
+    },
+    {
+      "label": "Variation for a small business: product reveal on the beat",
+      "text": "A 60-second vertical 9:16 video for a small candle shop, clean output with no subtitles, music or voice-over so I can add my own. [0.0s] A plain brown cardboard box sits on a wooden table by a frosty window. [6.0s] Hands untie the twine. [12.0s] The lid lifts and soft light spills out. [18.0s] Close-up: a candle in an amber jar, label facing camera with room for \"[YOUR PRODUCT NAME]\". [26.0s] A match strikes and the wick catches. [34.0s] Slow orbit around the lit candle as snow falls outside. [44.0s] Three more jars appear one by one, a cut on each second. [52.0s] Wide shot of the cosy table, all candles lit. [58.0s] Hold still for the last two seconds, with room at the top for \"[YOUR MESSAGE]\". Warm, golden light. No logos."
+    }
+  ],
+  "tips": [
+    "Choose your music before you write. It's much easier to fit shots to beats than beats to shots.",
+    "Leave at least three seconds between most cuts. Save the fast one-second cuts for the big moment.",
+    "The 60-second mode is still a beta, so check what your PixVerse plan includes before a long render.",
+    "If friends or family are in it, ask them first, and keep kids' videos private."
+  ],
+  "tags": ["video", "pixverse", "new-year", "music", "business"]
+}
