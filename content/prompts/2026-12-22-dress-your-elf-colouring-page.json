@@ -1,0 +1,40 @@
+{
+  "slug": "dress-your-elf-colouring-page",
+  "title": "Dress your elf, then colour it in: a printable North Pole elf for the holiday break",
+  "published": "2026-12-22T00:37:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Design a North Pole elf with your kids, turn it into a printable colouring page, then dream up a toy and a story to go with it.",
+  "why": "On December 14, 2026, OpenAI announced three ChatGPT activities in the NORAD Holiday Workshop on NORADSanta.org: Dress Your Elf (which can become a printable colouring page), Toy Workshop and Story Creator. These prompts let a parent do the same thing in a regular chat, at home, during the school break.",
+  "steps": [
+    "Sit down with your kids and pick the elf's outfit, hair, colours and one special accessory together. Write the choices down.",
+    "A parent pastes the main prompt into ChatGPT or Gemini, with the kids' choices filled in. (ChatGPT is for ages 13 and up, so grown-ups do the typing.)",
+    "Ask for the colouring-page version, print it on plain paper and hand out the crayons.",
+    "Want more? Use the toy and story prompts to give your elf a job and a bedtime tale."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: dress your elf",
+      "text": "Help me and my kids design a cheerful North Pole elf. Here are our choices: outfit [OUTFIT], hair [HAIR], favourite colours [COLOURS], special accessory [ACCESSORY], and the elf's job in the workshop [JOB]. Make a friendly, full-body cartoon picture of this elf standing in a cosy workshop with shelves of half-finished toys. Bright, soft colours, rounded shapes, a big kind smile. Give the elf a fun first name that fits its job. No text in the picture."
+    },
+    {
+      "label": "Turn it into a colouring page",
+      "text": "Now turn that elf into a printable colouring page. Black outlines only on a pure white background, no shading and no grey. Use thick, clean lines and big open spaces that are easy for small hands to colour. Keep the workshop simple, with just a few toys behind the elf. Portrait layout that fits a letter-size sheet of paper."
+    },
+    {
+      "label": "Toy workshop: what does our elf make?",
+      "text": "Our elf, [ELF NAME], just built a brand-new toy. Here's what the kids imagined: [DESCRIBE THE TOY, e.g. a sled with wings that glows at night]. Show it as a real-looking toy on a wooden workbench, with warm workshop light and a little sawdust and ribbon around it. Then design the box it comes in: a simple, colourful package with a window so you can see the toy. Make up an original toy name and put it on the box."
+    },
+    {
+      "label": "Variation for a shop or daycare: elf of the week",
+      "text": "I run a small [TYPE OF BUSINESS, e.g. daycare, bookshop, café]. Design a friendly cartoon elf mascot who works here for the holidays: [WHAT THE ELF DOES, e.g. sorts picture books, stacks mugs]. Use our colours [COLOURS]. Then make a matching black-and-white colouring page I can print and leave on the counter for kids, with a blank line at the bottom that says \"Coloured by: ____\". Nothing else written on the page."
+    }
+  ],
+  "tips": [
+    "Let the kids make every choice, even the silly ones. A purple elf with rain boots is the whole point.",
+    "If the colouring page comes back with shading, say \"outline only, no grey, more white space\" and ask again.",
+    "For a story to read aloud, ask: \"Write a five-minute bedtime story where [ELF NAME] saves Christmas Eve using the toy we made.\"",
+    "Keep your kids' real photos and full names out of the chat. The elf doesn't need them."
+  ],
+  "tags": ["christmas", "kids", "colouring", "family", "business"]
+}

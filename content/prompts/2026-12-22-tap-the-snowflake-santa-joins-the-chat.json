@@ -1,0 +1,40 @@
+{
+  "slug": "tap-the-snowflake-santa-joins-the-chat",
+  "title": "Tap the snowflake: Santa joins the ChatGPT chat you're already having",
+  "published": "2026-12-22T00:37:00Z",
+  "kind": "voice",
+  "tools": ["ChatGPT"],
+  "summary": "ChatGPT's Santa voice is back, and now you can bring him into a chat mid-way. Plan the cookies or the chores first, then let Santa take over.",
+  "why": "On December 18, 2026, The Verge and Android Headlines reported that OpenAI brought back Santa in ChatGPT Voice, on Free, Go, Plus and Pro plans until January 1. The new part: a snowflake button switches an ongoing chat to Santa and back, without losing the thread. Our Google speaker pack used a separate Santa chat; this one lets Santa pick up where you left off.",
+  "steps": [
+    "Update the ChatGPT app. Start a normal voice chat and get the plan sorted first: the cookie recipe, the chore chart or the thank-you list.",
+    "When the kids are ready, tap the snowflake in Voice mode (on the web, pick Santa from the voice menu). Santa joins the same chat.",
+    "Say one of the hand-off lines below so Santa knows what you were just talking about.",
+    "Tap the snowflake again to go back to your usual voice. The plan is still there."
+  ],
+  "prompts": [
+    {
+      "label": "Main hand-off: cookie baking",
+      "text": "Santa, we just planned our cookie baking for Christmas Eve. Can you go over the steps with the kids in your own words? Ask each of them which job they want, like stirring, cutting shapes or sprinkles, and tell them which cookie you'd like left out tonight."
+    },
+    {
+      "label": "Chore chart, Santa style",
+      "text": "Santa, we just made a list of small jobs for the holiday break: [LIST THE JOBS]. Please give each child one job in a cheerful way, explain why it helps the whole family, and tell them you'll be checking in with the elves about how it goes. Keep it light and kind, no threats about the naughty list."
+    },
+    {
+      "label": "After Christmas: thank-you notes",
+      "text": "Santa, my kids got gifts from [WHO GAVE GIFTS]. We just listed them. Can you help each child think of one nice thing to say in a thank-you note? Ask them a question about each gift, then help them put their answer into one or two short sentences they can write themselves."
+    },
+    {
+      "label": "Variation for a shop or café: practise your holiday greeting",
+      "text": "Santa, I run a small [TYPE OF BUSINESS] and we just wrote our holiday message for customers: [PASTE YOUR MESSAGE]. Read it back to me the way you'd say it, nice and warm, and suggest one shorter version I could say out loud at the counter or record for a short video."
+    }
+  ],
+  "tips": [
+    "Do the planning in your own voice first. Santa works best when the chat already has the details.",
+    "Santa is around only until January 1, so save the thank-you notes idea for Boxing Day.",
+    "ChatGPT is for ages 13 and up. Keep the phone in a grown-up's hands and keep kids' full names out of it.",
+    "If you film the moment, ask everyone in the room first and keep kids' videos private."
+  ],
+  "tags": ["christmas", "santa", "voice", "chatgpt", "business"]
+}
