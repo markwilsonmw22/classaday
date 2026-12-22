@@ -1,0 +1,40 @@
+{
+  "slug": "describe-a-voice-play-by-play",
+  "title": "Describe a voice, get a voice: a hockey-style play-by-play for your family's holiday moments",
+  "published": "2026-12-22T18:40:00Z",
+  "kind": "voice",
+  "tools": ["ElevenLabs", "CapCut"],
+  "summary": "Write one sentence about a voice, like an over-excited sports announcer, then have it call the gift opening, the snow fort or your shop's opening.",
+  "why": "On December 16, 2026, ElevenLabs released Voice Design v4. You type a description, such as 'an energetic sports commentator, fast-paced, loud and excited', and it builds a voice you can reuse. It handles regional accents and details like a whisper or a gravelly tone, and it can remix an existing voice into a new accent, age or character. Our earlier ElevenLabs packs built a voice from a picture or swapped a singing voice; this one starts from a few words. It's brand new, so we didn't find view counts yet.",
+  "steps": [
+    "Open Voice Design in ElevenLabs and paste one of the voice descriptions below. Listen to the options and save the one you like.",
+    "Write a short script, 20 to 40 seconds, about a real moment: unwrapping gifts, a backyard rink, the dog in the snow. Paste the script prompt below into any chatbot if you want help.",
+    "Generate the voice-over with your new voice. Fix any word that sounds off by spelling it the way it sounds.",
+    "Put the audio over your own video in CapCut or your phone's editor and post it. Say the voice was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Voice description: the over-excited announcer",
+      "text": "A middle-aged sports play-by-play announcer with a warm Canadian accent. Fast, loud and thrilled, as if every tiny moment is the final minute of a championship game. Big rises in pitch on the exciting bits, quick breaths, a clear and friendly tone. Sounds like it's coming from a small arena booth."
+    },
+    {
+      "label": "Script prompt: call the moment",
+      "text": "Write a 30-second play-by-play script for a home video. Here's what happens: [describe it, for example my daughter opens a big box on Christmas morning, finds socks, then finds the real gift underneath]. Call it like a hockey game: build the tension, use a few sports phrases, give the 'players' fun nicknames, and end with a big 'what a finish!' moment. Keep it kind and family-friendly. Short sentences. No real teams, players or announcers."
+    },
+    {
+      "label": "Variation: the calm nature narrator",
+      "text": "Voice description: an older narrator with a soft, slow, gravelly voice, hushed and full of wonder, like someone whispering beside a frozen lake at dawn. Long pauses, gentle emphasis, a hint of humour. Then use it to narrate 30 seconds of my cat discovering the Christmas tree for the first time, as if it's a rare animal in the wild."
+    },
+    {
+      "label": "Variation for a small business: opening day call",
+      "text": "Voice description: an upbeat stadium announcer, booming and clear, with a friendly Canadian accent. Script: Write a 20-second announcement for [our business name] that calls our Boxing Day morning like the start of a big game: the lights come on, the door unlocks, the first customer walks in. Mention [one real deal or detail] and [our real hours]. Fun, honest, no made-up claims."
+    }
+  ],
+  "tips": [
+    "Describe the voice with age, accent, speed, energy and setting. 'Booth echo' or 'whispering outdoors' changes the feel a lot.",
+    "Design new voices from words. Don't try to copy a real announcer, actor or anyone else's voice.",
+    "Only remix your own voice, or the voice of someone who said yes.",
+    "Features and limits depend on your plan. If you don't see Voice Design v4 yet, check the Voice Creation tab again in a few days."
+  ],
+  "tags": ["voice", "elevenlabs", "christmas", "hockey", "business"]
+}

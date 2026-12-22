@@ -1,0 +1,40 @@
+{
+  "slug": "santa-suit-drop-from-the-treetops",
+  "title": "Santa suit drop: your little one floats down through the snowy trees and bumps the camera",
+  "published": "2026-12-22T18:40:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "CapCut"],
+  "summary": "One photo becomes a 10-second clip: a tiny Santa drifts down between snowy fir trees, taps the lens, blinks, then makes a heart.",
+  "why": "Remake the Trend added the 'Flying Santa Baby' AI trend on December 21, 2026 and says it spread in mid-December. It points to a TikTok post that passed 450,000 plays on December 18, with several other accounts posting AI versions in the week before Christmas. In the clip, a tiny figure in a Santa suit floats down through a snowy forest, bumps the lens, smiles and makes a heart. Our other Santa packs are about deliveries and calls; this one is a quick, sweet clip of your own little one.",
+  "steps": [
+    "Pick one clear, front-facing photo of your child, your pet or yourself, with good light on the face. Only use a child's photo if you're their parent or guardian.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt. Set vertical 9:16 and about 10 seconds.",
+    "Make a few takes and keep the one where the face still looks right after the bump and the heart is clear.",
+    "Add soft holiday music or wind and bells in the app. Say it was made with AI when you post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: tiny Santa from the sky",
+      "text": "Vertical 9:16 video, about 10 seconds. The camera lies in the snow, looking straight up at tall snowy fir trees and a pale winter sky with soft falling snow. Use the person from my photo and keep their face exactly the same. They wear a fluffy red Santa suit with white trim and a floppy Santa hat. Seconds 0 to 4: they float gently down between the treetops, arms and legs spread out like a starfish, the suit puffing in the breeze. Seconds 4 to 6: they drift right up to the lens and softly bump it, and the picture wobbles a little. Seconds 6 to 10: they blink in surprise, break into a big smile and make a heart with both hands. Gentle, dreamy and cosy. Soft light. No text, no logos."
+    },
+    {
+      "label": "Variation: pet Santa",
+      "text": "Vertical 9:16 video, about 10 seconds, camera looking up from the snow at tall snowy pine trees. Use the pet from my photo and keep its face, fur colour and markings exactly the same. The pet wears a small red Santa coat and a tiny Santa hat. It floats slowly down between the trees, paws spread out, ears flapping in the breeze. It lands nose-first on the lens with a soft bump, sniffs the camera, then tilts its head and wags happily. Snowflakes drift past. Sweet and funny. No text, no logos."
+    },
+    {
+      "label": "Variation: grown-up edition, Canadian backyard",
+      "text": "Vertical 9:16 video, about 10 seconds. Camera on the snowy ground of a Canadian backyard at dusk, looking up past snow-covered spruce trees and a string of warm lights on the fence. Use the person from my photo and keep their face exactly the same. They wear a puffy red Santa suit, a toque-style Santa hat and big winter mitts. They drift down slowly like a falling leaf, wave on the way down, tap the lens with one mitt, laugh, then make a heart with both mitts. Soft snowfall, cosy and joyful. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the mascot drops in",
+      "text": "Vertical 9:16 video, about 10 seconds. Camera looking up from the snow at tall snowy trees. Use [our shop mascot, a plush toy or a product] from my photo and keep its shape, colours and details exactly the same. It wears a small red Santa hat and floats down between the trees, spinning slowly. It bumps the lens softly, bounces back and settles in the snow beside a small sign that reads '[our holiday message, for example Open until 3 pm on Christmas Eve]'. Cheerful and calm. No other text, no other logos."
+    }
+  ],
+  "tips": [
+    "Ask for a 'soft' bump and a 'slight wobble'. A hard hit makes faces warp and looks less sweet.",
+    "Looking up from the snow is what sells it. If the camera drifts sideways, add 'the camera stays still, pointing straight up'.",
+    "Think about keeping a child's clip in the family chat. Posting their face publicly is a bigger step.",
+    "Only use photos of yourself, your own kids or pets, or people who said yes. Never use someone else's child."
+  ],
+  "tags": ["christmas", "santa", "kids", "image-to-video", "business"]
+}
