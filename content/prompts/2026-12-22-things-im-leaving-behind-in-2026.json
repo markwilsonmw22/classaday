@@ -1,0 +1,40 @@
+{
+  "slug": "things-im-leaving-behind-in-2026",
+  "title": "\"Things I'm leaving behind in 2026\": a short, honest list for a carousel or a quiet Reel",
+  "published": "2026-12-22T06:40:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "List the habits you're done with before 2027. AI helps you turn a messy brain dump into four to six short, specific lines that people want to answer.",
+  "why": "NewEngen's Instagram trends roundup, updated December 18, 2026, calls 'Things I'm leaving behind in 2026' the year-end reset everyone is posting that week: a short, honest list of habits or work patterns, posted as a text carousel or typed over a quiet clip, with brands like clinics, bakeries and libraries joining in. Our earlier pack 'Leaving my old self in 2026' is a video of you crossing a bridge; this one is the words.",
+  "steps": [
+    "Write a quick, messy list of things from this year you'd rather not repeat. Don't tidy it. Paste it into the main prompt.",
+    "Pick four to six of the lines the AI gives back. Short and specific beats deep and vague.",
+    "Make a carousel with a title slide and one line per slide, or type the list over a calm 6 to 10 second clip of your day.",
+    "End with a question, like \"What are you leaving behind?\", and reply to the comments."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: from brain dump to list",
+      "text": "I'm posting a 'Things I'm leaving behind in 2026' list on Instagram. Here's my messy brain dump of habits and patterns I'm done with: [PASTE YOUR LIST]. Turn it into 10 short lines, each under 9 words, that start with a verb ending in -ing, for example 'Checking my phone before I'm out of bed.' Make them specific and a little funny, not preachy. Then pick your top 5 and suggest a title slide and a closing question. Plain English, Canadian spelling."
+    },
+    {
+      "label": "Variation: \"…and what I'm keeping\"",
+      "text": "Using this list of things I'm leaving behind in 2026: [PASTE YOUR LINES], write a matching line for each one about what I'm bringing into 2027 instead. Keep each pair short, so it fits on one slide as 'Leaving: ___ / Keeping: ___'. Kind and realistic, no big promises."
+    },
+    {
+      "label": "Variation: winter in Canada edition",
+      "text": "Write 12 funny, relatable lines for a 'Things I'm leaving behind in 2026' post about Canadian winter life. Ideas: scraping the car with a credit card, wearing sneakers in slush, losing one mitten every week. Each line under 9 words, starting with a verb ending in -ing. Pick the 5 best and suggest a 3-second clip I could film for each."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "I run [TYPE OF BUSINESS]. Write 10 lines for a 'Things we're leaving behind in 2026' post. Mix two kinds: habits our team is dropping (for example, rushing replies late at night) and common customer habits our work helps with, written kindly and with a wink, never shaming. Each line under 10 words. Then pick the best 5, write a title slide and a closing question that invites comments. Don't make up results, discounts or customer numbers."
+    }
+  ],
+  "tips": [
+    "Specific is funnier and more honest. \"Saying 'quick question' then talking for 20 minutes\" beats \"overthinking\".",
+    "Keep it light. This isn't the place for anything you'd rather keep private.",
+    "If you post a Reel, choose a calm sound from the app's library. Business accounts should check that the sound is cleared for them.",
+    "For a business, poke fun at your own habits first, then gently at the problem your work solves."
+  ],
+  "tags": ["text", "new-year", "carousel", "instagram", "business"]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "chopping-board-dance-pet-freeze",
+  "title": "Chopping board dance: one pet cooks to the beat, the other dances, then freezes",
+  "published": "2026-12-22T06:40:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "CapCut"],
+  "summary": "Two pet photos become a kitchen clip: the chef pet chops in rhythm, the other wiggles behind it, then freezes the second the chef turns around.",
+  "why": "TrendTemplate's TikTok AI trends chart for December 21, 2026 lists 'Cat Chopping Meat Dance' as new, with 25 accounts posting AI versions and a top AI version at about 315,000 views. Imageat's trend page says it started with an AI clip posted on December 8: one cat chops at a cutting board while a second cat dances behind it, then freezes when the chef turns. Our other pet packs are about ordering, tipping and the news; this one is the sneaky dance behind someone's back.",
+  "steps": [
+    "Pick two clear, front-facing photos: one pet as the chef, one as the dancer. Two of your own pets works best, but one pet playing both parts works too.",
+    "Open an image-to-video tool that takes more than one reference photo, upload both and paste the main prompt.",
+    "Set vertical 9:16 and about 10 to 15 seconds. Make a few takes and keep the one where both faces look right and the freeze lands on time.",
+    "Add a song with a strong beat in the app, or keep the chopping sound. Say it was made with AI when you post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: chef pet and dancer pet",
+      "text": "Vertical 9:16 video, about 12 seconds, bright home kitchen with warm light. Use the pet from photo 1 as the chef and the pet from photo 2 as the dancer. Keep both pets' faces, fur colours and markings exactly the same as the photos. Seconds 0 to 3: the chef pet stands on a stool at the counter in a small white chef's hat, chopping carrots and herbs on a wooden board with quick, steady, rhythmic chops, facing the camera. Seconds 3 to 9: behind the chef, the dancer pet stands on its back legs and sways side to side, bopping its head to the beat of the chopping, getting a little bolder each second. Seconds 9 to 12: the chef stops and slowly turns its head to look behind. The dancer freezes mid-move, then quickly turns to face the wall as if nothing happened. The chef squints. Funny, cartoon-like timing. No text, no logos."
+    },
+    {
+      "label": "Variation: one pet, two jobs",
+      "text": "Vertical 9:16 video, about 12 seconds. Use the pet from my photo for both characters and keep its face, colours and markings exactly the same. One copy wears a small chef's hat and an apron and chops bread dough on a floured board, in a steady beat. The other copy, wearing a tiny holiday scarf, dances behind it, wiggling its tail and shoulders. At the end, the chef turns around, and the dancer instantly stops and pretends to dust the counter with its paw. The chef stares at the camera. Cosy kitchen, soft daylight, no text, no logos."
+    },
+    {
+      "label": "Variation: holiday baking edition",
+      "text": "Vertical 9:16 video, about 12 seconds. Use the pets from photo 1 and photo 2 and keep their faces and markings exactly the same. A cosy Canadian kitchen at Christmas with string lights and snow outside the window. The pet from photo 1 rolls and cuts gingerbread dough on a board, tapping in rhythm. Behind it, the pet from photo 2 does a happy little dance with a cookie cutter on its head. The baker turns around. The dancer freezes and holds very still, the cookie cutter still on its head. Warm, silly, no text, no logos."
+    },
+    {
+      "label": "Variation for a small business: behind the counter",
+      "text": "Vertical 9:16 video, about 12 seconds, inside our [type of shop, for example a deli, bakery or café], based on the third photo I uploaded. The pet from photo 1, our shop mascot, wears a small apron and preps [our signature item] at the counter in a quick, steady rhythm. Behind it, the pet from photo 2 dances happily. The mascot turns around, and the dancer freezes, then pretends to wipe the counter. End on [our signature item] sitting ready on the counter. Keep both pets' faces exactly the same as the photos. Friendly, playful, no text, no other logos."
+    }
+  ],
+  "tips": [
+    "The joke is the freeze. Ask for 'a sudden, perfectly still freeze' and a pause before the chef turns.",
+    "Keep the chopping calm and kitchen-like. Vegetables, herbs or dough read as cooking and keep the clip light.",
+    "If the two pets blend into each other, make the dancer wear something simple, like a scarf or a bow.",
+    "Use your own pets, or a friend's pets with their OK. For a business, the mascot shot should show something you really sell."
+  ],
+  "tags": ["pets", "video", "image-to-video", "dance", "business"]
+}
