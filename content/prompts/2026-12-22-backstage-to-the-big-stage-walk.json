@@ -1,0 +1,40 @@
+{
+  "slug": "backstage-to-the-big-stage-walk",
+  "title": "Backstage to the big stage: one calm look, then the doors open on a packed concert hall",
+  "published": "2026-12-22T12:40:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "CapCut"],
+  "summary": "One photo becomes a slow walk: a quiet moment in a warm backstage lounge, a small smile, then tall doors swing open onto a cheering concert hall.",
+  "why": "Getstarrd's December 2026 roundup of viral AI video trends lists 'Walk Out on Stage': a calm backstage moment, a small smile at the camera, then a steady walk through doors onto a packed stage with golden balconies. Media.io added a 'Stage Walk' template for the same clip in mid-December. Neither page gives view counts. Our other stage packs are a carol in front of a red curtain and a walk toward an exit sign; this one is the grand entrance itself.",
+  "steps": [
+    "Pick one clear photo of yourself where your face and outfit are easy to see. A full-length shot works best.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt.",
+    "Set vertical 9:16 and about 10 to 15 seconds. Make a few takes and keep the one where your face stays the same all the way to the stage.",
+    "Add your own walk-out song in the app, or a track from its music library. Say it was made with AI when you post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the grand entrance",
+      "text": "Vertical 9:16 video, about 12 seconds, smooth steady camera that follows behind and beside the person. Use the person from my photo and keep their face, hair and outfit exactly the same. Seconds 0 to 4: they stand in a warm backstage lounge with soft golden lamps, velvet chairs and a few blurred, well-dressed people chatting in the background. They take one slow, calm breath, straighten a sleeve, and give the camera a small, confident smile. Seconds 4 to 8: they turn and walk down a short hallway toward tall dark wooden double doors. The doors swing open and bright golden light pours in. Seconds 8 to 12: they step out onto a big concert stage. The camera rises and pulls back to show a packed hall with golden balconies, spotlights sweeping and the crowd cheering. Cinematic, warm colours, no text, no logos."
+    },
+    {
+      "label": "Variation: New Year's Eve walk-out",
+      "text": "Vertical 9:16 video, about 12 seconds, smooth steady camera following the person. Keep the face, hair and outfit from my photo exactly the same, and add a sparkly party look on top. They wait backstage in a cosy room with gold streamers and a clock on the wall showing a few minutes to midnight. They take a breath, smile at the camera and walk to a pair of tall doors. The doors open, gold confetti drifts down, and they step onto a stage in front of a cheering crowd holding sparklers. A big glowing 2027 hangs above the stage. Festive, warm, no other text, no logos."
+    },
+    {
+      "label": "Variation: the school concert or recital",
+      "text": "Vertical 9:16 video, about 12 seconds. Use the person from my photo and keep their face and outfit exactly the same. They stand in the wings of a small community hall stage, holding their instrument or sheet music, a bit nervous. They take one breath, give the camera a thumbs up, and walk out under a soft spotlight. The camera turns to show rows of family and friends clapping, with paper snowflakes hanging from the ceiling. Warm, gentle, proud. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: opening night",
+      "text": "Vertical 9:16 video, about 12 seconds, smooth steady camera. Use the person from my photo, the owner, and keep their face and outfit exactly the same. They wait in the back room of our [type of business, for example a bakery, salon or studio], with warm light and our tools on the shelves. They take a breath, smile at the camera and push open the door to the shop floor. Golden light, and a happy crowd of customers claps as they walk in. End on [our product or service] ready on the counter. Friendly, cinematic, no text, no other logos."
+    }
+  ],
+  "tips": [
+    "The calm start sells the big finish. Ask for 'one slow breath' and 'a small smile' so the first seconds feel quiet.",
+    "If your face changes when the camera pulls back, shorten the clip or ask the camera to stay closer on the stage.",
+    "Pick a song you're allowed to use. Most apps have a music library with tracks cleared for posting.",
+    "Use your own photo, or a friend's with their OK. For a business, show your real shop and your real product."
+  ],
+  "tags": ["video", "image-to-video", "stage", "new-year", "business"]
+}
