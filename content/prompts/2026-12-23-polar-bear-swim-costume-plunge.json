@@ -1,0 +1,40 @@
+{
+  "slug": "polar-bear-swim-costume-plunge",
+  "title": "Polar bear swim: try on your costume, then take the New Year's Day plunge",
+  "published": "2026-12-23T00:38:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Veo"],
+  "summary": "Preview your New Year's Day plunge costume on your own photo, then turn it into a splashy clip of you running into the icy water and popping up cheering.",
+  "why": "On December 1, 2026, the City of Vancouver announced its 107th Polar Bear Swim at English Bay on January 1, 2027. Costumes are encouraged, with a costume contest on the main stage at 1:20 pm and the official swim at 2:30 pm.",
+  "steps": [
+    "Pick a clear, full-length photo of yourself (or your group, if everyone agrees) standing and facing the camera.",
+    "Use the costume prompt to try a few ideas before you buy or make anything. Change only the costume line each time.",
+    "Happy with a look? Give that image to a video tool with the plunge prompt for a short, funny clip.",
+    "Post the costume picture as your \"see you at the beach\" teaser, and save the clip for New Year's Day."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: costume try-on at the beach",
+      "text": "Use my photo. Show me standing on a cold, grey winter beach at the water's edge, ready for a New Year's Day polar bear swim. I'm wearing [COSTUME IDEA, e.g. a fluffy white bear onesie with a red scarf and a swim cap with little ears] over a swimsuit, and holding a rolled-up beach towel under one arm. Behind me: calm grey ocean, snow-dusted mountains in the distance, and a blurred crowd of people in bright costumes and toques. Soft overcast daylight, a little frosty breath in the air. Keep my face, hair, skin tone and build exactly as in the photo. Cheerful, slightly nervous grin. Natural photo style. Portrait 4:5."
+    },
+    {
+      "label": "Image to video: the plunge",
+      "text": "Start from this image. I give a big thumbs up to the camera, drop my towel on the sand and run straight into the icy grey water with my arms in the air. A huge splash. I duck under for a second, then pop up gasping and laughing, hair dripping, and cheer with both fists up. The crowd behind me cheers and waves. Steam rises off my shoulders as I jog back out and a friend wraps a towel around me. Handheld phone-camera feel, natural winter light. Sound: waves, splashing, a loud happy scream, crowd cheering. 8 seconds."
+    },
+    {
+      "label": "Variation: the couch-dip version",
+      "text": "Use my photo. Show me at home on New Year's Day, sitting on the couch in the same [COSTUME IDEA] costume, feet in a small plastic tub of water with ice cubes floating in it. I'm wrapped in a thick blanket, holding a steaming mug, making a brave, shivering face at the camera. A TV in the background shows a blurry beach with tiny swimmers. Cosy living room, warm lamp light, snow outside the window. Keep my face exactly as in the photo. Funny, warm, square 1:1."
+    },
+    {
+      "label": "Variation for a small business: warm-up special",
+      "text": "Make a bright, friendly poster for [BUSINESS TYPE, e.g. a café near the beach]. Show [A REAL PRODUCT, e.g. a big mug of hot chocolate with whipped cream] steaming on a wooden counter, with a folded beach towel, a toque and a pair of flip-flops beside it. Snowy window behind, cold blue light outside, warm golden light inside. Leave clear space at the top for the headline \"Thawing out?\" and a blank band at the bottom for my own offer text. No logos, no brand names, no event names. Portrait 4:5."
+    }
+  ],
+  "tips": [
+    "Change one costume detail at a time (colour, hat, prop) so your face stays the same from picture to picture.",
+    "Going for real? Register with your local event and follow its own safety tips. The video is just for fun.",
+    "If you post the plunge clip but stayed dry, say it's an AI edit. That's half the joke anyway.",
+    "Only advertise an offer you'll really run, with the real date, hours and price."
+  ],
+  "tags": ["new-year", "canada", "costume", "image-to-video", "business"]
+}
