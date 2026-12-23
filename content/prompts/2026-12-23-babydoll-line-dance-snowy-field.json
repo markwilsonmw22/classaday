@@ -1,0 +1,40 @@
+{
+  "slug": "babydoll-line-dance-snowy-field",
+  "title": "Babydoll line dance in the snow: you, your crew or your dog, side by side in a winter field",
+  "published": "2026-12-23T12:48:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "CapCut"],
+  "summary": "One photo of you, your family or your dog becomes a retro side-by-side line dance in a snowy field, with chugs, kicks, a spin and linked arms at the end.",
+  "why": "Viral Remix's TikTok AI trend chart for December 22, 2026 ranks the 'Baby Doll Dance' fourth, at about 15,700 new videos a day and at its peak. Its trend page says AI dance templates for it appeared in November, including a dance in a snowy field. Our other holiday dances are duos by the tree or on a stage; this one is a whole row dancing outside, and your dog can join the line.",
+  "steps": [
+    "Pick a clear, full-length photo: just you, a few people standing in a row (with everyone's OK), or your dog standing up.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt. Set vertical 9:16 and 10 to 15 seconds.",
+    "Make a few takes and keep the one where faces stay the same and the steps line up. Short and simple moves come out cleaner.",
+    "Add the trending 'Babydoll' sound in the app when you post, and say the clip was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the line in the snow",
+      "text": "Vertical 9:16 video, about 12 seconds. Use the people in my photo and keep every face, hairstyle, skin tone and build exactly the same. They stand side by side in a row in a wide, snowy field at golden hour, wearing warm winter coats, toques and boots, with frosted pine trees behind them. They do a cheerful retro line dance in perfect sync: small chugging steps forward, a side step with a quick ball change, a step-touch with big arm circles, a shoulder shimmy that ends with everyone pointing at the camera, two kicks into a wide stance, a spin, and a jump with both arms up. At the end they link arms and bounce together, laughing. Snow puffs up under their boots. Steady camera at chest height, bright and happy. No text, no logos."
+    },
+    {
+      "label": "Variation: your dog joins the line",
+      "text": "Vertical 9:16 video, about 12 seconds, in a snowy farm field with a red wooden fence and soft falling snow. Use the person from photo 1 and the dog from photo 2, and keep both looking exactly like the photos. They stand side by side. The person does a happy retro line dance: little steps forward, side steps, arm circles, a shimmy and a point at the camera, two kicks and a spin. The dog copies along on its back legs, a beat behind, tail wagging, ears flopping, its paws circling in the air. At the end the person crouches and the dog leans in for a hug. Funny, warm, no text, no logos."
+    },
+    {
+      "label": "Variation: family reunion edition",
+      "text": "Vertical 9:16 video, about 12 seconds. Use the family in my photo and keep every face exactly the same. They line up in a cosy living room decorated for the holidays, with a lit tree, a fireplace and snow outside the window, everyone in matching red and green sweaters. They do a retro side-by-side line dance: chugs forward, side steps, arm circles, a shimmy and a point at the camera, kicks, one spin, and a jump with arms up. The smallest family member is always a half-second late, and everyone laughs. End with the whole row linking arms and swaying. Warm lamp light, no text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the team line",
+      "text": "Vertical 9:16 video, about 12 seconds, inside our [type of business, for example a café, salon or hardware store], based on the photo of our team. Keep every face exactly the same. The team stands in a row in front of the counter, wearing our usual aprons or shirts, and does a cheerful retro line dance in sync: steps forward, side steps, arm circles, a shimmy and a point at the camera, two kicks and a spin. At the end they link arms and bounce, then one person holds up a small sign that says \"[OUR HOLIDAY HOURS]\". Bright, friendly light, no other text, no logos."
+    }
+  ],
+  "tips": [
+    "Group photos work best when everyone is standing, fully in frame, with a little space between people.",
+    "If the steps get muddled, cut the list down to four moves: steps forward, arm circles, a kick and a spin.",
+    "For the dog version, ask for the dog 'a beat behind'. It looks funnier and the tool keeps the dog looking natural.",
+    "Only use photos of people who said yes. For the business version, check the hours on the sign before you post."
+  ],
+  "tags": ["dance", "video", "winter", "pets", "business"]
+}

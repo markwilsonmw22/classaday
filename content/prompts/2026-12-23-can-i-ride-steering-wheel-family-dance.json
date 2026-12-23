@@ -1,0 +1,40 @@
+{
+  "slug": "can-i-ride-steering-wheel-family-dance",
+  "title": "\"Can I Ride\" family dance: steering-wheel hands, a thumb over the shoulder and a big lean back",
+  "published": "2026-12-23T12:48:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "CapCut"],
+  "summary": "Turn a photo of you, your siblings or your cousins into a short house-music dance: pretend steering wheel, shoulder shimmy, thumb back, knee lift, hands up, lean back.",
+  "why": "Viral Remix's TikTok AI trend chart for December 22, 2026 lists the 'Can I Ride Dance' as rising, at about 6,900 new videos a day, up 36% on its weekly average. Its trend page says many of the most-watched versions are family ones (brothers, sisters, cousins, a mom and her daughters). This pack sets it at a holiday get-together, which our other dance packs don't cover.",
+  "steps": [
+    "Pick a clear, full-length photo of one to four people standing, with everyone's OK. A photo from this year's family get-together is perfect.",
+    "Open an image-to-video tool, upload it and paste the main prompt. Set vertical 9:16 and about 10 seconds.",
+    "Make two or three takes. Keep the one where the steering-wheel hands and the thumb over the shoulder are easy to see.",
+    "Add the trending 'Can I Ride' sound in the app when you post, and say the clip was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: holiday get-together",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the people in my photo and keep every face, hairstyle, skin tone and build exactly the same. They stand side by side in a front hallway at a holiday get-together, with coats piled on a bench, a wreath on the door and string lights along the stairs. They dance in sync to a bouncy house beat: hands held up like they're turning a steering wheel left and right, a quick shoulder shimmy, a thumb thrown back over one shoulder, a bounce on the spot, a quick knee lift, both hands pumping overhead, and a slow, cool lean back to finish. Big grins, relaxed and confident. Steady camera at chest height, warm indoor light. No text, no logos."
+    },
+    {
+      "label": "Variation: in the snowy driveway",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the people in my photo and keep every face exactly the same. They stand in a row in a snowy driveway at dusk, in parkas and toques, with a snow-covered car and a house glowing with holiday lights behind them. They do a bouncy dance in sync: steering-wheel hands turning left and right, a shoulder shimmy, a thumb thrown back toward the car, a bounce, a knee lift, hands pumping overhead, then all lean back at once. Their breath puffs in the cold air. Fun and a little silly. No text, no logos, no licence plate."
+    },
+    {
+      "label": "Variation: grandparents take the lead",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the two people from my photo and keep their faces exactly the same. A grandparent and a grandchild stand side by side in a cosy kitchen with holiday cookies cooling on the counter. The grandparent leads the dance with total confidence: steering-wheel hands, a shoulder shimmy, a thumb over the shoulder, a bounce, a careful little knee lift and hands up. The grandchild copies a step behind and laughs. At the end the grandparent leans back with a proud smile and a wink. Gentle, warm, no text, no logos."
+    },
+    {
+      "label": "Variation for a small business: closing-time crew",
+      "text": "Vertical 9:16 video, about 10 seconds, inside our [type of business, for example a bakery, gym or bike shop], based on the photo of our team. Keep every face exactly the same. At closing time, the team stands in a row in front of the counter and does a bouncy dance in sync: steering-wheel hands, a shoulder shimmy, a thumb thrown back toward the door, a bounce, a knee lift, hands up, and a cool lean back. A small sign on the counter reads \"[OUR HOLIDAY HOURS]\". Bright, friendly, no other text, no logos."
+    }
+  ],
+  "tips": [
+    "The steering-wheel hands and the thumb over the shoulder are what people recognise. Put them near the start of your prompt.",
+    "Two or three dancers usually come out cleaner than five or six. For a big family, make a few small clips.",
+    "Ask for 'easy, gentle moves' for grandparents and young kids. It keeps the clip sweet, not awkward.",
+    "Only use photos of people who agreed, and double-check any hours or details on a business sign."
+  ],
+  "tags": ["dance", "video", "family", "holidays", "business"]
+}
