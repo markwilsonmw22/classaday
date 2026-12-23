@@ -1,0 +1,40 @@
+{
+  "slug": "huss-huss-huss-dance-side-by-side",
+  "title": "\"Huss Huss Huss\" dance: groove, wave, turn, kick, then run on the spot with your buddy",
+  "published": "2026-12-23T18:50:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "CapCut"],
+  "summary": "One photo of you and a friend (or your dog) becomes the short side-by-side routine: hip groove, a little wave, a turn, a kick and a fist-pumping run on the spot.",
+  "why": "Viral Remix's TikTok AI trend chart for December 22, 2026 ranks the 'Huss Huss Huss Dance' third, at about 21,800 new videos a day and still at its peak. Its trend page describes a 17-second routine, most often two friends side by side, filmed everywhere from school gyms to parking lots. Our earlier 'Locked in' pack used the same breathing sound for workout clips; this one is the dance itself.",
+  "steps": [
+    "Pick a clear, full-length photo of you and a friend standing side by side (with their OK), just you, or you and your dog.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt. Set vertical 9:16 and 10 to 15 seconds.",
+    "Make a few takes. Keep the one where both faces stay the same and the turn and kick happen together.",
+    "Add the trending 'huss huss huss' sound in the app when you post, and say the clip was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: two friends, deadpan",
+      "text": "Vertical 9:16 video, about 12 seconds. Use the two people in my photo and keep both faces, hairstyles, skin tones, builds and outfits exactly the same. They stand side by side in an empty school gym with wooden floors and bright overhead lights. Straight faces the whole time. They groove side to side with relaxed hips and shoulders, give a small casual wave to the camera, turn to face the back wall together, kick one leg out to the side, then spin back and run on the spot fast with fists pumping up and down, puffing their cheeks with each breath. They end frozen in a matching pose, still serious. Steady camera at chest height, full bodies in frame, no text, no logos."
+    },
+    {
+      "label": "Variation: you and your dog",
+      "text": "Vertical 9:16 video, about 12 seconds. Use the person from photo 1 and the dog from photo 2, and keep both looking exactly like the photos. They stand side by side in a snowy backyard with a wooden fence and a few bare trees. The person grooves side to side, gives a small wave, turns around, kicks one leg out, then runs on the spot with fists pumping. The dog copies every move a half-beat late, standing on its back legs, then hops in place with its front paws bouncing. Snow kicks up around them. Deadpan and funny, steady camera, no text, no logos."
+    },
+    {
+      "label": "Variation: anywhere but home",
+      "text": "Vertical 9:16 video, about 12 seconds. Use the two people in my photo and keep both faces exactly the same. They stand side by side on a quiet winter train platform at night, with warm lamp light, a light snowfall and an empty train waiting behind them, both in puffy coats and toques. They do a calm, straight-faced routine in sync: a side-to-side hip groove, a small wave, a turn to face the train, one leg kicked out, then a fast run on the spot with fists pumping and their breath showing in the cold air. They finish facing the camera, completely serious. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the closing shift",
+      "text": "Vertical 9:16 video, about 12 seconds, inside our [type of business, for example a bakery, gym or bike shop] after closing, based on the photo of two team members. Keep both faces exactly the same. They stand side by side between the shelves in their usual work clothes, with the lights half dimmed. Straight faces. They groove side to side, give a small wave, turn to face the back, kick one leg out, then run on the spot with fists pumping. At the end one of them flips a small sign on the counter that says \"[OPEN AGAIN DEC 27]\". No other text, no logos."
+    }
+  ],
+  "tips": [
+    "Straight faces are the joke. Keep 'deadpan' or 'serious' in the prompt so the tool doesn't add big smiles.",
+    "If the moves get muddled, cut the list to three: groove, turn and kick, then run on the spot.",
+    "Full-length photos with a bit of space between the two people keep legs and arms from blending together.",
+    "Only use photos of people who said yes. For the business version, check the date on the sign before you post."
+  ],
+  "tags": ["dance", "video", "friends", "image-to-video", "business"]
+}
