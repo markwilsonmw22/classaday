@@ -1,0 +1,40 @@
+{
+  "slug": "design-a-3d-tree-in-gemini-canvas",
+  "title": "Design your own 3D tree in Gemini Canvas, then print a name ornament",
+  "published": "2026-12-23T06:39:00Z",
+  "kind": "text",
+  "tools": ["Gemini"],
+  "summary": "Ask Gemini Canvas to build a little 3D tree you can spin and style with sliders, then make a printable ornament with a name on it.",
+  "why": "On December 18, 2026, Google released Gemini Helium to all Gemini app users. Its launch post shows it building an interactive 3D holiday tree customizer in Gemini Canvas, with adjustable height, shape and lighting, plus 3D-printable ornaments you can download as STL files.",
+  "steps": [
+    "Open the Gemini app or website, start a new chat and turn on Canvas from the tools menu.",
+    "Paste the tree prompt. When the page appears, try every slider and button before asking for changes.",
+    "Ask for one change at a time, such as \"make the lights twinkle slower\" or \"add a star that glows\". Share the finished page with family using the share button.",
+    "For the ornament, download the STL file and open it in a free 3D printing program to check the size before you print. No printer? Many public libraries have one you can book."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: spin-and-style tree",
+      "text": "Build an interactive 3D holiday tree designer that runs in the browser. Show one evergreen tree in the middle of a cosy, softly lit room that I can drag to spin around. Add simple controls beside it: a slider for height, a choice of three shapes (tall and skinny, classic cone, short and round), a slider for how full the branches are, a light colour picker (warm white, multicolour, icy blue), a light speed slider from steady to twinkling, and a button that drops snow outside the window. Add a \"Random tree\" button and a \"Save picture\" button that downloads what I see as an image. Use big, friendly buttons that work on a phone. Keep everything on one page with no sign-in and no outside accounts."
+    },
+    {
+      "label": "Printable name ornament",
+      "text": "Design a 3D-printable holiday ornament and give me a downloadable STL file. Make it a flat snowflake about 7 cm across and 4 mm thick, with the name [NAME] raised 1.5 mm on the front in a thick, rounded font that prints cleanly. Add a sturdy loop at the top for a hook, at least 3 mm thick. Avoid thin points that could snap. Show a 3D preview I can spin before I download, and let me type a different name and update it."
+    },
+    {
+      "label": "Variation for kids: decorate the tree",
+      "text": "Make a simple browser game where a child decorates a 3D tree. Put a tray of ornaments along the bottom (red balls, gold stars, candy canes, little snowmen, a paper chain) that can be tapped and then tapped onto the tree. Add an undo button, a \"lights on\" switch that dims the room, and a happy sparkle sound when the star goes on top, with a mute button. Big buttons, no reading needed, no ads, no links out of the page."
+    },
+    {
+      "label": "Small-business variation: build-a-box picker",
+      "text": "Build a one-page interactive picker for my shop, [SHOP NAME], so customers can plan a holiday gift box. Show a 3D gift box that opens when tapped. Beside it, list these items with their prices: [ITEM 1 – $PRICE], [ITEM 2 – $PRICE], [ITEM 3 – $PRICE], [ITEM 4 – $PRICE]. When a customer ticks an item, it appears in the box and a running total updates in Canadian dollars, before tax. Add a note under the total: \"Prices before tax. Ask us to confirm what's in stock.\" Use calm colours [YOUR BRAND COLOURS], and make it easy to use on a phone."
+    }
+  ],
+  "tips": [
+    "Small, specific change requests work better than one long list of fixes. If something breaks, ask Gemini to go back to the last version that worked.",
+    "Measure your ornament in the 3D printing program before printing. Ask Gemini to make the loop or letters thicker if anything looks fragile.",
+    "Double-check every price and item in the business version yourself before you share the link with customers.",
+    "Free Gemini users get the newer model when Gemini picks it for the task, so results can vary. Try the prompt again if the first page is plain."
+  ],
+  "tags": ["gemini", "christmas", "3d", "interactive", "business"]
+}
