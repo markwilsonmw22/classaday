@@ -1,0 +1,40 @@
+{
+  "slug": "decorate-your-profile-page-for-christmas",
+  "title": "Decorate your own profile page for Christmas: you, a giant screen and a string of lights",
+  "published": "2026-12-24T18:37:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT", "Kling"],
+  "summary": "Stand in front of a giant version of your social profile and decorate it for Christmas with lights, snow and ornaments, then make it move.",
+  "why": "Times Now reported on December 22, 2026 that a Christmas trend has people using Gemini (Nano Banana) and ChatGPT to show themselves decorating their Instagram profile for the holidays. The article's method is a clear full-length photo, a festive image of you in front of your profile shown as a big screen, then a short video of you adding lights and snow.",
+  "steps": [
+    "Take a screenshot of your own profile page if you want the grid to show your real photos. Crop out your follower counts if you prefer.",
+    "Pick a clear, full-length photo of yourself. Upload it, and the screenshot if you have one, to Gemini or ChatGPT with the main prompt.",
+    "When you like the picture, use the video prompt in an image-to-video tool to make a short clip.",
+    "Post it on Christmas Day, and say it was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: decorating the profile",
+      "text": "Use the person in my photo and keep their face, hair, skin tone, build and clothes exactly the same. Add a cosy red knit sweater over their outfit only if it fits. Show them standing in a warm living room in front of a huge glowing screen, taller than they are, that shows a social media profile page: a round profile picture of them at the top, a short bio line that says \"Merry Christmas from me\", and a grid of nine photos below. If I uploaded a screenshot, use those nine photos in the grid; if not, fill it with soft winter scenes. The person is reaching up to hang a string of warm fairy lights across the top of the screen. Paper snowflakes stick to the corners, a little snow sits on top of the frame like a roof, and a small decorated tree stands beside it. Warm golden light, soft focus in the background, vertical 4:5. No app names, no logos, no follower numbers."
+    },
+    {
+      "label": "Variation: the 6-second clip",
+      "text": "Vertical 9:16 video, about 6 seconds, from my picture of the person in front of the giant profile screen. Keep their face and clothes exactly the same. They tap the screen once and snowflakes start falling inside it, across the photo grid. Then they hang one red ornament on the corner of the screen, step back and turn to the camera with a proud smile. The fairy lights twinkle on. Slow, smooth camera push-in. No text, no logos."
+    },
+    {
+      "label": "Variation: family or pets",
+      "text": "Use the people and pets in my photo and keep every face, fur colour and marking exactly the same. Show them in front of a huge glowing screen showing a profile page with a round family photo at the top and a grid of nine winter photos below. One adult lifts a child up to place a gold star on top of the screen, the dog sits wearing a tiny scarf, and the cat bats at a dangling string of lights. Cosy living room, warm light, vertical 4:5, no app names, no logos, no numbers."
+    },
+    {
+      "label": "Variation for a small business: shop profile dressed for the holidays",
+      "text": "Use the person in my photo and keep their face and clothes the same. Show them inside our [type of business, for example a bakery, salon or gift shop], standing beside a huge glowing screen that shows our shop's profile page: a round picture of our storefront, the name \"[Shop name]\" in plain lettering, a bio line that says \"[Holiday hours · Dec 24 to Jan 2]\" and a grid of nine photos of our products. They are wrapping a red ribbon around the screen like a gift and tying a bow. Warm shop lights, a few pine branches, vertical 4:5. No other text, no app names, no logos."
+    }
+  ],
+  "tips": [
+    "Crop your follower and post counts out of the screenshot before you upload it, so the picture doesn't show numbers you'd rather keep private.",
+    "If the tool adds a real app's logo or name, ask it again to 'remove all logos and app names'.",
+    "Check the bio line spelling. Short lines of three or four words come out cleanest.",
+    "Use only photos of people who agreed to be in it."
+  ],
+  "tags": ["christmas", "profile", "image-to-video", "selfie", "business"]
+}

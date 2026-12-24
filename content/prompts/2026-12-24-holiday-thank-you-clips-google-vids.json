@@ -1,0 +1,40 @@
+{
+  "slug": "holiday-thank-you-clips-google-vids",
+  "title": "Holiday thank-you clips in Google Vids: one short video for each host, before the free offer ends",
+  "published": "2026-12-24T18:37:00Z",
+  "kind": "video",
+  "tools": ["Google Vids", "Gemini"],
+  "summary": "Use Google Vids' bigger free allowance to send a short, personal thank-you video to each person who hosted, cooked or gave you a gift this season.",
+  "why": "On December 16, 2026, Google said anyone with a Google account can make up to 25 AI videos in Google Vids at no cost until January 31, 2027, up from four a month, using its Omni 2.1 Flash video model and Lyria 3.5 for music. That is enough for a whole family's worth of thank-you notes, which is a new twist on our earlier Vids pack.",
+  "steps": [
+    "Make a list of the people you want to thank and one detail for each (the meal, the gift, the game night).",
+    "Open Google Vids at vids.new and start a new AI video. Paste the main prompt and fill in the brackets.",
+    "Add your own photo from the day if you like, then check the clip, the music and any captions before you share it.",
+    "Send each clip privately by message or email. It feels more personal than a group post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: thank-you to a host",
+      "text": "Make a warm 8-second vertical video thanking [name] for hosting [Christmas dinner / our holiday visit]. Start on a close-up of a candle-lit dinner table after the meal, with empty plates, a few crumbs and folded napkins. The camera slowly pulls back to show a cosy dining room with soft snow falling outside the window. Gentle acoustic music. Caption at the end in simple white letters: \"Thank you, [name]. Best [dish] ever.\" No logos, no other text."
+    },
+    {
+      "label": "Variation: thank-you for a gift",
+      "text": "Make an 8-second vertical video thanking [name] for the [gift, for example a knitted scarf]. Show the gift on a wooden table by a frosty window in morning light. Then show it in use: [the scarf wrapped around someone walking through a snowy park / the book open on a couch with a mug of cocoa]. Light, happy piano music. End caption: \"Thank you, [name]. I love it.\" No faces, no logos, no other text."
+    },
+    {
+      "label": "Variation: from a photo of the day",
+      "text": "Use my uploaded photo from the holiday and keep everyone's faces, clothes and the room exactly the same. Bring it gently to life for 8 seconds: the tree lights twinkle, people laugh and lean in a little closer, and a few flakes of snow drift past the window. Soft music. End caption: \"Thanks for a great [Christmas / holiday], [names].\" No logos, no other text."
+    },
+    {
+      "label": "Variation for a small business: thank-you to customers",
+      "text": "Make a 10-second vertical video for our [type of business, for example a café, florist or hair salon]. Show the shop at closing time on a snowy evening: warm lights inside, the counter tidy, a hand flipping the door sign. Then a slow pan across a few of our [products] on a shelf. Calm, cheerful music. End caption: \"Thank you for shopping local in 2026. See you in January.\" Leave room for our own logo, but don't draw one. No other text."
+    }
+  ],
+  "tips": [
+    "The offer ends January 31, 2027, so plan your list and make the clips before then.",
+    "Keep each caption to one short line. Long captions get garbled more often.",
+    "Use a photo only if everyone in it is happy to be in the video.",
+    "Watch each clip before you send it and redo any with odd hands, faces or spelling."
+  ],
+  "tags": ["google-vids", "video", "thank-you", "holiday", "business"]
+}
