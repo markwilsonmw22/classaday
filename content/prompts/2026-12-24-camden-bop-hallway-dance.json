@@ -1,0 +1,40 @@
+{
+  "slug": "camden-bop-hallway-dance",
+  "title": "Camden Bop: bouncy heel-toe slides and hip shifts down the hallway, solo or with your crew",
+  "published": "2026-12-24T00:44:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "CapCut"],
+  "summary": "One full-length photo becomes the bouncy Camden Bop: side-to-side hip shifts, heel-toe slides, a leg kick and a quick pivot, solo or with friends.",
+  "why": "Viral Remix's TikTok AI trend chart for December 22, 2026 ranks the 'Camden Bop Dance' fifth, at about 9,700 new videos a day, at its peak and up one place, described as a bouncy freestyle or hallway routine. The dance started on high school basketball courts in Camden, New Jersey, and draws on Jersey club dance. None of our earlier dance packs use this footwork-first style.",
+  "steps": [
+    "Pick a clear, full-length photo with your shoes in the frame: just you, or you and friends who said yes.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt. Set vertical 9:16 and about 10 seconds.",
+    "Make a few takes. Keep the one where the feet stay on the floor and faces don't change.",
+    "Add a Jersey club style beat or the trending sound in the app when you post, and say the clip was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: solo in the hallway",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the person in my photo and keep their face, hair, skin tone, build and outfit exactly the same. They stand in a long school hallway with lockers on both sides and bright ceiling lights. They do a loose, bouncy freestyle dance to a fast club beat: hips shift side to side, shoulders and arms bounce on every beat, feet do quick heel-toe slides to the left and right, one leg kicks out to the side, then a sharp pivot to face the other way and back again. Relaxed, confident face with a small grin. Steady camera at waist height, full body and shoes always in frame, no cuts, no text, no logos."
+    },
+    {
+      "label": "Variation: the whole crew in sync",
+      "text": "Vertical 9:16 video, about 12 seconds. Use the three people in my photo and keep every face, hairstyle, skin tone and outfit exactly the same. They stand in a row on an indoor basketball court with wooden floors and a scoreboard glowing behind them. They dance in perfect sync to a fast club beat: side-to-side hip shifts, bouncing arms, heel-toe slides one way then the other, a leg extension, then all three pivot at the same time and keep bouncing. At the end they freeze, look at the camera and nod once. Steady wide shot, full bodies and shoes in frame, no text, no logos."
+    },
+    {
+      "label": "Variation: winter driveway",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the person in my photo and keep their face and build exactly the same, dressed in a puffy winter coat, toque and boots. They dance on a freshly shovelled driveway at dusk, with snowbanks on both sides and warm house lights behind them. Bouncy freestyle to a fast beat: hip shifts side to side, heel-toe slides that leave little marks in the light snow, one leg kick, a quick pivot, then they lean on the shovel and grin at the camera. Their breath shows in the cold air. Steady camera, full body in frame, no text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the end-of-shift bop",
+      "text": "Vertical 9:16 video, about 10 seconds, inside our [type of business, for example a barbershop, café or sneaker shop], based on the photo of one or two team members. Keep their faces and work clothes exactly the same. After closing, with the chairs up and the lights half dimmed, they do a bouncy freestyle in the aisle: side-to-side hip shifts, heel-toe slides, a leg kick and a quick pivot. At the end one of them points to a small sign on the counter that says \"[SEE YOU TOMORROW]\". No other text, no logos."
+    }
+  ],
+  "tips": [
+    "This dance is all feet. Use a photo where your shoes are fully visible, or the tool may invent the footwork badly.",
+    "If the legs tangle, shorten the move list to three: hip shifts, heel-toe slides, then the pivot.",
+    "Say 'feet stay on the floor' if the tool keeps adding big jumps.",
+    "Only use photos of people who said yes. For the business version, check the sign text before you post."
+  ],
+  "tags": ["dance", "video", "friends", "image-to-video", "business"]
+}

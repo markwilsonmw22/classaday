@@ -1,0 +1,40 @@
+{
+  "slug": "twelve-grapes-under-the-table",
+  "title": "12 grapes under the table: your New Year's Eve photo, plus 12 little wish cards for 2027",
+  "published": "2026-12-24T00:44:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "Kling"],
+  "summary": "Turn your crew's photo into a cosy midnight shot under the dining table with bowls of grapes, then make 12 printable wish cards, one per grape.",
+  "why": "Trend Rundown's list of New Year's Eve TikTok trends for December 22, 2026 includes eating 12 grapes at midnight, one per month, while sitting under a table. The grapes come from an old Spanish custom, and the under-the-table part is a TikTok add-on said to bring luck in love. These prompts let you plan the photo and the wishes before the big night.",
+  "steps": [
+    "Pick a clear photo of you, or of family and friends who agreed. Faces facing the camera work best.",
+    "Paste the main prompt into ChatGPT or Gemini with the photo to make the under-the-table shot.",
+    "Use the wish card prompt to make 12 small cards, print them and put one beside each grape.",
+    "Optional: turn the photo into a short clip in an image-to-video tool, and say it was made with AI when you post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the midnight photo",
+      "text": "Use the people in my photo and keep their faces, hair, skin tones and builds exactly the same. Show them sitting cross-legged on the floor under a long wooden dining table, peeking out from under a white tablecloth that hangs down at the sides. Each person holds a small bowl of green grapes and is about to eat one, laughing. Party hats, a little gold confetti on the floor, warm string lights glowing above the table, and a wall clock in the background showing just before midnight. Cosy, candid flash-photo look, vertical 4:5, no text, no logos."
+    },
+    {
+      "label": "Variation: 12 printable wish cards",
+      "text": "Design a printable sheet of 12 small square cards, three across and four down, with dotted cut lines between them. Each card has the name of one month of 2027, from January to December, a tiny hand-drawn grape cluster, and a short, cheerful wish of up to eight words that fits that month in Canada (for example, skating in February or a first patio day in May). Keep the wishes simple and kind, no money or health promises. Cream background, deep green and gold ink, rounded friendly lettering. Spell every month correctly."
+    },
+    {
+      "label": "Variation: a 6-second clip",
+      "text": "Vertical 9:16 video, about 6 seconds, from my photo of the group under the table. Keep every face exactly the same. The camera starts at floor level outside the tablecloth, which lifts slowly to reveal the group inside, all chewing grapes as fast as they can with cheeks puffed out. On the last beat they burst out laughing and throw a little gold confetti. Warm string-light glow, no text, no logos."
+    },
+    {
+      "label": "Variation for a small business: grape kit poster",
+      "text": "Design a vertical 4:5 poster for our [type of business, for example a grocer, café or bakery] about our New Year's Eve grape kits. Show a small kraft paper box with 12 green grapes in a clear cup, a folded card that says \"12 GRAPES, 12 WISHES\" and a gold ribbon, sitting on a white tablecloth with soft gold confetti. Headline: \"[GRAPE KITS FOR MIDNIGHT]\". Smaller line: \"[Pick up by Dec 31 · price]\". Clean, festive, lots of space around the text. No other text, no logos."
+    }
+  ],
+  "tips": [
+    "Whole grapes are a choking risk for young kids. Cut them into quarters for little ones, and nobody should eat them lying down.",
+    "Seedless grapes make the 12-in-12-seconds part much easier.",
+    "If the tool puts people on top of the table, say 'sitting on the floor underneath the table' twice.",
+    "Check the spelling of all 12 months on the wish cards before you print."
+  ],
+  "tags": ["new-year", "family", "printable", "photo-edit", "business"]
+}
