@@ -1,0 +1,40 @@
+{
+  "slug": "jingle-bell-brazil-family-line-dance",
+  "title": "Jingle Bell Brazil: your family in a row by the tree, arm swings, chest taps and a deep bend",
+  "published": "2026-12-24T12:38:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "CapCut"],
+  "summary": "One group photo becomes the bouncy Jingle Bell Brazil dance: three or more of you in a row, arm swings, chest taps, quick steps and a big bend.",
+  "why": "Virlo's TikTok tracker lists the Jingle Bell Rock Brazil dance as still rising on December 24, 2026, with 149 creators posting it in the past week (up from 76) and about 220 million views across the videos it scanned. New Engen's December 2026 trend list, updated December 18, describes groups of three or more in matching pyjamas, families and coworkers doing it by the tree or under string lights, including animated versions.",
+  "steps": [
+    "Pick a clear, full-length photo of three to five people standing side by side, with everyone's shoes in the frame. Only use people who said yes.",
+    "Open an image-to-video tool, upload the photo and paste the main prompt. Set vertical 9:16 and about 10 seconds.",
+    "Make a few takes. Keep the one where everyone moves together and nobody's face changes.",
+    "Add the trending sound in the app when you post, and say the clip was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the family by the tree",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the people in my photo and keep every face, hairstyle, skin tone, build and outfit exactly the same. They stand side by side in a row in a cosy living room, with a lit Christmas tree and warm string lights behind them. They dance in perfect sync to a fast, bouncy holiday beat: arms swing forward and back, two quick taps on the chest, small quick steps left and right, then everyone bends forward deep at the knees and pops back up with a big smile. Light, happy energy, a few small laughs. Steady camera at chest height, all bodies and feet in frame, no cuts, no text, no logos."
+    },
+    {
+      "label": "Variation: matching pyjamas",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the people in my photo and keep their faces and builds exactly the same, now all dressed in matching red-and-white plaid pyjamas and fuzzy socks. They line up on the hallway rug on Christmas morning, with opened wrapping paper on the floor. They do a bouncy synced routine: arm swings, two chest taps, quick side steps, a hip sway, then a deep bend together and a pop back up. The youngest one is half a beat late and giggles. Steady wide shot, full bodies in frame, no text, no logos."
+    },
+    {
+      "label": "Variation: snowy street at night",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the people in my photo and keep every face and build exactly the same, dressed in winter coats, toques and boots. They stand in a row on a snowy sidewalk at night, with houses covered in coloured lights behind them and light snow falling. They dance in sync to a fast holiday beat: arm swings, chest taps, quick steps, a hip sway and a deep bend, and their breath shows in the cold air. At the end they all point at the camera at once. Steady camera, full bodies in frame, no text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the team in holiday sweaters",
+      "text": "Vertical 9:16 video, about 10 seconds, inside our [type of business, for example a bakery, gym or salon], based on the photo of the team members who agreed to be in it. Keep their faces and builds exactly the same, each in a cheerful knit holiday sweater. They line up in front of the counter, decorated with garland and small lights, and dance in perfect sync: arm swings, two chest taps, quick side steps and a deep bend. At the end they hold up a small sign that says \"[OUR HOLIDAY HOURS]\". No other text, no logos."
+    }
+  ],
+  "tips": [
+    "Three to five people works best. With more, tools tend to blur faces at the edges.",
+    "If arms tangle, cut the move list down to arm swings, chest taps and the bend.",
+    "Put the shortest person in the middle so the row looks even when everyone bends.",
+    "Want the real thing too? Film your family doing it once, then post the AI version and the real one side by side."
+  ],
+  "tags": ["dance", "christmas", "family", "image-to-video", "business"]
+}

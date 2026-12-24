@@ -1,0 +1,40 @@
+{
+  "slug": "copy-the-elf-toy-toss-pose-game",
+  "title": "Copy the elf: toss a stuffed toy, and everyone freezes in the pose it lands in",
+  "published": "2026-12-24T12:39:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "ChatGPT", "Gemini"],
+  "summary": "The holiday version of the toy-toss pose game: someone throws a plush elf or monkey, and the whole room copies its landing. Play it for real, or make an AI clip.",
+  "why": "New Engen's December 2026 TikTok trend list, updated December 18, includes the Copy the Monkey challenge: one person tosses a stuffed monkey and everyone drops into the exact pose it lands in, with creators swapping in a holiday elf doll for December. A December 21 post on a family blog says the elf version has turned it from a classroom game into a family one.",
+  "steps": [
+    "Play it for real first: pick a soft toy, one person tosses it onto the floor or couch, and everyone copies the landing as fast as they can. Film it wide so everyone fits.",
+    "For an AI version, take a group photo of the people who agreed, plus a photo of your toy, and paste the main prompt into an image-to-video tool.",
+    "Use the printable prompt to make a judge's scorecard, so someone can crown the best copy.",
+    "Post the real round, the AI round, or both, and say which one was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the toss and the freeze",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the people in my first photo and keep every face, hairstyle, skin tone, build and outfit exactly the same. Use the soft toy from my second photo and keep it exactly the same. Cosy living room with a lit Christmas tree. One person tosses the toy high in the air. It lands on the rug in a twisted pose: on its side, one arm up over its head, one leg bent. Everyone rushes to copy it, flopping onto the floor and couch in the same twisted pose, then freezes completely still for two seconds while trying not to laugh. One person wobbles and cracks up. Steady wide camera, everyone in frame, no text, no logos."
+    },
+    {
+      "label": "Variation: ten silly landings to try",
+      "text": "We're playing the toy-toss pose game over the holidays: someone throws a stuffed toy and everyone copies how it lands. Write 10 short, funny descriptions of poses a floppy plush toy could land in, each under 12 words, like 'face down, both arms straight out like a starfish'. Keep every pose safe for kids and grandparents: no headstands, no jumping, nothing on stairs or furniture edges. Add a funny name for each pose and a one-line caption I can put on screen."
+    },
+    {
+      "label": "Variation: printable judge's scorecard",
+      "text": "Make a printable scorecard on letter-size paper for a family pose-copying game. Title at the top: \"Copy the Elf: Official Judge\". Below, a simple table with columns for Player, Speed, Accuracy, Commitment and Laughs, with 8 empty rows, plus a small box at the bottom that says \"Best copy of the night\". Cheerful holiday style with red, green and gold, a little cartoon plush elf in the corner and plenty of white space so it prints cleanly. Spell every word exactly as written. No logos."
+    },
+    {
+      "label": "Variation for a small business: toss the shop's plush",
+      "text": "Vertical 9:16 video, about 10 seconds, inside our [type of business, for example a café, toy store or dental office], based on the photo of the team members who agreed to be in it and a photo of our own plush toy or mascot. Keep their faces, work clothes and the plush exactly the same. At the holiday party, one person tosses the plush onto the counter. It lands sitting crooked with one arm up. The whole team copies the pose behind the counter and freezes, then bursts out laughing. At the end, a small sign on the counter reads \"[HAPPY HOLIDAYS FROM OUR TEAM]\". No other text, no logos."
+    }
+  ],
+  "tips": [
+    "Use a soft toy that flops, not a stiff figure. The weirder it lands, the funnier the copy.",
+    "Toss it onto a rug or couch, not near the tree, the stairs or anything breakable.",
+    "Let little ones and grandparents copy from a chair. Commitment counts more than flexibility.",
+    "Use your own toy or a plain one. Keep store brand names and characters out of your prompts."
+  ],
+  "tags": ["game", "christmas", "family", "image-to-video", "business"]
+}
