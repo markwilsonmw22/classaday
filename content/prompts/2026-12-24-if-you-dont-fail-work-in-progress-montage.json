@@ -1,0 +1,40 @@
+{
+  "slug": "if-you-dont-fail-work-in-progress-montage",
+  "title": "\"If you don't fail…\": your messy work-in-progress clips, ending on the finished piece",
+  "published": "2026-12-24T06:45:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT", "Gemini", "Claude", "Kling"],
+  "summary": "Show the wobbly first tries, the redo and the mess, with short words on screen, then land on the finished result. AI helps you plan the shots and the captions.",
+  "why": "Chatfuel's weekly Instagram Reels report for December 15 to 21, 2026 lists \"If you don't fail, you're not even trying\": a short speech plays while its words appear on screen in small groups over clips of unfinished work, and the last line lands on a finished result. Later's Reels trend list for December 18 also has it, as a montage of work in progress, like building a business or learning a skill.",
+  "steps": [
+    "Pick one thing you made or learned this year: a recipe, a craft, a skill, a renovation or a piece of work.",
+    "Use the main prompt to plan 5 to 7 short shots, from the messiest try to the finished piece.",
+    "Film the shots (or gather old clips from your camera roll), 1 to 2 seconds each, and save the best finished shot for last.",
+    "Add the trending sound from the app's library, put your on-screen words in small groups, and post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: plan the montage",
+      "text": "I'm making a short vertical Reel about learning or making [WHAT YOU MADE OR LEARNED] this year. It shows unfinished work and failed tries, then ends on the finished result. Plan 6 shots, each 1 to 2 seconds long, in order from the messiest first try to the finished piece. For each shot, tell me what to film, where to point the camera, and one small detail that makes it look honest, like crumbs, tape or a crossed-out note. The last shot should be the cleanest, proudest moment. Plain English, short lines."
+    },
+    {
+      "label": "Variation: write my own on-screen words",
+      "text": "Write the on-screen words for a 10-second work-in-progress Reel in my own voice, not quotes from anyone famous. The message is that failing a lot means you're really trying. Split the words into 6 small groups of 2 to 5 words, one group per shot, building up to a final short line that lands on the finished result. Give me 3 different versions: one warm, one funny, one very short. Canadian spelling."
+    },
+    {
+      "label": "Variation: bring an old photo of the mess to life",
+      "text": "Vertical 9:16 video, about 4 seconds, from my photo of an unfinished project on my work table. Keep every object exactly as it is in the photo. The camera pushes in slowly while a hand reaches in and adjusts one small piece, then pauses. Natural window light, a little dust in the air, realistic, calm. No text, no logos, no extra people."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "I run [TYPE OF BUSINESS]. Plan a 6-shot work-in-progress Reel that shows how one real product or job goes from rough start to finished, for example a cake that cracked before the final version, or a sign that got repainted. For each shot, tell me what to film in 1 to 2 seconds. Then write 6 short on-screen lines in a friendly, honest tone and a closing caption with one question for viewers. Don't invent customer numbers, reviews or results."
+    }
+  ],
+  "tips": [
+    "Real mess works better than staged mess. Old clips from your camera roll are perfect.",
+    "Keep each clip short. Change the shot each time a new group of words appears.",
+    "Use the sound from the app's library rather than copying the speech's words. Business accounts should check the sound is cleared for them.",
+    "If you add an AI clip, say it was made with AI when you post."
+  ],
+  "tags": ["video", "motivation", "before-after", "reels", "business"]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "new-years-eve-gesture-transition",
+  "title": "New Year's Eve transition: film the plain half now, then snap into your party look at midnight",
+  "published": "2026-12-24T06:50:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT", "Gemini", "Kling"],
+  "summary": "Film an everyday clip now that ends on one gesture, then start from it on New Year's Eve in your party look. AI helps you plan and preview it.",
+  "why": "Chatfuel's weekly Instagram Reels report for December 15 to 21, 2026 lists the New Year's Eve transition: film an everyday version now that ends on a gesture, then on the day go back to the same spot, start from that gesture, and cut to the party look. Our earlier \"Day to night in the driver's seat\" pack is one swipe in a car; this one is a two-part plan you shoot a week apart.",
+  "steps": [
+    "Use the main prompt to pick your spot, your framing and one clear gesture, like a finger snap, a hair flip or pulling a scarf over the lens.",
+    "This week, film the everyday half (pyjamas, snow shovel, dishes) and end on the gesture. Mark where your phone stood with a bit of tape.",
+    "Optional: preview your party look with the photo prompt so you know what to wear.",
+    "On New Year's Eve, set the phone on the same mark, start mid-gesture in your party look, and join the two clips at the gesture."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: plan both halves",
+      "text": "Help me plan a two-part New Year's Eve transition video. Part 1 I film this week: an everyday moment at home in winter. Part 2 I film on New Year's Eve: the same spot, in my party look. My space is [DESCRIBE THE ROOM OR SPOT] and I'll be [ALONE / WITH A FRIEND / WITH MY FAMILY]. Suggest 3 ideas. For each, give the everyday action, the gesture that links the two halves, the party moment that follows, where to put the phone and how high, and one thing to keep the same in both clips so the cut looks smooth. Keep it simple and safe indoors."
+    },
+    {
+      "label": "Variation: preview the party look from my photo",
+      "text": "Use the person in my photo and keep their face, hair, skin tone and build exactly the same. Keep the same room and camera angle as the photo. Change only the outfit and lighting: [DESCRIBE YOUR PARTY OUTFIT, for example a black velvet top and gold earrings], warm gold string lights, a little silver confetti in the air, and a glow like it's just before midnight. Same pose as the photo. Vertical 9:16, realistic, no text, no logos."
+    },
+    {
+      "label": "Variation: an AI-made back half",
+      "text": "Vertical 9:16 video, about 4 seconds, from my photo of me in my everyday clothes at home. Keep my face and the room exactly the same. I snap my fingers once, and on the snap there's a quick flash of gold light. After the flash I'm in the same spot in a sparkly party outfit, holding a party popper, and gold confetti falls as I laugh at the camera. Steady camera, warm string-light glow, no text, no logos."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "I run [TYPE OF BUSINESS, for example a salon, florist or bakery]. Plan a New Year's Eve transition Reel: part 1 is an ordinary working moment we film this week, ending on one gesture; part 2, filmed on December 31, starts from that same gesture and shows our space or product in full party mode. Give me 3 ideas, a short caption for each with our real hours on Dec 31 as [HOURS], and one closing line. Don't invent offers, prices or customer numbers."
+    }
+  ],
+  "tips": [
+    "Tape a mark on the floor and note your phone height. The cut only works if the frame matches.",
+    "Film the everyday half now, while the light and the room are easy to repeat.",
+    "Start the second clip a beat before the gesture ends, then trim both clips at the same moment.",
+    "If you use an AI clip or a restyled photo, say so when you post."
+  ],
+  "tags": ["new-year", "transition", "video", "image-to-video", "business"]
+}

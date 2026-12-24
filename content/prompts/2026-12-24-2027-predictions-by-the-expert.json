@@ -1,0 +1,40 @@
+{
+  "slug": "2027-predictions-by-the-expert",
+  "title": "2027 predictions, by the expert: one fun forecast each from you, your crew or your team",
+  "published": "2026-12-24T06:55:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Each person makes one confident prediction for next year about what they know best. AI helps you write short, playful forecasts and labels.",
+  "why": "Chatfuel's weekly Instagram Reels report for December 15 to 21, 2026 lists \"2027 predictions, by the expert\": each team member says one prediction for next year to the camera, with a reference photo in the corner, ending on a prediction you can book clients for in January. It works just as well for families and friend groups, with each person as the \"expert\" in their own small world.",
+  "steps": [
+    "List who's in it and what each person is the \"expert\" on, like the family baker, the hockey parent or the shop's colour specialist.",
+    "Paste the list into the main prompt and pick one prediction per person.",
+    "Film each person saying their line straight to the camera in 3 to 5 seconds, with a small photo of the topic in the corner.",
+    "Put their name and \"expert in…\" label on screen, end on your best prediction, and ask viewers for theirs."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: one prediction each",
+      "text": "We're making a fun \"2027 predictions, by the expert\" Reel. Here are the people and what each one is the expert on: [NAME: TOPIC, NAME: TOPIC, ...]. Write 3 short predictions for each person, each under 15 words, in a confident, playful tone, as if they're a TV expert. Keep them light and about everyday life: food, hobbies, home, weather, pets, style. No predictions about money, health, elections or real people. Also write a short on-screen label for each person, like 'Dad, expert in winter tires'."
+    },
+    {
+      "label": "Variation: the family edition",
+      "text": "Write 10 playful 2027 predictions a family might make at the dinner table, each from a different 'expert': the kid who knows dinosaurs, the grandparent who knows gardening, the teen who knows music, the dog (spoken by its owner), and so on. Each prediction under 15 words, kind and funny, set in Canada, for example about snow days, cottage season or the first patio day. Suggest a reference photo for the corner of each shot."
+    },
+    {
+      "label": "Variation: make the corner pictures",
+      "text": "Make a small square illustration for the corner of a video about a 2027 prediction. Topic: [THE TOPIC, for example sourdough bread, winter tires, houseplants]. Simple, bright, friendly flat style on a plain off-white background, with a thick rounded outline so it reads well when small. One object only, centred, no text, no logos."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "I run [TYPE OF BUSINESS] with [NUMBER] people on the team. Their roles are: [ROLES]. Write one 2027 prediction for each person about trends in their own area of the work, each under 15 words, confident and friendly, things a customer would find useful or fun. Make the last one a prediction that naturally leads to booking with us in January, without fake urgency, made-up discounts or customer numbers. Add an on-screen label for each person and a closing caption with one question."
+    }
+  ],
+  "tips": [
+    "One prediction per person keeps it quick. Three to six people is plenty.",
+    "Look straight at the lens and say it like you're sure. That's the joke and the charm.",
+    "Only include people who agreed to be in it, and keep kids' last names and schools off screen.",
+    "Keep predictions playful. Skip anything about money, health or real people."
+  ],
+  "tags": ["text", "new-year", "2027", "reels", "business"]
+}
