@@ -1,0 +1,40 @@
+{
+  "slug": "not-right-now-honey-zoom-out-reveal",
+  "title": "\"Not right now, honey\": start on a tight crop, then pull back to show the whole look",
+  "published": "2026-12-25T12:36:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Veo"],
+  "summary": "Open on a close crop with a shy line of text, then the camera pulls back to reveal the full outfit, room or product. AI writes the lines and smooths the zoom.",
+  "why": "Later's Instagram Reels trend list, updated December 25, 2026, adds \"Not right now honey\": a bait-and-switch that opens on a cropped photo with a line like \"I don't think I look great in this photo\", then zooms out to reveal the full picture. Later says it suits couples, friends and brands with an outfit to show off. Holiday party outfits make it a good fit this week.",
+  "steps": [
+    "Take one real, full-length photo you're proud of: your holiday outfit, a couple or friends shot, a decorated room or a product display. Stand back so there is space around you.",
+    "Use the first prompt to pick a modest, funny opening line. Keep it short enough to read in two seconds.",
+    "Bring the full photo into an image-to-video tool with the zoom prompt. It starts tight on one small detail and pulls back to the whole picture. Set vertical 9:16, about 5 to 6 seconds.",
+    "Put your opening line on screen for the tight part, then let the reveal play with no text. Add the trending sound in the app."
+  ],
+  "prompts": [
+    {
+      "label": "Step 1: the opening line",
+      "text": "I'm making a short Reel. It opens on a tight crop of one small detail of a photo, then zooms out to reveal the whole thing. The full photo shows: [DESCRIBE IT, for example me in a new green holiday suit by the tree]. Give me 10 short opening lines, each under 10 words, where I play it down or sound unsure, so the reveal feels like a fun surprise. Keep them light and kind, never mean about my body or anyone else. Canadian spelling."
+    },
+    {
+      "label": "Main prompt: the slow pull-back",
+      "text": "Vertical 9:16 video, about 6 seconds, from my photo. Start very close on one small detail: [THE DETAIL, for example the cuff of my sleeve or the top of the tree]. Hold for one second. Then the camera pulls back smoothly and steadily until the whole photo is in view, ending on the full look. Keep my face, body, clothes and the room exactly as they are in the photo. Do not add people, objects, text or logos. Soft, natural light, no shaking, no cuts."
+    },
+    {
+      "label": "Variation: the couple or friends version",
+      "text": "Vertical 9:16 video, about 6 seconds, from our photo. Start close on just one of us, cropped so only a shoulder and half a smile show. Then the camera pulls back smoothly to reveal everyone in the photo, all dressed up and posing together. Keep every face and outfit exactly as in the photo, and do not add anyone. Warm evening light, steady movement, no text, no logos."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "Vertical 9:16 video, about 6 seconds, from my product photo. Start close on one small, plain-looking corner of [THE PRODUCT OR DISPLAY, for example a single knitted mitten on a shelf]. Hold for one second, then pull back smoothly to reveal the full display at its best, neatly styled and well lit. Keep the products exactly as they look in the photo, so customers get what they see. No added items, no text, no logos."
+    }
+  ],
+  "tips": [
+    "Start from a real photo of yourself and keep the prompt strict about not changing your face or outfit. The fun is in the real reveal.",
+    "Pick an opening detail that gives nothing away: a sleeve, a shoe, a bit of wall.",
+    "No video tool handy? Most phone editors can do a slow zoom-out on a still photo in a few taps.",
+    "Only include friends or family who said yes to being in it."
+  ],
+  "tags": ["reveal", "outfits", "image-to-video", "reels", "business"]
+}

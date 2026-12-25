@@ -1,0 +1,40 @@
+{
+  "slug": "whats-it-like-being-married-to-ask-them",
+  "title": "\"What's it like being married to a…?\": flip the question to show off what you built",
+  "published": "2026-12-25T12:36:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Someone asks what it's like being married to a person with a big job. Your answer flips it: you're the one with the job. AI writes the question, the comeback and the proof shots.",
+  "why": "Later's Instagram Reels trend list, updated December 25, 2026, adds \"What's it like being married to a…?\": on-screen text asks what it's like being married to, say, a surgeon or an influencer, and the answer is \"How should I know? Ask him.\" Later calls it a flex for women building their careers and says it works for any business owner who wants to show what they've built.",
+  "steps": [
+    "Pick the job or title that is really yours: baker, nurse, shop owner, coach, apprentice electrician.",
+    "Use the main prompt to write the question line, the comeback and a short list of quick proof shots of you at work.",
+    "Film 3 to 5 clips of 1 to 2 seconds each: you at work, your tools, your finished work, your workspace.",
+    "Put the question on screen over the first clip, the comeback over the next, then let the proof shots play. Add the trending sound in the app."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: question, comeback and shots",
+      "text": "I'm making a short Reel in the \"What's it like being married to a…?\" format, where the joke is that the person with the big job is me. My real job or title is: [YOUR JOB]. Write: 1) the on-screen question, under 10 words; 2) five versions of a short, playful comeback that makes clear the job is mine, under 10 words each (for example \"How should I know? Ask him.\" swapped to fit my life); 3) five ideas for 1 to 2 second proof shots of me at work. Keep it warm and funny, not mean about my partner or anyone else. Only use details I gave you. Canadian spelling."
+    },
+    {
+      "label": "Variation: not married? Use your own setup",
+      "text": "Rewrite the \"What's it like being married to a…?\" Reel idea for someone who isn't married. My setup is: [FOR EXAMPLE dating, living with a roommate, being a twin, being the eldest kid]. My job or big project is: [YOUR JOB OR PROJECT]. Give me 5 question lines and 5 comebacks that land the same twist, each under 10 words, light and friendly."
+    },
+    {
+      "label": "Variation: the proof shot list",
+      "text": "Make me a shot list for 5 quick clips, 1 to 2 seconds each, that show what it looks like to be a [YOUR JOB] on a normal day. For each clip, tell me what's in frame, where to put the phone, and one small movement that makes it feel alive (a hand pouring, a door opening, a tool being picked up). No faces of clients or customers, no private paperwork or screens in view."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "I own [TYPE OF BUSINESS] in [TOWN] and want to use the \"What's it like being married to a…?\" Reel to show I built it. Write 5 question and comeback pairs that name my business type, each under 10 words. Then suggest 4 proof shots that show real parts of my work (opening up, making, packing, serving) and one closing caption that invites people to visit. Use only facts I gave you: no made-up awards, sales, customer numbers or reviews."
+    }
+  ],
+  "tips": [
+    "The comeback works best when it's deadpan. Say it, or show it as text, and move straight to the proof.",
+    "Keep it about your own work. Your partner can join in on camera if they want to, but don't post them without asking.",
+    "Real details beat big titles: flour on your sleeve says baker better than any caption.",
+    "Keep client faces, addresses and paperwork out of shot."
+  ],
+  "tags": ["text", "reels", "instagram", "careers", "business"]
+}

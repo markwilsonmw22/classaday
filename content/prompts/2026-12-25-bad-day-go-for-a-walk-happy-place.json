@@ -1,0 +1,40 @@
+{
+  "slug": "bad-day-go-for-a-walk-happy-place",
+  "title": "\"Had a bad day, maybe I should go for a walk\": a grumpy start that lands on your happy place",
+  "published": "2026-12-25T12:36:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Runway"],
+  "summary": "Show a small, relatable rough day, head out for a walk, then cut to the thing that always fixes it: a favourite spot, a treat, or your own shop.",
+  "why": "Later's Instagram Reels trend list, updated December 25, 2026, adds \"Had a bad day, maybe I should go for a walk\": creators turn a relatable rough patch into a playful transition that lands on something they love, like a favourite find, their business or a product. Later says the feel-good format suits small businesses. After the holiday rush, a lot of people can relate.",
+  "steps": [
+    "Use the first prompt to pick one small, funny \"bad day\" moment and the happy place you'll walk to. Keep it light: burnt cookies, a dead phone, a lost mitten.",
+    "Film yourself acting out the bad moment in 2 to 3 seconds, then grabbing your coat and heading out the door.",
+    "For the arrival, film the real place, or turn a real photo of it into a short clip with the walk prompt. Set vertical 9:16, about 5 seconds.",
+    "Put the line \"had a bad day, maybe I should go for a walk\" on screen at the start, cut on the door closing, and add the trending sound in the app."
+  ],
+  "prompts": [
+    {
+      "label": "Step 1: plan the bad day and the fix",
+      "text": "I'm making a funny 10-second Reel: a small bad-day moment, then I go for a walk and end up at my happy place. My happy place is: [YOUR SPOT, for example the bakery on my street, the skating rink, my favourite bookshop]. Give me 8 short, harmless bad-day moments that fit a Canadian winter, each one shot in under 3 seconds at home. Then give me 3 ways to end the clip at my happy place, and one short caption for each. Keep it light: no injuries, no work drama about real people."
+    },
+    {
+      "label": "Main prompt: the walk to your happy place",
+      "text": "Vertical 9:16 video, about 5 seconds, from my photo of [THE PLACE]. The camera moves forward at walking pace along a snowy sidewalk toward the front of the place, as if I've just walked around the corner. Warm light glows from the windows, a few soft snowflakes fall, and the mood lifts from grey to cosy. End on the front door or the best view of the place. Keep the building exactly as in my photo. No people's faces in focus, no text, no logos or signs added."
+    },
+    {
+      "label": "Variation: the treat close-up ending",
+      "text": "Vertical 9:16 video, about 4 seconds, from my photo of [THE TREAT, for example a hot chocolate with whipped cream]. Start slightly out of focus, then snap into sharp focus with a gentle push in, as steam rises and a little light catches the cup. Warm, happy colours. Keep the treat exactly as in my photo. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "I run [TYPE OF BUSINESS] in [TOWN]. Write 5 ideas for a \"had a bad day, maybe I should go for a walk\" Reel where a customer's small, relatable bad day ends at our place. Each idea: the bad-day moment (under 3 seconds, harmless and funny), the walk, and the happy ending showing something we really sell or do. Add one friendly caption for each. No fake urgency, no made-up discounts, no customer numbers or reviews."
+    }
+  ],
+  "tips": [
+    "The bad day should be small and silly. The bigger the smile at the end, the better it works.",
+    "Use a real photo of the real place, so the clip shows what people will actually find there.",
+    "Keep strangers out of focus, or film when the place is quiet.",
+    "If you use the sound in an ad, Later notes that trending audio isn't royalty-free. Pick a sound from the app's royalty-free library instead."
+  ],
+  "tags": ["relatable", "transition", "reels", "winter", "business"]
+}
