@@ -1,0 +1,40 @@
+{
+  "slug": "travel-wrapped-spinning-globe",
+  "title": "Your 2026 Travel Wrapped: a spinning globe with every trip drawn as a glowing flight path",
+  "published": "2026-12-25T06:37:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Veo"],
+  "summary": "List your 2026 trips, let AI add up the distances, then turn them into a spinning 3D globe with glowing flight paths and a stats card.",
+  "why": "Virlo's TikTok tracker, updated December 25, 2026, lists \"2026 Travel Wrapped\" as a fresh format first seen December 7, with 55 creators posting it in the past week (up from 14 the week before). People recap the year's trips, often with a 3D globe animation that shows flight paths and distances between cities. Our version uses AI to tally the numbers and build the globe from your own list.",
+  "steps": [
+    "Write down every trip you took in 2026: the cities, the month, and how you got there (plane, train, car or ferry). Road trips and visits home count.",
+    "Paste the list into ChatGPT or Gemini with the first prompt. Check the totals it gives you before you use them, and fix any city it got wrong.",
+    "Use the globe prompt in an image tool to make a still, then bring that picture into an image-to-video tool with the video prompt. Set vertical 9:16, about 8 to 10 seconds.",
+    "Post the globe clip first and the stats card last. Add the trending sound in the app and say the globe was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Step 1: tally your year",
+      "text": "Here are the trips I took in 2026, in order: [LIST EACH TRIP AS: MONTH, FROM CITY, TO CITY, HOW I TRAVELLED]. Make me a short travel recap. Give me: the total number of trips, the number of cities and countries, a rough total distance in kilometres (say it is an estimate), my longest trip, my shortest trip, my busiest month, and one funny stat based only on what I told you. Keep each line under ten words so it fits on a phone screen. Use Canadian spelling."
+    },
+    {
+      "label": "Main prompt: the spinning globe",
+      "text": "Vertical 9:16 image. A 3D globe floating in a dark navy space, lit softly from one side, with clean pale land and deep blue oceans. Thin glowing arcs connect these cities in order: [YOUR CITIES IN ORDER]. Each arc is a bright warm gold line that lifts off the surface like a flight path, with a small glowing dot at every city and the city name in small, clean white letters next to it. My home city, [HOME CITY], has a slightly bigger dot with a soft ring around it. Across the top in bold, simple white letters: \"MY 2026 TRAVEL WRAPPED\". No logos, no airline names, no other text."
+    },
+    {
+      "label": "Video prompt: bring the globe to life",
+      "text": "Vertical 9:16 video, about 8 seconds, from my globe image. The globe turns slowly. The gold flight paths draw themselves one at a time, in order, each one shooting from city to city like a comet trail, with a small pulse of light when it lands. As the last path finishes, the camera pulls back a little so the whole route is visible, then the globe settles and glows. Keep every city name and the title text sharp and readable. Smooth, calm motion, no cuts, no extra text, no logos."
+    },
+    {
+      "label": "Variation for a small business: where our orders went",
+      "text": "Vertical 9:16 image. A 3D globe in a soft dark blue space. Thin glowing gold arcs start from our home city, [YOUR CITY], and reach out to the places we shipped to or the events we travelled to in 2026: [LIST OF CITIES OR PROVINCES]. A small glowing dot marks each place, labelled in small white letters. Across the top in bold white letters: \"WHERE [YOUR BUSINESS NAME] WENT IN 2026\". At the bottom, one line: \"Thank you for a great year\". No logos, no other text. Only use places you really shipped to or visited."
+    }
+  ],
+  "tips": [
+    "AI tools can misplace cities on a globe. Keep the list short (under ten stops) and check every label before you post.",
+    "Round the distance and call it \"about\". It is a fun recap, not a flight log.",
+    "Short on trips? Make it about your city instead: the cafés, rinks and trails you visited, drawn on a map of your town.",
+    "Skip home addresses and exact dates of future trips. Cities and months are enough."
+  ],
+  "tags": ["travel", "year-in-review", "globe", "image-to-video", "business"]
+}

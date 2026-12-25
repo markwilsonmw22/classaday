@@ -1,0 +1,40 @@
+{
+  "slug": "growing-up-together-photo-fade",
+  "title": "\"Losing our baby faces together\": the two of you, year by year, fading into today",
+  "published": "2026-12-25T06:37:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT", "Gemini", "CapCut", "Kling"],
+  "summary": "Line up photos of you and your partner, sibling, best friend or child over the years, tidy them with AI, and let them fade into a matching photo taken today.",
+  "why": "Virlo's TikTok tracker, updated December 24, 2026, lists \"Losing our baby faces together\" at about 302 million views across 942 videos. It started around December 11 and is now past its peak: 159 creators posted it in the past week, down from 320 the week before. People share a montage of how two people, often a couple or a parent and child, have changed over the years. The holidays, with old albums out and family together, are a good time to make one.",
+  "steps": [
+    "Gather 6 to 10 photos of the same two people, from oldest to newest. Only use people who are happy to be in it.",
+    "Fix old or faded pictures with the restore prompt. Then take one new photo today, posed like the oldest one.",
+    "Put the photos in order in CapCut with soft crossfades, about one second each. For smoother changes, use the fade prompt in an image-to-video tool between two neighbouring photos.",
+    "Add the trending sound in the app. Write the year on each photo, and say in the caption that the old photos were touched up with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: restore an old photo",
+      "text": "Restore this old photo of two people. Keep both faces, ages, expressions, hairstyles and clothes exactly as they are. Do not make anyone look older, younger, thinner or different in any way. Remove scratches, dust and creases, fix the faded colours so they look natural for the era, and gently sharpen the details. Keep the original framing and background. Do not add anything new."
+    },
+    {
+      "label": "Fade between two years",
+      "text": "Vertical 9:16 video, about 3 seconds. Start on my first photo of two people and end on my second photo of the same two people a few years later. Blend smoothly from one to the other with a soft, dreamy crossfade, like a memory changing. Keep both faces true to each photo at the start and the end. Gentle warm light, a slow push in, no extra people, no text, no logos."
+    },
+    {
+      "label": "Plan the montage with AI",
+      "text": "I'm making a short video of me and my [PARTNER / SISTER / SON / BEST FRIEND] growing up together over the years. Here are my photos, oldest first: [DESCRIBE EACH PHOTO IN A FEW WORDS AND GIVE THE YEAR]. Suggest the best order, which two photos to fade between slowly, a pose for us to copy today that matches the first photo, and five short, warm captions (under eight words each). Nothing cheesy. Use Canadian spelling."
+    },
+    {
+      "label": "Variation for a small business: growing up with us",
+      "text": "Vertical 9:16 video, about 8 seconds, made from photos of our [SHOP, CAFÉ, STUDIO] over the years, oldest first, that I will upload. Blend from one photo to the next with soft crossfades, keeping every photo true to what it shows. End on today's photo of the team who agreed to be in it, standing in the same spot as the first photo. At the end, one short line of text: \"[YEAR WE OPENED] to today. Thank you.\" No other text, no logos."
+    }
+  ],
+  "tips": [
+    "Same spot, same pose, same distance from the camera makes the final fade land.",
+    "Keep each old photo true to life. Restoring is fine; changing faces is not.",
+    "Ask before you post photos of anyone else, and ask your kids too once they are old enough to have a say.",
+    "Few photos? Six is plenty. Hold the first and last ones a little longer."
+  ],
+  "tags": ["then-and-now", "family", "couples", "nostalgia", "business"]
+}
