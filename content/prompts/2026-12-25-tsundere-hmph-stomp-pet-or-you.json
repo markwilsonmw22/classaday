@@ -1,0 +1,40 @@
+{
+  "slug": "tsundere-hmph-stomp-pet-or-you",
+  "title": "The \"hmph\" stomp: kick, stomp, cross your arms and turn away, done by you or your pet",
+  "published": "2026-12-25T18:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "CapCut"],
+  "summary": "One photo becomes the pouty \"hmph\" dance: a leg kick, a stomp, arms crossed and a head turn, three times. It started with a bunny, so pets work too.",
+  "why": "Fast Company reported on December 22, 2026 that the \"Tsundere Hmph\" dance is taking over TikTok: people kick out a leg, stomp, cross their arms and turn their heads away, three times to a 10-second sound. It traces back to a video of a dancing bunny with over 10 million views. Virlo's TikTok tracker, updated December 25, lists a related tsundere dance as rising, with 29 creators in the past week, up from 13.",
+  "steps": [
+    "Pick a clear, full-length photo with arms and feet in the frame. For a pet, use a sharp photo of the whole animal standing or sitting up. Only use people who said yes.",
+    "Open an image-to-video tool, upload the photo and paste one of the prompts. Set vertical 9:16 and about 10 seconds.",
+    "Make a few takes and keep the one where the stomp lands cleanly and the face stays the same.",
+    "Add the trending sound in the app when you post, write a pouty caption, and say the clip was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: you, in a huff",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the person in my photo and keep their face, hairstyle, build and outfit exactly the same. They stand on a quiet street corner in winter. With puffed cheeks and a big pout, they kick one leg out to the side, stomp it down hard, cross their arms tight and turn their head sharply away from the camera, chin up. They repeat the same kick, stomp, cross and turn three times in a steady rhythm, a little more dramatic each time. On the last beat they peek back at the camera for half a second, then look away again. Steady camera at waist height, full body in frame, no cuts, no text, no logos."
+    },
+    {
+      "label": "Variation: your pet does the hmph",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the pet in my photo and keep its face, fur colour, markings and size exactly the same. It stands on its back legs on a cosy living room rug next to a gift box. In a cute, cartoonish but realistic way, it lifts one back paw, stomps it down, folds its front paws across its chest and turns its head away with its nose in the air. It repeats this three times to a bouncy beat. At the end it glances at the camera, then flops down with its back turned. Gentle, smooth motion, steady camera, whole animal in frame, no text, no logos."
+    },
+    {
+      "label": "Variation: \"no, I'm not sharing the leftovers\"",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the person in my photo and keep their face, build and outfit exactly the same, wearing cosy pyjamas. They stand in front of an open fridge full of holiday leftovers in a warm kitchen at night. Holding a container of leftovers in one hand, they kick a leg out, stomp, hug the container to their chest with crossed arms and turn their head away, chin up. They repeat it three times. Soft fridge light on their face, steady camera, full body in frame, no text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the last one in stock",
+      "text": "Vertical 9:16 video, about 10 seconds, inside our [TYPE OF BUSINESS, FOR EXAMPLE A BAKERY, BOOKSHOP OR GIFT SHOP], based on a photo of a team member who agreed to be in it. Keep their face, build and work clothes exactly the same. They stand behind the counter holding [YOUR PRODUCT, FOR EXAMPLE THE LAST BOX OF BUTTER TARTS]. With a playful pout, they kick a leg out, stomp, hug the product with crossed arms and turn their head away, three times in rhythm. At the end they smile and set it down on the counter. Steady camera, no text, no logos."
+    }
+  ],
+  "tips": [
+    "Keep it to four moves: kick, stomp, cross, turn. Extra moves make the tool lose the rhythm.",
+    "Full-body photos with space around the feet give the cleanest stomp.",
+    "For pets, ask for gentle motion. Fast moves can warp paws and faces.",
+    "The caption carries the joke. Name the thing you're pretending not to care about."
+  ],
+  "tags": ["dance", "pets", "funny", "image-to-video", "business"]
+}
