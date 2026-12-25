@@ -1,0 +1,40 @@
+{
+  "slug": "your-2026-radio-show-gemini-notebook",
+  "title": "Your 2026 as a radio show: family notes become an audio episode with music, sound effects and several voices",
+  "published": "2026-12-25T00:46:00Z",
+  "kind": "voice",
+  "tools": ["Gemini"],
+  "summary": "Gemini Notebook's Immersive Audio Overviews add music, sound effects and more voices. Turn your family's year or recipes into a show to play.",
+  "why": "On December 16, 2026, Google announced Immersive Audio Overviews in Gemini Notebook, a new audio format you can shape with music, sound effects and several speakers, languages and accents. It's in beta for people 18 and older, rolling out over the coming weeks on the web and mobile, so it may not be on your account yet. Our Notes to comic pack draws your notes; this one turns them into something to listen to.",
+  "steps": [
+    "Open a new notebook in Gemini Notebook and add your sources: a page of notes about your year, a recipe collection or a trip plan. Leave out anything private.",
+    "Pick Audio Overview, choose the immersive format, and write your own instructions using one of the prompts below.",
+    "Listen to the whole episode and check every name, date and fact. Fix the notes and make it again if something is wrong.",
+    "Play it at the family dinner, or share the audio with the people who are in it."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: our family's year",
+      "text": "Make this a warm, funny year-in-review radio show about our family's 2026, using only what's in my notes. Two hosts present it like an evening radio program, with a short instrumental theme at the start, gentle music between segments and a few light sound effects where they fit, like a car door for the road trip or a crowd cheering for the first goal of the season. Go month by month. Celebrate the small wins as much as the big ones. Keep it kind: no teasing anyone about something they'd find embarrassing. End with the hosts wishing everyone a happy 2027. About 10 minutes."
+    },
+    {
+      "label": "Variation: the family recipe cooking show",
+      "text": "Turn these family recipes into a cosy cooking show for the radio. One host is a patient cook, the other is a curious beginner who asks the questions a first-timer would ask. Go through each recipe step by step, saying every amount and time clearly and exactly as written in my notes. Add soft kitchen sounds, like a pot simmering or a whisk in a bowl, and calm instrumental music between recipes. Don't add ingredients or tips that aren't in the notes."
+    },
+    {
+      "label": "Variation: the trip briefing",
+      "text": "Make an upbeat travel show about our winter trip from this plan. Two hosts walk through each day in order, with the date, the place and the one thing not to forget that day, like a booking time or warm boots. Add light sound effects for each stop, such as a train pulling in or wind on a lookout, and short travel-style music between days. One host speaks English, and for the last minute the other gives a short, simple recap in French. Keep every time and place exactly as in my notes."
+    },
+    {
+      "label": "Variation for a small business: thank-you episode",
+      "text": "Make a short, friendly audio episode thanking our customers for 2026, from these notes about our [TYPE OF BUSINESS]. Two hosts talk about what we did this year, what we learned and what's coming in 2027, using only facts from the notes. Add a light instrumental theme at the start and end. Don't invent customer numbers, quotes, reviews or promises. End with our holiday hours exactly as written in the notes. About 5 minutes."
+    }
+  ],
+  "tips": [
+    "The show only knows what's in your sources, so write tidy notes with names, months and short stories.",
+    "AI audio can mix up facts. Listen to the whole thing before anyone else hears it.",
+    "Only include people who are happy to be talked about, and keep addresses and private details out.",
+    "Don't see the immersive format yet? It's still rolling out; the regular Audio Overview works with the same notes."
+  ],
+  "tags": ["gemini", "podcast", "year-in-review", "family", "business"]
+}

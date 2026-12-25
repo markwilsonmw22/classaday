@@ -1,0 +1,40 @@
+{
+  "slug": "this-generation-trio-dance",
+  "title": "\"This Generation Rules the Nation\": three of you in a row, arm swings, chest crosses and steady steps",
+  "published": "2026-12-25T00:47:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "CapCut"],
+  "summary": "One photo of three people becomes the synced trio dance: arm swings, chest crosses and steady steps. Try it with three generations.",
+  "why": "Virlo's TikTok tracker, updated December 24, 2026, lists the This Generation Rules the Nation dance as peaking, with 41 creators posting it in the past week (up from 35) and about 476 million views across 1,136 videos. It describes a synced routine of arm swings, chest crosses and rhythmic stepping, often by three people, set to a mash-up of an old reggae hit and a Brazilian phonk beat. MakeTrend's TikTok chart for December 23 also lists it as a trio dance at home.",
+  "steps": [
+    "Pick a clear, full-length photo of three people standing side by side, feet in the frame. Only use people who said yes.",
+    "Open an image-to-video tool, upload the photo and paste one of the prompts. Set vertical 9:16 and about 10 seconds.",
+    "Make a few takes and keep the one where all three move together and every face stays the same.",
+    "Add the trending sound in the app when you post, and say the clip was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the trio at home",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the three people in my photo and keep every face, hairstyle, skin tone, build and outfit exactly the same. They stand side by side in a bright living room. They dance in perfect sync to a bouncy beat: arms swing forward and back, then both arms cross over the chest, then open wide, while their feet step left, right, left, right in time. Halfway through they turn a quarter to the side and back. Confident, playful faces, small smiles. Steady camera at chest height, all three full bodies in frame, no cuts, no text, no logos."
+    },
+    {
+      "label": "Variation: three generations at the holiday gathering",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the three people in my photo, a grandparent, a parent and a child, and keep every face, age, build and outfit exactly the same. They stand in a row in front of a dining table set for a holiday meal, with string lights and paper crowns. They do a simple synced routine: arm swings, arms crossed over the chest, then steady steps side to side. The grandparent's moves are small and smooth, the parent's are big and serious, and the child is half a beat early and grinning. At the end all three cross their arms and nod at the camera. Steady wide shot, full bodies in frame, no text, no logos."
+    },
+    {
+      "label": "Variation: three friends in the snow",
+      "text": "Vertical 9:16 video, about 10 seconds. Use the three people in my photo and keep their faces and builds exactly the same, dressed in puffy winter jackets, toques and mittens. They stand in a row in a snowy park at golden hour, breath showing in the cold air. They dance in sync: arm swings, arms crossed over the chest, then steady stepping that kicks up little puffs of snow. On the last beat they all freeze with arms crossed and look straight at the camera. Steady camera, full bodies in frame, no text, no logos."
+    },
+    {
+      "label": "Variation for a small business: three of the team",
+      "text": "Vertical 9:16 video, about 10 seconds, inside our [TYPE OF BUSINESS, FOR EXAMPLE A GYM, SALON OR BAKERY], based on a photo of three team members who agreed to be in it. Keep their faces, builds and work clothes exactly the same. They line up in front of the counter and dance in perfect sync: arm swings, arms crossed over the chest and steady side steps. At the end the person in the middle holds up a small sign that says \"[YOUR SHORT LINE, FOR EXAMPLE OPEN DEC 27]\". No other text, no logos."
+    }
+  ],
+  "tips": [
+    "Three people is the sweet spot. Put the tallest in the middle so the row looks even.",
+    "If arms tangle, keep just three moves: swing, cross, step.",
+    "Plain backgrounds help the tool keep faces steady. Busy rooms make people blur.",
+    "Pair it with the real thing: film your trio doing it once and post both versions side by side."
+  ],
+  "tags": ["dance", "trio", "family", "image-to-video", "business"]
+}

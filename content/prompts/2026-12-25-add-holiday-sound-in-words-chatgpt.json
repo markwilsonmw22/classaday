@@ -1,0 +1,40 @@
+{
+  "slug": "add-holiday-sound-in-words-chatgpt",
+  "title": "Add the sound in words: a crackling fire, crunchy snow and a creaky door for your holiday clip",
+  "published": "2026-12-25T00:45:00Z",
+  "kind": "voice",
+  "tools": ["ChatGPT"],
+  "summary": "ChatGPT now makes sound effects, ambience, instrumental music and speech from a text prompt. Give your quiet holiday clips the sound they're missing.",
+  "why": "On December 23, 2026, OpenAI's ChatGPT release notes added sound generation to Work in ChatGPT and Codex: you describe sound effects, ambience, instrumental music or speech in words, and it makes and layers them. It's rolling out to all paid plans on the web and desktop app, and it needs a higher reasoning level. Our play-by-play pack designs one voice; this one builds the whole soundtrack around your clip.",
+  "steps": [
+    "Open Work in ChatGPT on the web or desktop app (paid plans only) and pick a higher reasoning level.",
+    "Start a new project, or open one you already have, and say how long your clip is and what happens in it, second by second.",
+    "Paste one of the prompts below, listen back, and ask for one change at a time: quieter music, a later bell, less wind.",
+    "Download the sound and line it up under your video in your usual editing app before you post."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the gift-opening clip",
+      "text": "Make a 30-second sound track for a quiet video of my family opening gifts by the tree. Layer these sounds: a soft, crackling fireplace the whole way through; light wind against the window, very low; wrapping paper tearing at 0:06 and again at 0:14; a small cardboard box opening at 0:18; a happy gasp at 0:20; and a single small bell ring at 0:28. Under it all, add gentle, slow instrumental music on piano and soft strings, warm and cosy, low enough that the effects stay clear. No singing, no words. Fade everything out over the last two seconds."
+    },
+    {
+      "label": "Variation: the snowy walk",
+      "text": "Make a 20-second sound track for a video of a walk on a snowy street at night. Boots crunch in fresh snow at an easy walking pace from start to finish. Add a quiet, steady hush of falling snow, a car rolling slowly through slush at 0:07, a dog barking twice far away at 0:12, and a front door creaking open at 0:17, with warm voices and laughter spilling out for the last three seconds. No music. Keep it calm and close, like you're wearing a toque and listening carefully."
+    },
+    {
+      "label": "Variation: a bedtime story with sounds",
+      "text": "Read this short bedtime story in a calm, warm narrator's voice, slow and gentle, for a young child: [PASTE YOUR OWN STORY]. Add soft sounds that match the story as it happens, like footsteps in snow, an owl in the distance or a fire popping, always quieter than the voice. Add very soft, slow instrumental music on music box and piano under the whole thing. Leave a short pause between paragraphs, and end with ten seconds of only the soft music fading away."
+    },
+    {
+      "label": "Variation for a small business: the Boxing Day promo",
+      "text": "Make a 15-second sound track for a short promo video of our [TYPE OF SHOP, FOR EXAMPLE A CAFE, BOOKSHOP OR GIFT SHOP] on Boxing Day. Start with a shop door opening and a little bell over the door at 0:00, then quiet, friendly shop sounds: soft chatter, a cash drawer closing at 0:05, a coffee machine hissing at 0:08. Under it, add upbeat, light instrumental music with a cheerful winter feel, no singing. At 0:11, a friendly voice says: \"[YOUR SHORT LINE, FOR EXAMPLE OUR HOURS OR WHAT'S ON]\". End on the door bell again."
+    }
+  ],
+  "tips": [
+    "Times in seconds work well. Write down when each thing happens in your video before you start.",
+    "Describe the feel of the music, not a song or an artist. Never ask it to copy a real song.",
+    "If the music drowns out the effects, ask for the music 50% quieter rather than starting again.",
+    "Any spoken line should be one you wrote. Don't make a voice that sounds like a real person."
+  ],
+  "tags": ["chatgpt", "sound", "christmas", "video", "business"]
+}
