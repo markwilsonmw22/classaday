@@ -1,0 +1,40 @@
+{
+  "slug": "describe-your-own-shorts-effect",
+  "title": "Make your own YouTube Shorts effect by describing it in plain words",
+  "published": "2026-12-26T12:40:00Z",
+  "kind": "video",
+  "tools": ["YouTube Effect Maker", "YouTube Shorts"],
+  "summary": "YouTube's Effect Maker can now build a Shorts effect from a written description. Write one for a winter or New Year look, test it, then share it.",
+  "why": "On December 20, 2026, Social Media Today reported that YouTube added AI effect building to its Effect Maker app: you describe the effect you want, refine it in conversation, and other creators can use it in Shorts once it's approved. It uses Google's Nano Banana 2 model and isn't available in the EU or the UK yet, so it works in Canada.",
+  "steps": [
+    "On a computer, open effects.youtube.com and sign in with your YouTube channel. Your channel may need YouTube's advanced features turned on (check YouTube Studio, then Settings, Channel, Feature eligibility).",
+    "Choose to build an AI effect and pick a starting template. Pick the stylized option for a drawn look, or the realistic option if people should still look like themselves.",
+    "Paste one of the prompts below, then ask for one change at a time until the preview looks right. Test it with a few different faces and on your phone.",
+    "Name it, add a thumbnail and submit it for review. Once it's approved, film your first Short with it yourself."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: winter storybook look",
+      "text": "Turn the person on camera into a hand-painted winter storybook character. Keep their face shape, hairstyle, hair colour and expression so friends can still tell who it is. Soft watercolour textures, warm cheeks, a knitted scarf and toque in deep red and cream, and gentle snowflakes drifting in front of them. Muted blue and white background like a snowy forest at dusk. Friendly and cosy, not scary. No text, no logos."
+    },
+    {
+      "label": "Variation: New Year's Eve countdown reveal",
+      "text": "After a short countdown, reveal the person on camera dressed for New Year's Eve. Keep their face, skin tone, hair and expression exactly the same. Add a sparkly party outfit in gold and black, a small party hat, falling confetti and soft bokeh lights behind them. Realistic lighting, as if they are standing in a warm living room at midnight. No text, no numbers, no logos."
+    },
+    {
+      "label": "Variation: vintage winter photo booth",
+      "text": "Make the person on camera look like they are in an old winter photo from the 1970s. Keep their face and features the same. Warm faded colours, soft film grain, slightly rounded corners, a thick wool sweater with a simple snowflake pattern, and a wood-panelled cabin wall behind them. Natural, gentle look. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: your shop's signature look",
+      "text": "Dress the person on camera in a simple apron in [YOUR SHOP COLOURS, like forest green and cream] and place them behind a cosy [YOUR KIND OF SHOP, like bakery counter, flower stand or coffee bar] with warm morning light. Keep their face, hair and expression exactly the same. Add small details that fit the shop, like [fresh bread / bunches of tulips / steaming mugs]. Realistic and friendly. No text, no logos, no brand names."
+    }
+  ],
+  "tips": [
+    "Describe what to keep (face, hair, expression) as clearly as what to change. That is what keeps people recognizable.",
+    "Keep effects kind and playful. Effects are reviewed before they go public, and prompts that break the rules can block your channel from AI features for a while.",
+    "A small business effect works best when customers can use it too, so keep it fun rather than a sales pitch.",
+    "Only film people who agreed to be in your Short."
+  ],
+  "tags": ["youtube-shorts", "effects", "winter", "new-year", "business"]
+}

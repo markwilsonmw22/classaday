@@ -1,0 +1,40 @@
+{
+  "slug": "whats-your-wish-for-2027-beat-cut",
+  "title": "\"What's your wish for 2027?\": ask on screen, then cut on the beat to your wish coming true",
+  "published": "2026-12-26T12:40:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Runway"],
+  "summary": "Film yourself with the question on screen, then cut on the beat to a short AI clip of your 2027 wish coming true: a trip, a finished race, a new skill.",
+  "why": "Virlo's TikTok trend tracker first saw \"what's your wish for 2027?\" on December 21, 2026, and counted 246 videos from 211 creators and 16.6 million views by December 26. Most versions cut to money or luxury; this pack swaps in wishes you can actually work toward, made with AI from your own photo. It is a quick video take on our 2027 vision board pack.",
+  "steps": [
+    "Film a 2–3 second clip of yourself looking at the camera with the text \"what's your wish for 2027?\" on screen.",
+    "Pick one real wish for the year. Upload a clear photo of yourself to ChatGPT or Gemini and use the main prompt to make a still of that wish coming true.",
+    "Turn the still into a 3–5 second clip in Kling or Runway with the video prompt.",
+    "Join the two clips in your editor and cut exactly on the beat of the sound you pick. Add a short caption with your wish."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: your wish as a photo",
+      "text": "Using the person in my photo, show them living this wish for 2027: [YOUR WISH, like crossing the finish line of my first 10 km race / standing on a snowy mountain lookout in the Rockies / playing guitar on a small stage at an open mic]. Keep their face, hair, skin tone and body shape exactly the same. Natural, real-looking photo, bright and hopeful light, a big genuine smile, vertical 9:16. No text, no logos, no other recognizable people."
+    },
+    {
+      "label": "Video prompt: bring the wish to life",
+      "text": "Animate this photo into a 4-second vertical clip. The person reacts with real joy: a laugh, arms going up or a happy look around. Small natural movements only; keep their face the same the whole time. A slow push-in of the camera, light wind in their hair, and the background moving gently. No text, no logos."
+    },
+    {
+      "label": "Variation: family or pet wish",
+      "text": "Using the people and pet in my photo, show our family wish for 2027: [OUR WISH, like a road trip to the East Coast with the dog's head out the window / our first camping trip by a lake]. Keep everyone's faces and the pet's markings exactly the same. Real-looking, warm summer light, everyone laughing, vertical 9:16. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: your 2027 goal",
+      "text": "Using the photo of me and my [YOUR BUSINESS, like small bakery / dog grooming van / pottery studio], show my wish for 2027: [YOUR GOAL, like a line of happy customers out the door on a sunny morning / opening a second little location / teaching a full class]. Keep my face and the look of my space the same. Real-looking, cheerful, vertical 9:16. No text, no logos, no brand names."
+    }
+  ],
+  "tips": [
+    "The cut is the whole trick. Line up the switch with the strongest beat in the sound.",
+    "Pick a wish you can work toward. It makes a better post and a better reminder for the year.",
+    "Only use photos of yourself, or of family and friends who said yes.",
+    "Say the second clip was made with AI in your caption, so nobody thinks it already happened."
+  ],
+  "tags": ["new-year", "2027", "image-to-video", "transition", "business"]
+}
