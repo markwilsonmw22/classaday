@@ -1,0 +1,40 @@
+{
+  "slug": "2027-vision-board-from-what-ai-knows",
+  "title": "Your 2027 vision board, from what your AI already knows about you",
+  "published": "2026-12-26T00:38:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Claude", "Gemini", "Meta AI"],
+  "summary": "Ask the AI you chat with most to build your 2027 vision board using only what it already knows about you. Then compare, tweak and keep the parts that ring true.",
+  "why": "A one-line request has been making the rounds in December 2026: ask an AI that knows you well to make your 2027 vision board, with no extra context. A December 19 write-up tried it in three assistants and got very different boards, and other guides from December 11 and 20 show people building 2027 vision boards with ChatGPT and Claude.",
+  "steps": [
+    "Open the assistant you use most. This works best when its memory or chat history setting is on, because that's all it has to go on.",
+    "Paste the main prompt as is, with no extra details. The surprise is the point.",
+    "Read the board. Keep what fits, then use the follow-up prompt to fix anything that's off or too personal.",
+    "Optional: run the same prompt in a second assistant and post the two boards side by side."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: no extra context",
+      "text": "Using only what you already know about me from our past chats, make my 2027 vision board. Don't ask me any questions first. Make it one tall image in a 4:5 shape: a collage of 8 to 10 photo-style squares and short word cards, warm natural light, soft paper texture, a few handwritten-looking labels. Show the things you think I want more of next year: places, hobbies, habits, people moments and small wins. No logos, no brand names, no real famous people, and no faces except an unrecognizable figure from behind. Then, under the image, list each square and tell me which chat or detail made you pick it."
+    },
+    {
+      "label": "Follow-up: fix and refine",
+      "text": "Thanks. Please change the board like this: remove [THINGS THAT DON'T FIT OR FEEL TOO PRIVATE], add [ONE OR TWO GOALS YOU ACTUALLY HAVE], and make the overall feel more [CALM / BOLD / COSY / BRIGHT]. Keep the same layout and style. Add one short word for my year in big letters at the top, something like 'steady' or 'outside'."
+    },
+    {
+      "label": "Variation: phone lock screen",
+      "text": "Turn my 2027 vision board into a phone lock screen in a 9:19.5 shape. Keep the top third mostly plain so the clock stays easy to read. Put 5 small images in a loose stack in the lower half, with one short word card each. Soft, muted colours, large easy-to-read words only, no logos."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "Using what you know about my business, [TYPE OF BUSINESS] in [TOWN], from our past chats, make a 2027 vision board for the business. Show 8 squares: the kind of work we want more of, a new skill, a place we want to show up (a market, an event, a workshop), our space looking its best, a happy customer moment from behind, and a team or solo win. Warm, real-life photo style, no logos, no brand names, no made-up numbers or revenue targets. Under the image, list the squares and why you picked each one."
+    }
+  ],
+  "tips": [
+    "Check the board before you post it. Memory can surface things you'd rather keep private, like your street, your workplace or a family matter.",
+    "If your AI has little or no memory of you, the board will be generic. That's normal, and you can give it three facts about you instead.",
+    "Different assistants give very different boards. Comparing two is half the fun.",
+    "Keep money and health specifics off a board you share. Simple words like 'rest' or 'save' say enough."
+  ],
+  "tags": ["new-year", "2027", "vision-board", "chatgpt", "business"]
+}
