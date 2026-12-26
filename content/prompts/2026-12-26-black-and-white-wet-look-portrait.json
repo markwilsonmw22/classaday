@@ -1,0 +1,40 @@
+{
+  "slug": "black-and-white-wet-look-portrait",
+  "title": "Wet look in black and white: water drops, wet hair and one hard light",
+  "published": "2026-12-26T06:38:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Turn a selfie into a dramatic black-and-white close-up with wet hair, water drops on your skin and a pure black background. Same face, no studio needed.",
+  "why": "On December 14, 2026, Kapwing and HookStudio both published guides to the black-and-white AI photo trend, which Kapwing says is resurfacing on Facebook, Instagram and TikTok. HookStudio says US searches for \"black and white photo trend\" took off on December 13 and that the most popular version has wet hair, water drops on the face and a black background. Our black-and-white name portrait pack covers the name layout; this one is the wet close-up.",
+  "steps": [
+    "Pick a clear, well-lit selfie that shows your face straight on or at a slight angle. No sunglasses, and nothing covering your eyes.",
+    "Upload it to ChatGPT or Gemini and paste the main prompt.",
+    "If your face looks different, use the follow-up prompt. Ask for one change at a time.",
+    "Post it on its own, or as a before-and-after pair with your original selfie."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: wet look close-up",
+      "text": "Using the person in my photo, make a black-and-white close-up portrait. Keep my face, features, skin texture and hairline exactly the same; don't slim, smooth or change my face shape. My hair is soaking wet and pushed back, with small clear water drops on my forehead, cheeks and shoulders, as if I just stepped out of the rain. One hard light from the upper left, deep shadows on the other side, a pure black background, and a calm, confident look straight into the camera. Sharp focus on the eyes, fine film grain, rich contrast, square 1:1 shape. No text, no logos, no jewellery I'm not wearing."
+    },
+    {
+      "label": "Follow-up: keep it looking like me",
+      "text": "This is close, but it doesn't quite look like me. Compare it with my original photo and match my eyes, nose, mouth and jaw more closely. Keep everything else the same: the wet hair, the water drops, the lighting and the black background."
+    },
+    {
+      "label": "Variation: dry version for a work profile",
+      "text": "Make the same black-and-white portrait from my photo, but dry: neat hair, no water, a plain dark shirt or sweater, and softer light from the left so the shadows aren't as deep. Head and shoulders, centred, with a little space above my head. Keep my face exactly as it is. Clean, calm and suitable for a work profile picture."
+    },
+    {
+      "label": "Variation for a small business: your product",
+      "text": "Using the product in my photo, [YOUR PRODUCT, like a bar of handmade soap, a bottle of hot sauce or a ceramic mug], make a black-and-white close-up product photo. Keep the product's shape, size and details exactly as they are, and remove any labels or text. Cover it with small clear water drops, as if it was just rinsed, on a wet black stone surface. One hard light from the upper left, a pure black background, deep shadows, sharp focus on the drops, square 1:1 shape."
+    }
+  ],
+  "tips": [
+    "Start with a sharp photo. Blurry or dark selfies are where the face drifts most.",
+    "Only use photos of yourself, or of friends and family who said yes.",
+    "Some apps add colour back in. If that happens, reply \"make it fully black and white, no colour at all.\"",
+    "If you post it as a real-looking photo, say it was made with AI in the caption."
+  ],
+  "tags": ["black-and-white", "portrait", "selfie", "chatgpt", "business"]
+}
