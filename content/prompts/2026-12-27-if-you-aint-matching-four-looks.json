@@ -1,0 +1,40 @@
+{
+  "slug": "if-you-aint-matching-four-looks",
+  "title": "\"If y'all ain't matching, y'all ain't together\": four matching looks with your person, cut on the beat",
+  "published": "2026-12-27T00:37:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "Kling"],
+  "summary": "Make four matching-outfit photos of you and your partner, best friend, parent or pet, then cut between them to the \"if y'all ain't matching\" line.",
+  "why": "Trend tracker Virlo first spotted this TikTok sound on December 11, 2026. By December 26 it counted 193 creators posting it in the past week (none the week before) and about 38.8 million views, with a jump on Christmas Day. Our matching pyjama dance pack is one outfit and a routine; this twist is several matching looks in a row as proof you're a team.",
+  "steps": [
+    "Pick one clear, well-lit photo of each of you, faces to the camera. Only use people who agreed to be in it.",
+    "Paste the main prompt with both photos in ChatGPT or Gemini, then ask for the next look one at a time so faces stay the same.",
+    "In TikTok, search the line \"if y'all ain't matching y'all ain't together\" to find the original sound. Put your four photos in order and cut on each beat.",
+    "Want movement? Turn your best photo into a short clip in Kling with the video variation, and use it as the last shot."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: four matching looks",
+      "text": "Use these two photos: the first person is [NAME 1] and the second is [NAME 2]. Make a realistic photo of the two of them standing side by side, wearing exactly matching outfits: [LOOK 1, like red plaid pyjamas and fuzzy socks]. Keep both faces, skin tones, hairstyles and body shapes exactly the same as the photos. Same pose for both, shoulders touching, looking at the camera with a proud, straight face. Plain cosy living room behind them, soft warm light, vertical 9:16 frame. No text, no logos. After this, I'll ask for three more looks with the same two people, the same pose and the same framing."
+    },
+    {
+      "label": "Follow-up: the next three looks",
+      "text": "Same two people, same pose, same framing, same background. Change only the outfits so they match again: [LOOK 2, like puffy navy snowsuits and white toques]. Then do the same for [LOOK 3, like cream cable-knit sweaters and jeans] and [LOOK 4, like sparkly gold New Year's Eve outfits]. Keep the faces exactly the same in every picture. No text, no logos."
+    },
+    {
+      "label": "Variation: you and your pet",
+      "text": "Use these two photos: me and my [dog / cat]. Make a realistic photo of us sitting side by side on a couch, both wearing matching [green knitted sweaters with a white snowflake pattern], sized to fit each of us. Keep my face, hair and skin tone exactly the same, and keep my pet's fur colour, markings and face exactly the same. We both look at the camera with the same serious expression. Warm evening light, vertical 9:16. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the team in uniform",
+      "text": "Use these photos of my team: [NUMBER] people who all agreed to be in this. Make a realistic photo of them standing in a row in front of [YOUR SHOP, like a bakery counter, a salon chair or a garage bay], all wearing the same [aprons / work shirts] in [YOUR SHOP COLOURS]. Keep every face, skin tone and hairstyle exactly the same. Arms crossed, chins up, proud straight faces, like a sports team photo. Bright natural light, vertical 9:16. No text, no logos, no brand names."
+    }
+  ],
+  "tips": [
+    "Ask for one look per message. Asking for all four at once makes faces drift.",
+    "The joke works best with straight faces. Ask for a serious, proud expression, not a big smile.",
+    "To animate it, give Kling your favourite photo and ask for: both people slowly turn their heads to the camera at the same time and nod once, camera still.",
+    "Keep the original sound and change everything else: who's matching, what they wear and where they stand."
+  ],
+  "tags": ["matching-outfits", "couples", "friends", "pets", "business"]
+}
