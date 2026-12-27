@@ -1,0 +1,40 @@
+{
+  "slug": "silent-snack-challenge-noise-meter",
+  "title": "Silent snack challenge: one crunchy bite, a noise meter, and everyone trying not to laugh",
+  "published": "2026-12-27T18:38:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "ChatGPT"],
+  "summary": "Try to eat a crunchy snack without a sound while a noise meter watches. Make the AI version with you, your pet or your team, or set up the real game for the holiday break.",
+  "why": "Virlo's trend tracker lists the \"Silent food challenge\" as new on Instagram for the week to December 27, 2026: people try to eat crunchy snacks as quietly as possible while a decibel meter or microphone tracks the noise. It counted 29 creators in the past seven days, up from none the week before, with about 47 million views across the videos it found and a top video at about 10 million.",
+  "steps": [
+    "Pick a clear photo of you (or you and friends who said yes) sitting on a sofa or at a table. For a pet, use a sharp photo of the whole animal.",
+    "Open an image-to-video tool, upload the photo and paste one of the prompts. Set vertical 9:16 and 5 to 10 seconds, with sound on if your tool makes sound.",
+    "Make a few takes and keep the one where the crunch and the reaction land at the same moment.",
+    "Add the trending sound in the app when you post, and say the clip was made with AI. Want the real game too? Use the ChatGPT prompt to plan it."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: you versus the crunch",
+      "text": "Vertical 9:16 video, about 8 seconds. Use the person in my photo and keep their face, hair, build and clothes exactly the same. They sit on a cosy sofa in a living room with holiday lights in the background. A friend beside them holds up a small handheld sound meter with a needle dial, pointed at their mouth. The person lifts a single thick potato chip from a plain, unbranded bowl, closes their eyes in total concentration and bites down very slowly. For two seconds nothing happens and the needle stays still. Then there is one loud, sharp crunch, the needle jumps all the way to the right, and the friend falls back laughing. The person freezes with wide eyes and the chip still in their mouth. Steady camera at chest height, warm indoor light, no text, no logos."
+    },
+    {
+      "label": "Variation: your pet tries to sneak a treat",
+      "text": "Vertical 9:16 video, about 8 seconds. Use the pet in my photo and keep its face, fur colour, markings and size exactly the same. It sits on a kitchen floor next to a small handheld sound meter with a needle dial that rests on a stool, facing it. Very slowly and carefully, it picks up one crunchy treat and tries to chew with its mouth barely moving, eyes darting sideways at the meter. The needle twitches, then jumps right on a loud crunch. The pet stops chewing, looks straight at the camera with an innocent face, then keeps chewing anyway. Gentle, realistic motion, steady camera, whole animal in frame, no text, no logos."
+    },
+    {
+      "label": "Plan the real game in ChatGPT",
+      "text": "Help me run a silent snack challenge for my family over the holiday break. Players take turns eating one bite of a crunchy snack as quietly as they can while a free sound meter app on a phone measures the noise. Give me: simple rules that fit on one card; a list of 10 everyday snacks ranked from easiest to hardest to eat quietly; a scoring system with three rounds; and three funny award names for the end. Keep the bites small and everyone seated. Make it a one-page printable with big, clear headings."
+    },
+    {
+      "label": "Variation for a small business: the quietest bite in the shop",
+      "text": "Vertical 9:16 video, about 8 seconds, inside our [TYPE OF BUSINESS, FOR EXAMPLE A BAKERY, CAFÉ OR SNACK SHOP], based on a photo of a team member who agreed to be in it. Keep their face, build and work clothes exactly the same. They stand behind the counter while a co-worker holds a small handheld sound meter with a needle dial up to them. They take one slow, careful bite of [YOUR CRUNCHY PRODUCT, FOR EXAMPLE A FRESH CROISSANT OR A MAPLE BISCOTTI]. Flakes fall, there is one big crunch, the needle jumps right and both of them crack up. End on the product held up to the camera. Steady camera, warm light, no text, no logos."
+    }
+  ],
+  "tips": [
+    "Ask for a needle dial, not a screen with numbers. AI tools often scramble digits and words.",
+    "The joke is the pause. Ask for two quiet seconds before the crunch.",
+    "Playing the real version with kids? Keep bites small, stay seated and wait until the bite is gone before the laughing starts.",
+    "Your caption can set up the challenge, like \"I can eat this without a sound,\" so the crunch pays it off."
+  ],
+  "tags": ["game", "funny", "food", "image-to-video", "business"]
+}
