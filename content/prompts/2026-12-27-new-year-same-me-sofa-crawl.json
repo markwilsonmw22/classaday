@@ -1,0 +1,40 @@
+{
+  "slug": "new-year-same-me-sofa-crawl",
+  "title": "\"New year, same me\": your pet crawls from the 2026 side of the sofa to 2027, then flops right back down",
+  "published": "2026-12-27T06:55:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Runway"],
+  "summary": "A line splits the sofa into 2026 and 2027. At midnight your pet (or you) crawls across under the blanket, then lies down in exactly the same lazy pose.",
+  "why": "An Instagram reel posted on December 16, 2026 showed a cat crawling from a \"2026\" side of a yellow sofa to a \"2027\" side and lying straight back down. Several AI template sites now list it as the \"New Year Same Me\" trend, with cartoon and green-screen remakes by December 19. Those sites report about 37 million plays for the original; we couldn't check that number ourselves.",
+  "steps": [
+    "Pick a clear photo of your pet lying down, or of yourself curled up under a blanket.",
+    "Use the main prompt in ChatGPT or Gemini to put them on the 2026 side of a split sofa.",
+    "Turn the still into a short clip in Kling or Runway with the video prompt: crawl across, then flop back into the same pose.",
+    "Add a countdown sound or \"3, 2, 1\" on screen right before the crawl, and a caption like \"2027: a new me!\""
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the split sofa",
+      "text": "Using the pet in my photo, show it lying on the left half of a big mustard-yellow sofa, half under a soft grey blanket, looking bored. A dashed white line runs down the middle of the sofa cushions. Big simple numbers float above each half: \"2026\" over the left side, \"2027\" over the right side. Plain living room behind, warm lamp light, a little night-time darkness through the window. Keep my pet's face, fur colour and markings exactly the same. Real-looking photo, vertical 9:16. No logos, no other text."
+    },
+    {
+      "label": "Video prompt: the crawl and the flop",
+      "text": "Animate this photo into a 6-second vertical clip. For the first 2 seconds the pet lies still, blinking slowly. Then it wriggles forward under the blanket and crawls across the dashed line to the 2027 side, dragging the blanket with it. As soon as it gets there it flops down into exactly the same lazy pose and sighs. Camera stays still. Keep the pet's face and markings the same the whole time. Soft, funny, real-looking. No extra text."
+    },
+    {
+      "label": "Variation: you on the sofa",
+      "text": "Using the person in my photo, show them curled up on the left half of a mustard-yellow sofa under a grey blanket, phone in hand, in comfy pyjamas. A dashed line splits the sofa down the middle, with \"2026\" above the left half and \"2027\" above the right. Keep their face, hair, skin tone and body shape exactly the same. Real-looking, cosy lamp light, vertical 9:16. No logos, no other text."
+    },
+    {
+      "label": "Variation for a small business: the shop mascot",
+      "text": "Using the photo of [YOUR SHOP PET OR MASCOT, like our bookshop cat / the café's stuffed bear], show it lying on the left half of a cosy armchair in [YOUR SPACE, like a little bookshop corner / a café window seat]. A dashed line splits the seat in two, with \"2026\" above the left side and \"2027\" above the right. Keep the mascot and the look of the space exactly the same. Warm, real-looking, vertical 9:16. No logos, no brand names, no other text."
+    }
+  ],
+  "tips": [
+    "The joke is the flop. Ask for the exact same pose on the 2027 side, and redo the clip if it changes much.",
+    "A photo where your pet is already lying down gives a much more natural crawl than a sitting or standing shot.",
+    "Post it on New Year's Eve or Day so the countdown lands at the right time.",
+    "Only use photos of yourself, or of family and friends who said yes, and say in your caption that the clip was made with AI."
+  ],
+  "tags": ["new-year", "2027", "pets", "image-to-video", "business"]
+}
