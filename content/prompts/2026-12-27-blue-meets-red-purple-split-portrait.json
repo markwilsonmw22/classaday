@@ -1,0 +1,40 @@
+{
+  "slug": "blue-meets-red-purple-split-portrait",
+  "title": "Blue meets red: a split-colour portrait of you and your person, glowing purple where you meet",
+  "published": "2026-12-27T12:45:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Runway"],
+  "summary": "One of you lit in cool blue, the other in warm red, and the light blends into purple in the middle. Made for the \"purple all over\" love-song sound.",
+  "why": "Trend tracker Virlo first spotted this TikTok sound on November 14, 2026, but it only took off this week: 299 creators posted it in the seven days to December 27 (none the week before), with a peak on Christmas Day and about 47.6 million views. People lip-sync it with a blue-and-red split-screen filter, or as a couple dressed in the two colours.",
+  "steps": [
+    "Pick one clear, well-lit photo of each person, faces to the camera. Only use people who agreed to be in it.",
+    "Paste the main prompt with both photos in ChatGPT or Gemini. Ask for small fixes one at a time, like \"make the purple glow softer\".",
+    "Want movement? Give your favourite picture to Kling or Runway with the video variation, so the two colours slowly drift together.",
+    "In TikTok, search \"purple all over\" in sounds to find the original audio, then post your picture or clip with it."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the split-colour couple",
+      "text": "Use these two photos: the first person is [NAME 1] and the second is [NAME 2]. Make a realistic portrait of them standing close together, foreheads almost touching, against a plain dark wall. Light [NAME 1] from the left with a strong cool blue light and [NAME 2] from the right with a strong warm red light. Where the two lights meet between their faces, they blend into a soft purple glow. Keep both faces, skin tones, hairstyles and body shapes exactly the same as the photos. Calm, happy expressions, a little film grain, vertical 9:16. No text, no logos."
+    },
+    {
+      "label": "Variation: half and half split screen",
+      "text": "Use these two photos. Make one vertical 9:16 image split down the middle. On the left, [NAME 1] in a blue sweater in a room washed in blue light. On the right, [NAME 2] in a red sweater in a room washed in red light. Both lean toward the centre line and reach out a hand, and where their hands meet across the line, the colours mix into a purple glow. Keep both faces exactly the same as the photos. Realistic photo, soft shadows, no text, no logos."
+    },
+    {
+      "label": "Variation: you and your pet",
+      "text": "Use these two photos: me and my [dog / cat]. Make a realistic portrait of us cuddled together on a sofa in a dark room. I'm lit by a cool blue lamp on the left and my pet by a warm red lamp on the right, and the light turns purple where we touch. Keep my face, hair and skin tone exactly the same, and keep my pet's fur colour, markings and face exactly the same. Cosy and sweet, vertical 9:16. No text, no logos."
+    },
+    {
+      "label": "Video variation: the colours drift together",
+      "text": "Animate this picture for 6 seconds. The blue light on the left and the red light on the right slowly drift toward the middle until the whole frame glows a soft purple. The two people turn their heads toward each other and smile. Camera stays still with a very slow push in. Keep both faces exactly the same. No text."
+    }
+  ],
+  "tips": [
+    "Ask for \"strong\" coloured light and a \"dark wall\". On a bright background, the blue and red turn pale.",
+    "If the faces look too blue or too red to recognize, ask for \"a little soft white light on both faces too\".",
+    "Small business? Show two versions of your product, one in blue light and one in red, side by side, with a purple glow where they meet.",
+    "Keep it short. The sound is only a few seconds, so one picture or a 5 to 6 second clip is enough."
+  ],
+  "tags": ["couples", "portrait", "lighting", "pets", "love"]
+}
