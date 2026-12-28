@@ -1,0 +1,40 @@
+{
+  "slug": "which-animal-do-you-look-like-portrait",
+  "title": "Which animal do you look like? Let AI pick, then pose side by side in matching colours",
+  "published": "2026-12-28T06:40:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Upload a selfie and let AI choose the animal you most look like. You get a studio portrait of the two of you, same face, same pose, outfit in its colours.",
+  "why": "In the last days of December 2026, Vietnamese tech sites reported this photo trend filling Facebook, TikTok, Threads and Instagram, with guides on December 23 and 24. People upload a portrait, the AI picks the animal they resemble, and the reveal is a studio shot of the person and the animal side by side. One trend guide says the idea comes from a long-running Korean game of guessing which animal a face looks like.",
+  "steps": [
+    "Pick a clear selfie, face straight on, good light, nothing covering your eyes.",
+    "Upload it to ChatGPT or Gemini and paste the main prompt. Don't say which animal you expect; the surprise is the fun.",
+    "If the face drifts, use the follow-up prompt. Change one thing at a time.",
+    "Post the result with a caption like \"AI says I'm a ___. Thoughts?\" and ask friends to guess theirs."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: let AI pick the animal",
+      "text": "Look closely at the face in my photo: the face shape, eyes, nose, mouth and usual expression. Choose one real animal that I look most like, and don't tell me first. Then make a studio portrait of me standing next to that animal, both facing the camera with the same expression and a similar head tilt. Keep my face, skin tone, hair and body shape exactly the same; don't slim or smooth my face. Dress me in a smart outfit whose colours and texture echo the animal's fur or feathers. The animal looks real, calm and well cared for. Soft studio light, plain warm grey background, natural skin texture, vertical 4:5. Under the image, tell me in one short line which animal you chose and why. No logos, no text in the picture."
+    },
+    {
+      "label": "Follow-up: keep it looking like me",
+      "text": "Fun pick! But my face has changed a bit. Compare it with my original photo and match my eyes, nose, mouth and jaw more closely. Keep the animal, the outfit, the pose and the lighting the same."
+    },
+    {
+      "label": "Variation: the whole family, one animal each",
+      "text": "Using the people in my photo, choose one real animal that each person looks most like. Make a family studio portrait with each person standing beside their animal, all looking at the camera with matching expressions. Each person wears clothes in their animal's colours. Keep every face, skin tone and body shape exactly the same. Soft studio light, plain cream background, horizontal 5:4. List the animals under the image, left to right. No text in the picture."
+    },
+    {
+      "label": "Variation for a small business: your team's animal line-up",
+      "text": "Using the photo of [YOUR TEAM, like the three of us at the bakery / our salon staff], choose one real animal each person looks most like. Make a friendly staff portrait in [YOUR SPACE, like our shop counter / the salon chairs], each person next to their animal, same expression, wearing their usual work clothes in that animal's colours. Keep every face exactly the same. Warm, natural light, vertical 4:5. No logos, no brand names, no text in the picture."
+    }
+  ],
+  "tips": [
+    "Keep it kind. If someone doesn't like their animal, ask for a different one or skip posting it.",
+    "Leaving the animal unnamed in your prompt gives a more surprising result than suggesting one.",
+    "A front-facing photo with an even expression gives the AI more to work with than a side angle.",
+    "Only use photos of yourself, or of family, friends or staff who said yes, and say in your caption that it was made with AI."
+  ],
+  "tags": ["portrait", "animals", "selfie", "gemini", "business"]
+}

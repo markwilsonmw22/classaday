@@ -1,0 +1,40 @@
+{
+  "slug": "shake-hands-with-your-2027-self",
+  "title": "Shake hands with your 2027 self: stormy 2026 on one side, golden 2027 on the other",
+  "published": "2026-12-28T06:41:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Runway"],
+  "summary": "One photo, split down the middle: you in cool, stormy 2026 light shake hands with you in warm, golden 2027 light. Add a short clip where 2026 walks away.",
+  "why": "The \"2026 vs 2027\" split-screen started as a one-photo video template in late November and was listed as a rising format by early December. A copy-paste prompt guide for the handshake photo came out on December 14, and a trend roundup updated on December 26 still lists it among the newest AI photo trends. It's a natural fit for New Year's Eve.",
+  "steps": [
+    "Pick a clear, front-facing photo of yourself, waist up or full body, in daylight.",
+    "Upload it to ChatGPT or Gemini and paste the main prompt.",
+    "For a video, take the image into Kling or Runway with the video prompt.",
+    "Post it on New Year's Eve, with one thing you're leaving in 2026 and one thing you're heading toward in 2027."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the handshake",
+      "text": "Using the person in my photo, make a vertical 9:16 image split down the middle by a soft glowing line. On the left, I stand as my 2026 self: cool blue-grey light, dark rain clouds, a slightly tired look, wearing a plain grey hoodie. On the right, I stand as my 2027 self: warm golden sunrise light, clear sky, a calm, confident smile, wearing a neat cream jacket. The two of us shake hands right across the glowing line. Big simple numbers float above each side: \"2026\" on the left, \"2027\" on the right. Keep my face, skin tone, hair and body shape exactly the same on both sides. Real-looking photo. No logos, no other text."
+    },
+    {
+      "label": "Video prompt: 2026 walks away",
+      "text": "Animate this image into an 8-second vertical clip. The two versions of me hold the handshake for 2 seconds and nod. Then the 2026 me lets go, picks up a small grey suitcase and walks off to the left into the rain. As they leave, the clouds fade, the whole frame turns warm gold, and gentle fireworks open in the sky behind the 2027 me, who smiles at the camera. Camera stays still. Keep my face the same throughout. No extra text."
+    },
+    {
+      "label": "Variation: city rooftop at night",
+      "text": "Make the same split handshake from my photo, but on a city rooftop at night. Left side: cool blue light, light drizzle, \"2026\" in thin white numbers. Right side: warm gold string lights, a clear starry sky, \"2027\" in glowing gold numbers. Keep my face, hair and body exactly the same on both sides. Real-looking, vertical 9:16. No logos, no other text."
+    },
+    {
+      "label": "Variation for a small business: then and next",
+      "text": "Using my photo, make a vertical 9:16 split image of me in [YOUR WORKPLACE, like my small bakery / my home studio]. Left side, \"2026\": cool grey light, boxes and clutter, me looking busy. Right side, \"2027\": warm golden light, the same space tidy and bright, me smiling. I shake hands with myself across a soft glowing line in the middle. Keep my face and the look of the space the same. No logos, no brand names, no other text."
+    }
+  ],
+  "tips": [
+    "Ask for the same face on both sides. If one side looks like someone else, say \"match the right side's face to my original photo\".",
+    "Keep the 2026 side gently moody, not grim. The joke works best when it's light.",
+    "Post it before midnight on December 31 so it lands while people are counting down.",
+    "Only use photos of yourself, or of family and friends who said yes, and say in your caption that it was made with AI."
+  ],
+  "tags": ["new-year", "2027", "split-screen", "image-to-video", "business"]
+}
