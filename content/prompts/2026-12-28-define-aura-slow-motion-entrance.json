@@ -1,0 +1,40 @@
+{
+  "slug": "define-aura-slow-motion-entrance",
+  "title": "\"Define aura\": you, your pet or your shop in one slow-motion power moment",
+  "published": "2026-12-28T00:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "Runway"],
+  "summary": "Put \"Define aura:\" on screen, then show one slow, confident moment. Make it with your own photo, your pet or your business instead of someone famous.",
+  "why": "Virlo's trend tracker lists \"Define aura\" as rising on TikTok and Instagram in the week to December 27, 2026: 57 creators posted it in the last seven days, up from 44 the week before, across 170 videos and about 45 million views. Each video shows the text \"Define aura:\" over a clip of someone or something that looks calm and powerful. It's a new take on the idea behind our Aura flex pack, built around one slow moment instead of six quick shots.",
+  "steps": [
+    "Pick a sharp, well-lit photo of yourself (or a friend who said yes), your pet, or your shop or product.",
+    "Open an image-to-video tool, upload the photo and paste one of the prompts. Set vertical 9:16 and about 6 to 8 seconds.",
+    "Make a few takes and keep the one where the slow-motion moment looks smooth and the face or fur stays true to the photo.",
+    "In the app, add the text \"Define aura:\" at the top, add the trending sound, and say the clip was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: your slow-motion entrance",
+      "text": "Vertical 9:16 video, about 7 seconds. Use the person in my photo and keep their face, hair, build and clothes exactly the same. They walk slowly toward the camera down a quiet city street at night, light snow falling around them. The video plays in smooth slow motion. Halfway through, a gust of wind lifts their coat and hair, and the streetlights behind them glow and soften into round blurry lights. They stop, look straight into the lens with a calm, confident face, and give a tiny nod. Low camera angle looking slightly up, slow push-in, cool blue night tones with warm streetlight on the face. No text, no logos."
+    },
+    {
+      "label": "Variation: your pet's aura",
+      "text": "Vertical 9:16 video, about 7 seconds. Use the pet in my photo and keep its face, fur colour, markings and size exactly the same. It sits perfectly still on a snowy porch step while snowflakes drift down in smooth slow motion. A soft breeze ruffles its fur. It turns its head slowly toward the camera, blinks once, and stares into the lens with a calm, unbothered look. Low camera angle, slow push-in, soft golden porch light behind it so its outline glows. Realistic motion, whole animal in frame, no text, no logos."
+    },
+    {
+      "label": "Variation for a small business: your product's big moment",
+      "text": "Vertical 9:16 video, about 7 seconds, inside our [TYPE OF BUSINESS, FOR EXAMPLE A BAKERY, BARBERSHOP OR FLOWER SHOP], based on my photo of [YOUR PRODUCT OR WORK, FOR EXAMPLE A FRESH LOAF, A FINISHED HAIRCUT OR A BOUQUET]. Keep the product and the room looking exactly like the photo. Everything moves in smooth slow motion: [ONE ACTION, FOR EXAMPLE FLOUR DRIFTING OFF THE LOAF AS IT LEAVES THE OVEN]. The camera starts low and slowly circles halfway around the product while warm light catches it. End on a still, centred hero shot. No text, no logos."
+    },
+    {
+      "label": "Write the on-screen line in ChatGPT",
+      "text": "I'm making a short \"Define aura:\" video for social media. It shows [WHAT IS IN YOUR CLIP, FOR EXAMPLE MY CAT IGNORING THE NEW YEAR'S FIREWORKS]. Give me 10 short on-screen lines that could follow \"Define aura:\", each under eight words, dry and funny, no hashtags. Then suggest a one-line caption."
+    }
+  ],
+  "tips": [
+    "Add \"Define aura:\" in the app, not in the prompt. AI video tools often scramble words.",
+    "One action is enough. The trend is about calm, so a slow stare beats a lot of movement.",
+    "Ask for a low camera angle. Looking slightly up at the subject is what makes it feel powerful.",
+    "Use your own photo or someone who agreed. Don't make a version of a famous person or a film character."
+  ],
+  "tags": ["aura", "slow-motion", "image-to-video", "pets", "business"]
+}

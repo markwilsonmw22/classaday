@@ -1,0 +1,40 @@
+{
+  "slug": "word-ladder-whiteboard-game",
+  "title": "Word ladder whiteboard game: change one letter at a time, with puzzles made by AI",
+  "published": "2026-12-28T00:37:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Write a start word and a goal word on a whiteboard, then change one letter at a time. Get AI to make fair puzzles for your family, class or shop.",
+  "why": "Virlo's trend tracker lists the \"Word ladder challenge\" as peaking on TikTok and Instagram as of December 27, 2026, with 95 videos and about 16.6 million views, and creators posting it from December 21 to 25. People write a starting word and a target word on a whiteboard and take turns changing one letter at a time, making a real word each step, until they reach the target.",
+  "steps": [
+    "Paste the main prompt into your AI chat to get a set of puzzles. Ask it to check every step before you use them.",
+    "Check each ladder yourself: every step must change exactly one letter and make a real word.",
+    "Write the start word at the top of a whiteboard and the goal word at the bottom. Players take turns filling in one step each.",
+    "Film it from a steady phone on a shelf, add the trending sound when you post, and put the answer in the comments."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: a set of fair puzzles",
+      "text": "Make me 8 word ladder puzzles for a family game night. Rules: each step changes exactly one letter, letters stay in the same order, and every step must be a common English word a 12-year-old would know. Use four-letter words. Give each puzzle a start word and a goal word with a winter or new year theme, for example COLD to WARM. Sort them from easiest (3 steps) to hardest (6 steps). For each one, show the start word, the goal word and the number of steps. Put all the answers in a separate section at the end. Before you answer, check every step letter by letter and replace any ladder that breaks a rule."
+    },
+    {
+      "label": "Variation: a kids' version with three-letter words",
+      "text": "Make 6 word ladder puzzles for kids aged 6 to 9. Use only simple three-letter words they would read in school, like CAT, HAT and HOT. Each step changes one letter and must be a real, everyday word. Keep every ladder to 2 or 3 steps. Give a tiny picture hint for the goal word, like \"something you wear on your head\". Put the answers at the end, and check every step before you answer."
+    },
+    {
+      "label": "Check a ladder your family made up",
+      "text": "My family made this word ladder: [PASTE YOUR WORDS, ONE PER LINE]. Check each step. Tell me if any step changes more than one letter, moves letters around, or isn't a real word. If there's a shorter path from the first word to the last, show it. Keep it short and friendly."
+    },
+    {
+      "label": "Variation for a small business: puzzle of the day board",
+      "text": "I run a [TYPE OF BUSINESS, FOR EXAMPLE A CAFÉ, BOOKSHOP OR HAIR SALON] and want a word ladder puzzle on our whiteboard by the counter every day in January. Make 10 four-letter word ladders, each 3 to 5 steps, where the goal word links to what we do (for example BEAN, CAKE, BOOK or HAIR). Every step must change one letter and be a common English word. Give each one a short line to write under it, like \"Solve it and tell us at the till.\" Don't promise prizes or discounts. Put the answers on a separate list for staff, and check every step before you answer."
+    }
+  ],
+  "tips": [
+    "AI chatbots sometimes slip in a step that changes two letters or isn't a real word. Always check each step before game night.",
+    "Here's one to start with: COLD, CORD, WORD, WARD, WARM.",
+    "Use a timer and let people pass. Hard ladders are more fun when the whole room is guessing.",
+    "Post the puzzle first and the answer later, so viewers can play along in the comments."
+  ],
+  "tags": ["game", "word-puzzle", "family", "chatgpt", "business"]
+}
