@@ -1,0 +1,40 @@
+{
+  "slug": "photo-inside-a-photo-year-zoom",
+  "title": "Photo inside a photo: zoom through your 2026, one picture hidden in the next",
+  "published": "2026-12-28T18:39:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT", "Kling", "Runway"],
+  "summary": "AI tucks each of your 2026 photos into a phone, frame or window in the one before it. Then you zoom from picture to picture until the year loops back to the start.",
+  "why": "NewEngen's Instagram trends roundup, updated December 25, 2026, lists the photo-inside-a-photo recap as a current year-in-review Reel: 8 to 12 photos, each placed inside a screen, window or frame, with the camera pushing into the next one on every beat and the last photo matching the first so it loops. It says many versions use one licensed sound with over 28,000 Reels. People usually build the frames by hand; here AI does the placing for you.",
+  "steps": [
+    "Pick 8 to 12 photos from 2026 in the order you want them. Choose ones with something that could hold a picture: a phone in someone's hand, a TV, a window, a mirror or a frame on the wall.",
+    "For each pair, upload photo 1 and photo 2 to Gemini or ChatGPT and use the main prompt to put photo 2 inside photo 1. Repeat down the line. For the last one, put your first photo inside, so the edit loops.",
+    "Put the edited photos in your video app in order. Add a zoom on each one that pushes into the hidden picture, timed to the beat. Or use the video prompt to let an image-to-video tool make each push-in.",
+    "Add your sound in the app and post. Keep the clip short: about one beat per photo."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: hide the next photo inside this one",
+      "text": "I've uploaded two photos. Keep the first photo exactly as it is: same people, faces, lighting and background. Find the [PHONE SCREEN / TV / WINDOW / MIRROR / PICTURE FRAME] in the first photo and place the second photo inside it, so it fills that space completely. Match the angle and perspective of that surface, add a soft natural reflection or glass sheen if it's a screen or window, and match the brightness to the room so it looks like it was really there. Don't change anything else in the first photo. Keep the same size and shape as the original."
+    },
+    {
+      "label": "Variation: no frame in the shot? Add one",
+      "text": "Keep this photo exactly as it is, with the same people and faces. Add one natural object that can hold a picture and fits the scene, for example [A PHONE IN MY HAND / A SMALL FRAMED PHOTO ON THE TABLE / A POSTCARD TAPED TO THE WINDOW]. Then place my second uploaded photo inside it, matching the angle, lighting and shadows so it looks real. Don't add any brand names or logos."
+    },
+    {
+      "label": "Video prompt: the push-in between two photos",
+      "text": "Vertical 9:16 video, about 2 seconds. Start on the uploaded photo, perfectly still. The camera pushes smoothly forward into the [PHONE SCREEN / FRAME / WINDOW] until the picture inside fills the whole screen and becomes the new scene. Steady, even speed, a slight speed-up at the end, no shaking. No new people, no text, nothing else moves. Use the end frame: [UPLOAD THE NEXT PHOTO]."
+    },
+    {
+      "label": "Variation for a small business: your year in a loop",
+      "text": "I run [TYPE OF BUSINESS]. I've uploaded two photos from our year: [FOR EXAMPLE, OPENING DAY AND OUR FIRST MARKET STALL]. Keep the first photo exactly as it is, with the same people and products. Place the second photo inside the [SHOP WINDOW / CHALKBOARD FRAME / TABLET ON THE COUNTER] in the first photo, matching the angle and light so it looks real. Don't change our sign, add any text, or add other brands' logos."
+    }
+  ],
+  "tips": [
+    "Screens and frames that face the camera work best. A phone seen from the side is hard to fill well.",
+    "Zoom into the frame to check the edges before you move on. Fix a wobbly corner now, because the zoom makes it big.",
+    "Only use photos of people who are fine being in your post, and keep faces untouched.",
+    "Business accounts should check that the sound is cleared for them, or use original audio."
+  ],
+  "tags": ["year-in-review", "zoom", "photo-edit", "reels", "business"]
+}

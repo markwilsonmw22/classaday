@@ -1,0 +1,40 @@
+{
+  "slug": "honest-out-of-office-reply",
+  "title": "The honest out-of-office: the polite auto-reply on slide one, what you're really doing on slide two",
+  "published": "2026-12-28T18:38:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Write the polite holiday auto-reply, then the honest one you wish you could send. Post both as a two-slide carousel, or use it to share your real holiday hours.",
+  "why": "NewEngen's Instagram trends roundup, updated December 25, 2026, lists honest out-of-office replies as a current year-end format: a polite auto-reply on the first slide and the candid version on the second, posted by marketers, HR teams, therapists, nonprofits and kids' activity businesses that week. It gives no view counts. It suggests service businesses use it to share their real holiday hours.",
+  "steps": [
+    "Jot down what your break really looks like: the dates you're away, what you'll actually be doing, how often you'll check email, and what truly counts as urgent.",
+    "Paste your notes into the main prompt. Pick the polite version and the honest version you like best, and trim anything that sounds mean.",
+    "Make two slides that look like an email: slide one is the polite reply, slide two is the honest one. Use a plain email layout from your design app, with no company logos except your own.",
+    "Post it as a carousel. Caption it with a question, like \"What would yours really say?\""
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: polite vs honest",
+      "text": "I'm making a two-slide Instagram carousel for the holiday break. Slide one is a polite out-of-office email reply. Slide two is the honest version I wish I could send. Here are my real details: I'm away from [START DATE] to [END DATE]. What I'll actually be doing: [FOR EXAMPLE, EATING LEFTOVERS, WATCHING HOCKEY, NAPPING]. How often I'll check email: [HONEST ANSWER]. What counts as urgent: [YOUR ANSWER]. Write three polite versions and three honest versions. Each one is 3 to 5 short lines, starting with 'Hi there,' and ending with a sign-off. Make the honest ones warm and funny, never rude about the people writing to me. Plain English, Canadian spelling."
+    },
+    {
+      "label": "Variation: the auto-reply I'll actually use",
+      "text": "Now write a real out-of-office reply I can turn on for the break, based on the honest version I picked: [PASTE IT]. Keep a little of the humour, but make it clear and useful: the dates I'm away, the date I'm back, and who to contact or what to do if something is truly urgent: [CONTACT OR STEP]. Under 70 words. Friendly enough that people smile, safe enough to send to anyone."
+    },
+    {
+      "label": "Variation: the whole family's out-of-office",
+      "text": "Write funny, kind out-of-office replies for each member of my household over the holidays, for a carousel with one slide each. The household: [FOR EXAMPLE, ME, MY PARTNER, A 9-YEAR-OLD, A DOG AND A CAT]. Each reply is 2 to 4 lines in an email style, with dates away, what they're 'really' doing and an urgent contact. Keep it family friendly. For pets, write it from the pet's point of view, for example the dog is 'on snow patrol in the backyard'."
+    },
+    {
+      "label": "Variation for a small business: real holiday hours",
+      "text": "I run [TYPE OF BUSINESS] in [CITY]. Write a two-slide 'honest out-of-office' carousel for our holiday break. Slide one: a polite notice with our real holiday hours: [PASTE YOUR EXACT DATES AND HOURS]. Slide two: the honest version from our team, light and a little cheeky, about what we're doing on our days off. Also say how customers can reach us or where to find answers while we're closed: [PHONE, BOOKING LINK OR FAQ PAGE]. Don't make up hours, offers, discounts or customer numbers. Under 60 words per slide."
+    }
+  ],
+  "tips": [
+    "Double-check every date and hour on a business version. A funny post with the wrong hours sends people to a locked door.",
+    "Joke about yourself, not about your clients, your boss or the people who email you.",
+    "Keep private details out: no home address, no 'the house is empty until the 5th'.",
+    "No audio needed for a carousel. If you make it a Reel, use a sound that's cleared for your account type."
+  ],
+  "tags": ["text", "holidays", "carousel", "instagram", "business"]
+}
