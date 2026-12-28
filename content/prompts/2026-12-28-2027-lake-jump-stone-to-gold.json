@@ -1,0 +1,40 @@
+{
+  "slug": "2027-lake-jump-stone-to-gold",
+  "title": "2027 lake jump: hop on stone 2026 until it sinks, then rise on gold 2027",
+  "published": "2026-12-28T12:37:00Z",
+  "kind": "video",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Runway"],
+  "summary": "One photo becomes a 10-second clip: you jump on giant stone 2026 numbers in a sunset lake until they sink, then golden 2027 numbers lift you up.",
+  "why": "A trend tracker traced the first lake-jump clip to December 22, 2026, and a version posted on December 24 passed 1.5 million views by December 26. A New Year's Eve trend roundup on December 27 listed it as new. It's a fresh twist on the goodbye-2026 clips, with you knocking the old year into the water.",
+  "steps": [
+    "Pick a clear, full-body photo of yourself standing, in good light.",
+    "Upload it to ChatGPT or Gemini and paste the main prompt to make the starting image.",
+    "Take that image into Kling or Runway and paste the video prompt.",
+    "Add an upbeat sound and post it before midnight on December 31."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the starting image",
+      "text": "Using the person in my photo, make a vertical 9:16 image. I stand on top of four giant stone numbers that read \"2026\". The numbers are pale beige rock, rough and a little cracked, and they stick out of a calm, wide lake. The sun is setting low behind me, so the sky is orange and pink and the water reflects it. I'm in casual summer clothes, knees bent, ready to jump. Keep my face, skin tone, hair and body shape exactly like my photo. Real-looking photo. No logos, no other text."
+    },
+    {
+      "label": "Video prompt: 2026 sinks, 2027 rises",
+      "text": "Animate this image into a 10-second vertical clip. I jump up and down on the stone \"2026\" numbers three times, laughing. On the third landing, the stone cracks, breaks into pieces and sinks into the lake with a big splash. For a moment I'm in the water, then four shining gold numbers reading \"2027\" rise up under my feet and lift me out of the lake. I stand on the gold numbers, arms up, as the camera slowly moves closer. Warm sunset light the whole time. Keep my face the same throughout. No extra text."
+    },
+    {
+      "label": "Variation: winter lake",
+      "text": "Make the same scene from my photo, but on a frozen Canadian lake at dusk with snowy pine trees on the shore. I stand on stone \"2026\" numbers sitting on the ice, wearing a warm parka and toque. In the video, I stomp on them until the ice cracks and they sink, then glowing gold \"2027\" numbers rise and lift me up as light snow falls. Keep my face, hair and body exactly the same. Real-looking, vertical 9:16. No logos, no other text."
+    },
+    {
+      "label": "Variation for a small business: your shop sign rises",
+      "text": "Using my photo, make a vertical 9:16 clip of me on stone \"2026\" numbers in a calm sunset lake, holding a small handmade sign that says \"[YOUR SHOP NAME]\". I jump until the stone sinks, then gold \"2027\" numbers rise and lift me up, and I hold the sign high. End with the words \"See you in 2027\" in simple white letters at the bottom. Keep my face the same. No logos, no brand names, no other text."
+    }
+  ],
+  "tips": [
+    "Use a full-body photo. If your feet are cut off, the jump looks odd.",
+    "If the numbers come out wrong, make the image again and say \"the numbers must read 2026, in that order\".",
+    "Short clips work best. If the video tool caps you at 5 seconds, make two clips (the sinking, then the rising) and join them.",
+    "Only use photos of yourself, or of friends and family who said yes, and say in your caption that it was made with AI."
+  ],
+  "tags": ["new-year", "2027", "image-to-video", "transition", "business"]
+}
