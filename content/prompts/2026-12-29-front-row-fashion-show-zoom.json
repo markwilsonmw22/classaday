@@ -1,0 +1,40 @@
+{
+  "slug": "front-row-fashion-show-zoom",
+  "title": "Front row at the fashion show: the camera finds you, and you wink",
+  "published": "2026-12-29T06:36:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Higgsfield", "Veo", "Runway", "ChatGPT", "Gemini"],
+  "summary": "One photo becomes a front-row seat at a big fashion show. A gown sweeps past, the camera slowly zooms in, and you turn to smile or wink.",
+  "why": "Two Mexican news sites, Infobae and ABC Noticias, both published how-to guides for the \"AI Fashion Show Trend\" on December 28, calling it one of the last viral trends of the year on TikTok and Reels. The clip is a slow zoom on you sitting front row at a runway show, ending on a smile or a wink.",
+  "steps": [
+    "Pick a clear, front-facing photo of yourself from the waist up, in even light. No sunglasses, no hands over your face, nobody else in the shot.",
+    "Make the front-row still first in ChatGPT or Gemini with the photo prompt, or skip straight to video.",
+    "Take the still (or your original photo) into Kling, Higgsfield, Veo or Runway and paste the video prompt. Ask for vertical 9:16.",
+    "Watch the eyes and face closely. If anything looks off, try a different photo. Then add runway-style music and time the wink to the end of the zoom."
+  ],
+  "prompts": [
+    {
+      "label": "Photo prompt: your front-row seat",
+      "text": "Using the person in my photo, make a vertical 9:16 image of me sitting in the front row at a grand indoor fashion show. A long glossy white runway runs past my knees. Bright, crisp catwalk lights from above, a soft dark crowd behind me, a few photographers blurred in the background. I sit up straight with my legs crossed, calm and confident. Keep my face, skin tone, hair, makeup and the outfit from my photo exactly the same. Real-looking photo, shallow depth of field. No logos, no brand names, no text."
+    },
+    {
+      "label": "Video prompt: the slow zoom and the wink",
+      "text": "Animate this into a 10-second vertical clip. It opens with a flowing burgundy gown with feather trim sweeping past the lens, close and slightly blurred. Then the camera starts a slow, smooth zoom toward me in the front-row seat. I watch the runway, calm and still. Near the end, I turn my head to the camera, give a small smile and a quick wink. Camera flashes pop softly in the background. Keep my face exactly the same the whole time, with natural eye movement. No text, no logos."
+    },
+    {
+      "label": "Variation: winter gala look",
+      "text": "Make the same front-row fashion show from my photo, but restyle my outfit as a winter evening look: a long cream wool coat over my shoulders, a dark velvet top and small silver earrings. Snowflake-shaped lights hang above the runway. Keep my face, hair and skin tone exactly the same. Vertical 9:16, real-looking. Slow zoom toward me, ending with a small smile at the camera. No logos, no brand names, no text."
+    },
+    {
+      "label": "Variation for a small business: your work on the runway",
+      "text": "Using my photo, make a vertical 9:16 clip of me sitting front row at an elegant fashion show. A model walks past the camera wearing [WHAT YOU MAKE, like my hand-knit scarf / a dress I sewed / jewellery from my shop]. The camera follows the piece for a moment, then slowly zooms in on me watching proudly. At the end I turn to the camera and nod. Keep my face exactly the same and the product looking like my real piece. No logos, no brand names, no text."
+    }
+  ],
+  "tips": [
+    "Even, front-facing light gives the most natural face in the zoom. Avoid strong shadows and hats.",
+    "Dress up for the photo if you can. The look carries over, so bold colours and nice earrings pay off.",
+    "The wink is the punchline. Keep it at the very end so the zoom has time to build.",
+    "Only use your own photo, or a friend's who said yes, and say in your caption that it was made with AI."
+  ],
+  "tags": ["fashion", "image-to-video", "zoom", "selfie", "business"]
+}

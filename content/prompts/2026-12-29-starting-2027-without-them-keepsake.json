@@ -1,0 +1,40 @@
+{
+  "slug": "starting-2027-without-them-keepsake",
+  "title": "\"Starting 2027 without them\": a gentle split-screen goodbye, with a keepsake that crosses over",
+  "published": "2026-12-29T06:36:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Higgsfield", "ChatGPT", "Gemini"],
+  "summary": "A soft watercolour or clay clip, split into 2026 and 2027. The one you lost stays in 2026 and fades, and a keepsake drifts across the line to you.",
+  "why": "A guide published December 25 describes \"Starting 2027 without them\" as an Instagram Reels format: short animated goodbyes split between 2026 and 2027, where a keepsake crosses over. It lists several reels with millions of plays and says many were made with Kling. It's a quiet, kind twist on the 2026-to-2027 split-screens in our earlier packs.",
+  "steps": [
+    "Choose who you're remembering. A pet works well from a real photo. For a person, use a keepsake (a cap, a mug, a scarf) and a simple figure seen from behind, not their face.",
+    "Make the still in ChatGPT or Gemini with the watercolour or clay prompt. Keep it simple: two halves, one soft line down the middle.",
+    "Take the still into Kling or Higgsfield with the video prompt. About 15 seconds is plenty.",
+    "Add soft piano or no music at all, and a short caption in your own words."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: watercolour, for a pet",
+      "text": "Using the pet in my photo, make a vertical 9:16 watercolour illustration split down the middle by a thin line of tiny gold stars. Left side, labelled \"2026\" in small hand-lettered numbers: my pet sits in a soft, faded blue evening garden, looking back over its shoulder. Right side, labelled \"2027\": a warm cream sunrise, and a simple figure seen from behind, sitting on a bench. Keep my pet's colours, markings and shape true to the photo. Gentle, calm and hopeful, not sad or dark. Loose brushstrokes, lots of white paper. No other text."
+    },
+    {
+      "label": "Video prompt: the keepsake crosses over",
+      "text": "Animate this illustration into a slow 15-second vertical clip. My pet on the 2026 side blinks, gives one small tail wag and looks at the viewer. Then it nudges its [KEEPSAKE, like its red collar / favourite ball] toward the line of gold stars. The keepsake floats gently across into 2027 and lands softly beside the figure on the bench. On the 2026 side, my pet slowly fades into drifting gold stars. The 2027 side grows a little brighter. Camera stays still. Soft, quiet movement only. No extra text."
+    },
+    {
+      "label": "Variation: clay, for a person, with their keepsake",
+      "text": "Make a vertical 9:16 scene in a soft handmade clay style, split down the middle by a thin glowing line. Left side, \"2026\": a cosy clay porch at dusk, a rocking chair, and a [KEEPSAKE, like a worn plaid cap / a knitting basket / a coffee mug] resting on the seat, with a simple clay figure seen only from behind, walking slowly away down a path. Right side, \"2027\": a bright clay kitchen in morning light, a simple figure seen from behind at the window. Animate for 15 seconds: the keepsake lifts gently, drifts across the line and settles on the 2027 windowsill. The 2026 side softly fades to warm light. No faces, no other text."
+    },
+    {
+      "label": "Variation for a small business: honouring a shop mascot",
+      "text": "Using the photo of our shop's late pet, make a vertical 9:16 watercolour split by a line of tiny gold stars. Left, \"2026\": the pet curled up in its sunny spot by our shop window. Right, \"2027\": the same window in morning light, with its little bed and [ITS KEEPSAKE, like a bandana / a toy] still there. Animate for 12 seconds: the pet stretches, looks at the viewer, and fades into gold stars as the keepsake drifts across to the 2027 window. Gentle and warm. No logos, no shop name, no other text."
+    }
+  ],
+  "tips": [
+    "Keep it gentle. Soft colours, slow movement and no dramatic effects let the moment speak for itself.",
+    "For people, stay with keepsakes and figures seen from behind. Don't recreate someone's face or voice, even with good intentions.",
+    "Ask the family before you post a tribute to someone you shared, and keep the caption short and in your own words.",
+    "If the clip comes back sad or dark, add \"calm, hopeful, warm light\" to the prompt and try again."
+  ],
+  "tags": ["new-year", "2027", "split-screen", "pets", "business"]
+}
