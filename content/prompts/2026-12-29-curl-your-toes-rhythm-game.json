@@ -1,0 +1,40 @@
+{
+  "slug": "curl-your-toes-rhythm-game",
+  "title": "Curl your toes to the beat: build your own two-lane rhythm game, then film your feet",
+  "published": "2026-12-29T18:50:00Z",
+  "kind": "text",
+  "tools": ["Gemini", "Claude", "ChatGPT"],
+  "summary": "Ask an AI to build a simple left-and-right rhythm game with its own beat, then film yourself curling your toes on every note.",
+  "why": "A trend tracker first spotted the curl-your-toes rhythm game on TikTok on December 22, 2026. By December 28 it counted 63 creators and about 10.5 million views, with the top video near 1.7 million. People curl their left or right toes as notes hit a line. Instead of hunting for someone else's game, this pack has AI build you one, with a beat it makes itself.",
+  "steps": [
+    "Open Gemini with Canvas turned on, Claude, or ChatGPT with canvas. Paste the main prompt and wait for the game to appear.",
+    "Play it once with your fingers. Ask for one change at a time, like \"slow it down a little\" or \"make the notes bigger\".",
+    "Set up the shot: put the screen at the foot of the couch or bed and prop your phone so it sees both the game and your feet. Socks are fine.",
+    "Press start, curl your left toes for left notes and right toes for right notes, and keep filming even when you miss. The misses are the funny part."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: two-lane toe game",
+      "text": "Build a simple rhythm game that runs in the browser on one page. Show two tall lanes side by side, labelled LEFT and RIGHT, on a dark background. Round, glowing notes fall down each lane toward a bright hit line near the bottom. Make the game create its own upbeat drum and synth beat with built-in sound, about 100 beats a minute, and drop the notes exactly on the beat. Mix single notes with a few quick doubles. Let me score hits with the F key for left and the J key for right, or by tapping the left or right half of the screen. Flash \"Perfect\", \"Good\" or \"Miss\" in big letters, and show a combo counter and score at the top. Add three speeds: Slow, Normal and Chaos. Add a big Start button, a 3-2-1 countdown and a 45-second round. Make the lanes and text large and easy to see from across a room. No sign-in, no ads, no links."
+    },
+    {
+      "label": "Variation: family mode for all ages",
+      "text": "Change the rhythm game into a family mode. Make the notes fall slowly with lots of space between them, and use only single notes. Give each lane its own friendly colour, green on the left and orange on the right, with a matching big arrow. Play a soft, cheerful beat. Never show \"Miss\"; show \"Try again!\" instead. At the end, show the score with a row of stars and a button that says \"Next player\". Keep the score of up to four players on screen so we can see who's best tonight."
+    },
+    {
+      "label": "Variation: winter theme for the new year",
+      "text": "Restyle the rhythm game for a snowy New Year's Eve. Make the falling notes look like snowflakes and the hit line a glowing ice strip. When I hit a Perfect, burst a little puff of snow. For the last 10 seconds, speed up the beat and count down 10 to 1 in big numbers, then end with a shower of confetti and the words \"Happy New Year\". Keep the controls the same."
+    },
+    {
+      "label": "Variation for a small business: customer high-score game",
+      "text": "Build a two-lane rhythm game for my shop counter or my next event. Use these colours: [YOUR TWO COLOURS]. Make the falling notes small, simple drawings of what I sell: [WHAT YOU SELL, like coffee cups and muffins]. Play a light, upbeat beat at a gentle volume with a mute button. Each round is 30 seconds. At the end, let the player type a first name or nickname and add it to a top-10 board saved on this device, with a \"Clear board\" button for me. No brand names, no logos, no sign-in, no ads."
+    }
+  ],
+  "tips": [
+    "Use the beat the game makes, or music you made or have permission to use. That keeps your video free of copyright trouble.",
+    "Put the game on a laptop or TV and film with your phone. Keeping them separate looks better than a screen recording.",
+    "Point a lamp at your feet. Toes in low light blur when they move fast.",
+    "Honesty helps here: you press the keys with your hands, so say so in the caption, or ask a friend to press them while you only curl your toes."
+  ],
+  "tags": ["game", "rhythm", "tiktok", "gemini", "business"]
+}
