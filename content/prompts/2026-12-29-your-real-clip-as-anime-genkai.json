@@ -1,0 +1,40 @@
+{
+  "slug": "your-real-clip-as-anime-genkai",
+  "title": "Your real clip, redrawn as anime: the snowball fight or countdown you already filmed",
+  "published": "2026-12-29T12:37:00Z",
+  "kind": "video",
+  "tools": ["Higgsfield", "Claude"],
+  "summary": "Upload a short video you filmed over the holidays and get it back as an anime scene, with speed lines, dramatic angles and big impact frames.",
+  "why": "On December 26, 2026, Higgsfield added Genkai to its changelog. It turns a video you upload into anime, with up to 10 reference photos, clips up to 44 seconds and styles like modern TV anime or 1990s cel. Unlike our earlier Anime Studio pack, which starts from a script, this one starts from footage you already shot. It's only a few days old, so we didn't find view counts yet, and free access is limited to new users in some countries.",
+  "steps": [
+    "Pick a short clip you filmed yourself, 10 to 30 seconds, with clear action: a snowball fight, a sled run, a toast at midnight or your dog chasing a ball. Everyone in it should be fine with you posting it.",
+    "In Higgsfield, go to Video, then Genkai. Upload the clip, plus 2 or 3 clear photos of the people or pet in it as references.",
+    "Choose a style and paste one of the prompts below. Keep the original sound, or ask for a new track.",
+    "Watch it all the way through. If a face or hand goes strange, trim the clip to the strongest moment and try again."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the backyard snowball battle",
+      "text": "Turn this clip into a high-energy anime action scene. Keep the same people, the same order of events and the same timing. Add speed lines when someone throws, a quick low-angle shot as the snowball flies, and one bright white impact frame when it hits. Make the snow sparkle and the sky a soft winter blue. Keep everyone's faces, hair and coats recognizable from the reference photos. Keep it playful, nobody gets hurt. No text, no logos."
+    },
+    {
+      "label": "Variation: midnight countdown, 1990s cel look",
+      "text": "Redraw this New Year's Eve clip as a 1990s hand-painted cel anime. Warm indoor light, slightly grainy colours and soft glow around the lamps. Keep the same people and the same moment when we count down and cheer. Add a slow push-in on the faces at \"three, two, one\", then a burst of confetti and a wide shot of the whole room. Keep everyone recognizable from the reference photos. No text, no logos."
+    },
+    {
+      "label": "Variation: your pet, the hero of the hallway",
+      "text": "Turn this clip of my pet into a short anime hero moment. Keep my pet's exact colours, markings and size from the reference photos. When it starts running, switch to a dramatic side angle with speed lines. Freeze for one big impact frame when it grabs the toy, then return to normal speed. Bright, clean modern TV anime look. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: the order goes out",
+      "text": "Turn this clip from my shop into a short anime scene. Keep my real space, my products and the order of what happens: [WHAT HAPPENS, like I box up an order, tie the ribbon and hand it over the counter]. Add a close-up with sparkle lines on the finished product, one dramatic angle as I hand it over, and a warm, bright colour palette. Keep my face recognizable from the reference photos and the products looking like the real ones. No text, no logos, no brand names."
+    }
+  ],
+  "tips": [
+    "Short, clear action works best. One throw, one jump or one cheer beats a long clip where little happens.",
+    "Good reference photos matter. Use clear, well-lit faces, with no sunglasses or hats if you can.",
+    "Only use clips of yourself, or of friends and family who said yes to an anime version being posted.",
+    "Say in your caption that it was remade with AI, and keep the original clip in case anyone asks."
+  ],
+  "tags": ["anime", "video-to-video", "higgsfield", "family", "business"]
+}
