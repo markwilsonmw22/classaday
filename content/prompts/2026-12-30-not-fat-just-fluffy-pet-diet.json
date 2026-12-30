@@ -1,0 +1,40 @@
+{
+  "slug": "not-fat-just-fluffy-pet-diet",
+  "title": "\"Not fat, just fluffy\": your round pet starts a very serious new year's diet",
+  "published": "2026-12-30T06:42:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Gemini", "ChatGPT", "Veo"],
+  "summary": "One photo of your chubby cat or dog becomes a funny clip: the treadmill, the tiny salad, the dramatic sigh, and one sneaky treat at the end.",
+  "why": "A TikTok trend tracker (Virlo) first spotted this format on December 22, 2026 and counted about 235 creators and 62 million views by December 28. People show their round cat or dog with on-screen text and a sound joking that the pet isn't fat, it's fluffy, and is on a diet. This pack is the AI version: one pet photo becomes the diet montage.",
+  "steps": [
+    "Pick one clear, well-lit photo of your pet where its whole body shows. A side view works best for showing off the fluff.",
+    "Paste the main prompt into an image-to-video tool like Kling, Veo or Gemini with your photo. Make a 5 to 8 second clip.",
+    "Use ChatGPT with the text prompt below to write the short on-screen lines in your pet's voice.",
+    "Add the trending sound in the app, or your own voice reading the lines. Keep the joke on the pet's attitude, not its body."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: day one of the diet",
+      "text": "Use my photo of my pet. My pet stands on a small home treadmill in a cosy living room, wearing a tiny sweatband. The treadmill starts very slowly. My pet walks three lazy steps, stops, and looks at the camera with a deeply offended face. Then it steps off and flops onto a fluffy rug with a big, dramatic sigh. Keep my pet's face, fur colour, markings and size exactly like the photo. Warm winter light from a snowy window. Realistic, funny, gentle, 5 to 8 seconds. No text, no logos."
+    },
+    {
+      "label": "Variation: the tiny salad",
+      "text": "Use my photo of my pet. My pet sits at a little kitchen table with a napkin tucked under its chin. In front of it is a tiny plate with one single green leaf. My pet stares at the leaf, then slowly turns to look at the camera, unimpressed. A paw slides the plate away. In the background, a treat jar on the counter glows softly. Keep my pet looking exactly like the photo. Realistic, comic timing, soft kitchen light. No text, no logos."
+    },
+    {
+      "label": "Text: lines in your pet's voice",
+      "text": "Write on-screen text for a funny 8-second video of my pet. My pet is a [CAT OR DOG], named [NAME], and its personality is [LAZY, DRAMATIC, BOSSY OR SWEET]. The joke: my pet insists it isn't fat, it's fluffy, and its new year's diet is going badly. Write four very short lines, under eight words each, in the pet's voice. Keep it kind and silly. Don't mock anyone's body or weight. Give me three different sets to choose from."
+    },
+    {
+      "label": "Variation for a small business: the shop cat's resolution",
+      "text": "Use my photo of my shop's pet. My pet sits on the counter of my small shop or café, next to a hand-drawn sign that says \"New Year, New Me\". It pushes a small bowl of fresh greens away with one paw, then looks over at a display of [ONE THING I SELL, LIKE PET TREATS OR BAKED GOODS] and slowly leans toward it. Keep my pet and my space looking exactly like the photos. Warm, realistic, funny, 5 to 8 seconds. No other text, no logos, no brand names."
+    }
+  ],
+  "tips": [
+    "The offended look at the camera is the laugh. Ask for it clearly, and ask for a short pause before it.",
+    "If your pet's body changes shape or gets thinner in the clip, add \"keep my pet the same size and shape the whole time\" and try again.",
+    "Keep it about the pet's attitude. Skip jokes about people's bodies, even in the comments.",
+    "Say in your caption that the clip was made with AI from your pet's photo."
+  ],
+  "tags": ["pets", "new-year", "funny", "image-to-video", "business"]
+}
