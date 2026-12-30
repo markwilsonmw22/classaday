@@ -1,0 +1,40 @@
+{
+  "slug": "it-was-never-a-snow-day-90s",
+  "title": "\"It was never a snow day\": your 1990s Canadian school morning, buried in snow",
+  "published": "2026-12-30T00:37:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Recreate the snowy school mornings you remember, when the buses still ran, as a faded 1990s film photo or a short moving clip.",
+  "why": "A TikTok trend roundup dated December 27, 2026 listed Canadian snow-day nostalgia, tagged #school1990s and #neverasnowday, as the number 3 trend in the Canadian feed, with one post at about 2 million views. People are remembering walking to school through huge snowbanks because school almost never closed.",
+  "steps": [
+    "Decide on your memory: the walk to school, the bus stop, recess on the snowbank or waiting for the radio to read the closures.",
+    "Paste the main prompt into ChatGPT or Gemini. To put yourself in it, add an old childhood photo of you, or a recent photo and ask for you as a kid.",
+    "Post it as a photo, or turn it into a 5-second clip with an image-to-video tool so the snow falls and the scarf blows.",
+    "In your caption, ask people where they grew up and how deep the snow got. That's what gets the replies."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the walk to school",
+      "text": "Make a faded 1990s film photo, like a print from an old family album. Early winter morning in a small Canadian town, still a bit dark, street lights on. A group of kids in puffy snowsuits, knitted toques, long scarves and mismatched mittens walk to school between snowbanks taller than they are. Their backpacks are covered in snow. One kid is half-stuck in a drift and laughing. A yellow school bus waits at the corner with its lights on. Warm, slightly orange colours, soft grain, a little blur. No text, no logos, no brand names."
+    },
+    {
+      "label": "Variation: me as a kid in it",
+      "text": "Use my childhood photo. Put me, as the kid in the photo, in a 1990s Canadian winter morning: standing at the end of a snowy driveway in a bright one-piece snowsuit, toque and scarf over my mouth, holding a lunch box, with snow up to my knees and the school bus coming down the street behind me. Keep my face exactly like the photo. Faded film colours, soft grain, the date stamp look of an old camera but no readable date. No text, no logos."
+    },
+    {
+      "label": "Variation: the clip, snow falling",
+      "text": "Animate this photo for 5 seconds. Snow keeps falling, the kids' scarves move in the wind, breath shows in the cold air, and the bus lights blink. The camera slowly pushes in. Keep the faded 1990s film look, the grain and everyone's faces the same. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: still open",
+      "text": "Make a faded 1990s film photo of a small Canadian [MY KIND OF SHOP, like corner bakery or hardware store] on a snowy winter morning. Snowbanks on both sides of the door, the path shovelled, warm light in the windows, a hand-painted sign that says \"OPEN\" and nothing else. One person in a long scarf is stomping snow off their boots at the door. Warm colours, soft grain, cosy mood. No other text, no logos, no brand names."
+    }
+  ],
+  "tips": [
+    "Small details sell the era: puffy snowsuits, scarves over mouths, a mitten on a string, a toque with a pompom.",
+    "Ask for \"faded film photo\" and \"soft grain\". Sharp, glossy pictures don't feel like a memory.",
+    "Only put other people's kids in it if their families said yes. Made-up kids are fine.",
+    "Say in your caption it's an AI recreation of your memory, not a real old photo."
+  ],
+  "tags": ["nostalgia", "winter", "canada", "retro", "business"]
+}

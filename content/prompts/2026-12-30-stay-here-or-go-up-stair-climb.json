@@ -1,0 +1,40 @@
+{
+  "slug": "stay-here-or-go-up-stair-climb",
+  "title": "\"We could stay here or we could go up\": you at the bottom of the stairs, choosing to climb into 2027",
+  "published": "2026-12-30T00:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Gemini", "ChatGPT"],
+  "summary": "One photo of you, one long staircase or hill, and a short clip where you look up, decide, and start climbing toward your 2027 goal.",
+  "why": "A TikTok trend tracker (Virlo) reported on December 29, 2026 that 41 creators posted this motivation format in the past week, up from 11 the week before, across 776 scanned TikTok and Instagram videos with about 85 million views. People film themselves chasing a goal, like the gym, work or a hike, over a spoken line that starts \"We could stay here or we could go up.\" This pack is the AI version: one photo becomes the climb.",
+  "steps": [
+    "Pick one clear, well-lit photo of yourself, full body if you can. Wear what you'd wear for your goal: gym clothes, work clothes or a winter hiking coat.",
+    "Paste the main prompt into an image-to-video tool like Kling or Gemini with your photo. Make a 5 to 8 second clip.",
+    "Use ChatGPT with the text prompt below to write the three short lines for your on-screen text.",
+    "Add the trending sound in the app, or record your own line. The original sound has swearing, so pick a clean version if your audience is family or customers."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the long staircase",
+      "text": "Use my photo. I stand at the bottom of a long outdoor stone staircase on a cold, clear winter morning, breath showing in the air. The stairs climb up a hill toward a bright golden sky. I look up the stairs for a second, then glance back at the camera with a small, calm smile, as if to say \"well?\". Then I turn and start climbing with steady, strong steps. The camera stays low behind me and slowly tilts up as I climb toward the light. Keep my face, body, hair and clothes exactly like the photo. Realistic, cinematic, 5 to 8 seconds. No text, no logos."
+    },
+    {
+      "label": "Variation: the snowy hill hike",
+      "text": "Use my photo. I stand at the foot of a steep snowy hill in a Canadian forest, in a warm winter coat and toque, with a small backpack. Soft snow falls. I look up the trail to the sunny ridge at the top, nod once, and start walking up, leaving deep footprints. The camera follows from behind and rises slowly to show how high the ridge is. Keep me looking exactly like the photo. Realistic, quiet, determined mood. No text, no logos."
+    },
+    {
+      "label": "Text: three lines for your goal",
+      "text": "Help me write on-screen text for a short motivation video for the new year. My goal for 2027 is [YOUR GOAL, like running a 10K, finishing my course or saving for a trip]. Write three very short lines, under eight words each: line 1 is where I am now, line 2 is the choice, line 3 is where I'm going. Keep it honest and hopeful, not preachy. Give me three different sets to choose from."
+    },
+    {
+      "label": "Variation for a small business: the next floor",
+      "text": "Use my photo. I stand at the bottom of the stairs inside my own shop or studio, in my work clothes, holding [ONE THING I MAKE OR SELL]. Warm morning light comes from the top of the stairs. I look up, glance at the camera with a small smile, and start walking up with it. The camera follows from behind and tilts up toward the light. Keep me and my space looking exactly like the photo. Realistic, cinematic, no text, no logos, no brand names."
+    }
+  ],
+  "tips": [
+    "The glance back at the camera is the moment people react to. Ask for it clearly, and keep it short.",
+    "Put your real goal on screen in a few words. Specific goals feel more honest than \"big things coming\".",
+    "If your feet slide or the stairs bend oddly, ask for fewer steps and a slower walk, then try again.",
+    "Say in your caption that the clip was made with AI from your photo."
+  ],
+  "tags": ["motivation", "new-year", "2027", "image-to-video", "business"]
+}
