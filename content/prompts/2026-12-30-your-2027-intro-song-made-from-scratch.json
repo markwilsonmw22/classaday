@@ -1,0 +1,40 @@
+{
+  "slug": "your-2027-intro-song-made-from-scratch",
+  "title": "Your 2027 intro song, made from scratch: a short theme for the year you're walking into",
+  "published": "2026-12-30T18:38:00Z",
+  "kind": "voice",
+  "tools": ["Flow Music", "Gemini", "ElevenLabs", "ChatGPT"],
+  "summary": "Skip the random pick. Write a 30-second original entrance song about your plans for 2027, then film yourself walking into the new year to it.",
+  "why": "Fast Company reported on December 28, 2026 that TikTok users are posting their \"2026 exit song\", and that a follow-up is growing: people posting an \"intro song\" for 2027 with clips about the year ahead. Our earlier exit song pack was about leaving 2026 under an exit sign. This one is the other half: an original song for walking in, made with an AI music tool.",
+  "steps": [
+    "Jot down three things you want from 2027 and one word for the mood, like brave, calm or loud.",
+    "Use the text prompt in ChatGPT or Gemini to turn your notes into short lyrics. Fix any line that doesn't sound like you.",
+    "Paste the song prompt and your lyrics into a music tool like Google Flow Music or ElevenLabs. Make a few versions and keep your favourite 30 seconds.",
+    "Film a simple entrance, like walking through your front door or onto a snowy path, and post it with the song and the caption \"my 2027 intro song\"."
+  ],
+  "prompts": [
+    {
+      "label": "Text: lyrics from your plans",
+      "text": "Write lyrics for a 30-second song called \"My 2027 Intro Song\". It's the song I walk into the new year to. My three hopes for 2027 are: [HOPE 1], [HOPE 2], [HOPE 3]. The mood is [ONE WORD, LIKE BRAVE, CALM OR LOUD]. Structure: one short verse of four lines, then a chorus of two lines that is easy to shout along to and says \"twenty twenty-seven\". Plain, everyday words. No lines from existing songs. Give me two versions to choose from."
+    },
+    {
+      "label": "Song prompt: the big entrance",
+      "text": "Make a 30-second original entrance song. It starts quiet, like a door opening: soft synth pads and a ticking clock for 5 seconds. Then a big drum hit, and it bursts into an upbeat, confident pop track with hand claps, bright synths and a strong, warm lead vocal. The chorus lands at about 15 seconds and repeats once. Use these lyrics: [PASTE YOUR LYRICS]. Clean vocals, no explicit words. Don't copy any real artist, song or melody."
+    },
+    {
+      "label": "Variation: the cosy, quiet intro",
+      "text": "Make a 30-second original song for walking calmly into the new year. Slow, gentle pace. Acoustic guitar, soft piano and light brushes on a snare drum, like a quiet winter morning. A soft, friendly vocal sings these lyrics: [PASTE YOUR LYRICS]. Let it build a little in the last 10 seconds and end on a warm, hopeful chord. Don't copy any real artist, song or melody."
+    },
+    {
+      "label": "Variation for a small business: your shop's 2027 theme",
+      "text": "Make a 30-second original theme song for a small [TYPE OF BUSINESS] called \"[YOUR BUSINESS NAME]\" in [YOUR TOWN], to open our first video of 2027. Upbeat and friendly, with hand claps and bright guitar. One short verse about [WHAT YOU MAKE OR DO] and a two-line chorus that says the business name and \"see you in 2027\". Clean lyrics, no real artists' names, no lines or melodies from existing songs."
+    }
+  ],
+  "tips": [
+    "Make the lyrics first and fix them by hand. It's quicker than remaking the audio over and over.",
+    "Describe the sound with moods and instruments. Don't name famous singers or songs.",
+    "Music tools differ by plan and country, so check what works in Canada before you start. Some, like Google's, add a hidden AI watermark.",
+    "Say the song was made with AI when you post it."
+  ],
+  "tags": ["new-year", "2027", "music", "song", "business"]
+}

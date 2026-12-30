@@ -1,0 +1,40 @@
+{
+  "slug": "six-seven-countdown-2026-to-2027",
+  "title": "\"Six… SEVEN!\": the 2026-to-2027 countdown, with you or your pet weighing the years",
+  "published": "2026-12-30T18:37:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Gemini", "ChatGPT"],
+  "summary": "Palms up, hands bobbing like a scale: a glowing 6 in one hand, a 7 in the other, and 2027 wins at midnight. Made from one photo.",
+  "why": "Because 2026 turns into 2027, the \"6-7\" hand meme has a New Year's version. A pop culture site explained it on December 26, 2026: people split the room, one side shouts \"six\" and the other answers \"seven\" at midnight, with the palms-up, up-and-down hand move. It says New Year's 6-7 GIFs went up on December 17, and a video trend roundup updated December 30 lists it among this month's New Year formats. AI video template sites started offering pet versions on December 29.",
+  "steps": [
+    "Pick one clear photo of you, your crew or your pet, facing the camera, with hands or paws visible.",
+    "Paste the main prompt into an image-to-video tool like Kling, Veo or Gemini with your photo. Make a 6 to 8 second vertical clip.",
+    "If the numbers come out wrong, make the clip without them and add \"6\" and \"7\" (or \"2026\" and \"2027\") as text in your video app instead.",
+    "Post it before midnight, or save it for the countdown and play it on the TV when the room shouts \"seven\"."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: you weigh 2026 against 2027",
+      "text": "Use my photo. I stand in my living room at night with party lights behind me. I hold both hands out in front of me, palms up, and move them up and down one at a time, like a balance scale. A small glowing gold number 6 floats above my left palm, and a glowing gold number 7 floats above my right palm. On the beat, I flick the 6 away over my shoulder and it fades into sparkles. I lift the 7 high, and it grows into large glowing numbers that read exactly \"2027\". Confetti falls. I grin at the camera. Keep my face, hair and clothes exactly like the photo. Vertical 9:16, 6 to 8 seconds, realistic, bright and fun. No other text, no logos."
+    },
+    {
+      "label": "Variation: your pet does the 6-7",
+      "text": "Use my photo of my pet. My pet sits up by a glowing holiday tree, lifts both front paws, and bobs them up and down one at a time, like weighing two things. A small glowing 6 floats over one paw and a 7 over the other. My pet bats the 6 away with a tiny swat, looks very pleased, and big sparkly numbers behind it read exactly \"2027\". Keep my pet's face, fur colour, markings and size exactly like the photo. Vertical 9:16, 6 to 8 seconds, cute and funny. No other text, no logos."
+    },
+    {
+      "label": "Text: a two-team countdown for your party",
+      "text": "I'm hosting a family New Year's Eve party with [NUMBER] people, from age [YOUNGEST] to [OLDEST]. Plan a fun two-team countdown for the last minute of 2026. Team Six shouts \"six\" at 11:59 and Team Seven shouts \"seven\" at midnight, both doing the palms-up, up-and-down hand move. Give me: two team names, a 30-second warm-up rehearsal, three short lines for me to say as host, and one silly tie-breaker if both teams shout at once. Keep it kind, simple and good for kids and grandparents."
+    },
+    {
+      "label": "Variation for a small business: the 6-7 sign-off",
+      "text": "Use my photo of me behind the counter of my small [TYPE OF BUSINESS, LIKE A BAKERY OR BARBERSHOP]. I hold both hands out palms up and bob them up and down like a scale. Over one hand floats a small glowing card that says \"2026\" and over the other a card that says \"2027\". I toss the 2026 card into a recycling bin, then hold up the 2027 card and wink. Behind me, a hand-written sign says \"[YOUR HOLIDAY HOURS OR A SHORT THANK-YOU]\". Keep me and my shop exactly like the photo. Vertical 9:16, 6 to 8 seconds, warm and realistic. No logos or brand names."
+    }
+  ],
+  "tips": [
+    "AI video tools often mix up numbers. Ask for the exact digits in quotes, and if they still come out wrong, add them as text in your video app.",
+    "Keep the hand move slow and big. Fast hand movement is where AI clips get blurry or grow extra fingers.",
+    "Pick your own sound in the app, or record the room shouting \"six… seven!\" at midnight and add it later.",
+    "Say in your caption that the clip was made with AI from your photo."
+  ],
+  "tags": ["new-year", "2027", "meme", "pets", "business"]
+}
