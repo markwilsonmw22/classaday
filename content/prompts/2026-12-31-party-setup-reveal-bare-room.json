@@ -1,0 +1,40 @@
+{
+  "slug": "party-setup-reveal-bare-room",
+  "title": "Party setup reveal: your bare living room, then one cut to the New Year's Eve party",
+  "published": "2026-12-31T06:38:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT", "Kling", "Veo"],
+  "summary": "Photograph your plain room, let AI show you a party version before you decorate, then film the one-cut reveal: empty room, then balloons and lights.",
+  "why": "NewEngen's New Year trends guide (December 4, 2026) lists \"The Party Setup Reveal\": a bare room that becomes a decorated New Year's Eve space in one cut. Hashtag Daily Trends included the same empty-room reveal in its New Year's Eve TikTok trends on December 24, and Trend Rundown's December 30 roundup lists party reveal videos under nights in. Our earlier New Year's Eve transition pack is about your outfit; this one is about the room.",
+  "steps": [
+    "Take one photo of your room as it is now, from the corner where you'll film. Hold the phone at chest height and keep it level.",
+    "Give that photo to Gemini or ChatGPT with the main prompt to see a party version. Change the colours or props until you like it, then use it as your shopping and setup plan.",
+    "Film the bare room for two seconds from the exact same spot, decorate, then film the finished room from that spot again. A tripod or a stack of books keeps the frame matched.",
+    "Join the two clips on a beat in your editing app. No time to decorate? Use the image-to-video prompt to make the reveal from your photo, and say it's AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: preview the party room",
+      "text": "Use my photo of my living room. Keep the room exactly as it is: same walls, windows, furniture, floor and camera angle. Decorate it for a cosy New Year's Eve party at home. Add a cluster of balloons in [TWO OR THREE COLOURS, for example gold, black and clear] in one corner, a string of warm fairy lights along the wall, a small table with glasses, a bowl of snacks and a few party hats, and a simple paper banner that says \"2027\". Evening light, warm lamps on, a little confetti on the table. Realistic, like a real photo of a real home, not a showroom. No people, no brand names, no logos."
+    },
+    {
+      "label": "Variation: the one-cut reveal as a video",
+      "text": "Use my photo of my living room. Start on the room exactly as it is, plain and quiet, in daylight, for two seconds. Then, in one quick cut on a beat, the same room from the same angle is fully decorated for New Year's Eve: [COLOURS] balloons in a corner, warm fairy lights on the wall, a snack table with glasses, a paper banner reading \"2027\", lamps glowing in the evening. A few balloons sway gently and the lights twinkle. Keep the camera perfectly still and the room's layout exactly like my photo. Vertical, 6 to 8 seconds. No people, no logos."
+    },
+    {
+      "label": "Text: a setup plan from your preview",
+      "text": "I'm decorating my living room for a small New Year's Eve party tonight. I have about [TIME] and a budget of about [AMOUNT] dollars. I like [COLOURS OR STYLE] and already have [LIST WHAT YOU OWN, for example string lights, candles, a white tablecloth]. Give me a short shopping list and a setup order, fastest jobs last, so I can film a bare-room clip first and the finished room at the end. Keep it simple and use things I can find at a dollar store or grocery store."
+    },
+    {
+      "label": "Variation for a small business: open for the party",
+      "text": "Use my photo of my café, studio or shop, empty and in daylight. Keep the space, furniture and camera angle exactly as they are. Show it set up for a New Year's event: warm string lights, a few [COLOURS] balloon clusters, small tables with candles in jars, a chalkboard that says \"[YOUR EVENT, for example 'Last coffee of 2026' or 'Open January 2']\". Evening, welcoming, realistic, like a real photo of our space. No crowds, no logos, no brand names, no prices."
+    }
+  ],
+  "tips": [
+    "Film the bare clip first, before a single balloon goes up. It's the half people forget.",
+    "Mark where your phone stood with a bit of tape so the two shots line up.",
+    "Keep candles away from balloons, curtains and streamers, and never leave them burning in an empty room.",
+    "If you post the AI version, say it's an AI preview. If you post the real one, show the AI preview next to it for a fun before-and-after."
+  ],
+  "tags": ["new-year", "party", "decor", "transition", "business"]
+}

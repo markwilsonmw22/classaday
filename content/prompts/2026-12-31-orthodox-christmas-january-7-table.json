@@ -1,0 +1,40 @@
+{
+  "slug": "orthodox-christmas-january-7-table",
+  "title": "Christmas on January 7: a Christmas Eve table picture and greeting in your family's own words",
+  "published": "2026-12-31T06:38:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Many Orthodox families in Canada celebrate Christmas on January 7. Use AI for a warm greeting and a table picture that match what your family really does.",
+  "why": "Time and Date's Canada holiday page confirms Orthodox Christmas Day falls on Thursday, January 7, 2027, and notes that many Orthodox Christians in Canada mark it then, often after a fast that ends with a festive meal and with white tablecloths, straw and candles on the table. Most of our holiday packs were timed for December 25, so this one gives families who celebrate a week later something ready to use.",
+  "steps": [
+    "Tell the AI what your family really does on Christmas Eve and Christmas Day: the dishes, the church, the songs, the people at the table. Traditions differ a lot from family to family.",
+    "Use the greeting prompt to get a few short messages in English, plus your family's language if you like. Have someone who speaks it check the words.",
+    "Make a table picture with the image prompt, or better, take a real photo of your own table and ask AI to suggest a caption.",
+    "Send greetings on the morning of January 7, or post on the evening of January 6 if your family celebrates Christmas Eve."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: a greeting in your family's words",
+      "text": "My family celebrates Christmas on January 7. On Christmas Eve we usually [LIST WHAT YOU REALLY DO: dishes, church, songs, who comes]. Write five short Christmas greetings I can send to family and friends, each under 30 words. Make them warm and personal, mention one or two of the things we really do, and keep a respectful tone. If I tell you our language, [LANGUAGE], also give the traditional Christmas greeting in that language with how to say it, and remind me to check it with a speaker. Don't invent traditions I didn't mention."
+    },
+    {
+      "label": "Variation: a Christmas Eve table picture",
+      "text": "Create a warm, realistic photo of a family Christmas Eve table at home in the evening. A white tablecloth with a little straw showing under it. A round braided bread in the centre with a candle beside it. Small bowls of [DISHES YOUR FAMILY MAKES]. Soft candlelight, snow outside a dark window, warm golds and whites. Simple and homely, not fancy. No people, no text, no logos. Leave space at the top for a greeting."
+    },
+    {
+      "label": "Variation: explain it for kids and friends",
+      "text": "Explain in five short, friendly sentences why some families celebrate Christmas on January 7, for my kids aged [AGES] or for friends who celebrate on December 25. Keep it simple and accurate, and don't take sides on which date is right. Then suggest two small things we can do together on January 6 or 7 in under 20 minutes."
+    },
+    {
+      "label": "Variation for a small business: a kind note for January 7",
+      "text": "I run [TYPE OF BUSINESS] in [TOWN]. Many of our customers celebrate Christmas on January 7. Write a short, warm post wishing them a merry Christmas, under 50 words, and say [OUR REAL HOURS OR ONE REAL THING WE'RE DOING, for example 'we're open until 3 pm on January 6']. No sales pressure, no made-up deals, numbers or traditions."
+    }
+  ],
+  "tips": [
+    "Ask the AI to keep to what you told it. Families celebrate in different ways, and a guessed tradition can feel wrong.",
+    "Get greetings in your family's language checked by a relative before you send them.",
+    "A real photo of your own table, even a messy one, means more than a perfect AI picture.",
+    "Ask family before you post their faces, and keep kids out of the shot if they'd rather."
+  ],
+  "tags": ["christmas", "orthodox", "holiday", "family", "business"]
+}
