@@ -1,0 +1,40 @@
+{
+  "slug": "2027-bird-you-finally-understand",
+  "title": "\"You'll understand in 2027\": the shaggy snow bird joke finally lands, starring your pet",
+  "published": "2026-12-31T00:45:00Z",
+  "kind": "image",
+  "tools": ["Gemini", "ChatGPT", "Kling"],
+  "summary": "For three years the internet promised you'd understand the snowy bird meme in 2027. Now it's here. Dress your pet up as the bird and post the reveal.",
+  "why": "A weekly meme roundup (Trend Rundown, December 24 to 30, 2026) lists the \"2027 bird\": an AI picture of a shaggy white bird on a snowy peak, shared since 2023 with the promise that you'll \"understand it in 2027\". The countdown ends this week, and the roundup notes there's no secret meaning, since the waiting was the joke. This pack lets you join in with your own pet.",
+  "steps": [
+    "Pick a clear photo of your pet, face in good light.",
+    "Paste the main prompt into Gemini or ChatGPT with the photo to make the picture.",
+    "Post it on January 1 with a caption like \"It's 2027. I finally understand.\" or write your own with the text prompt.",
+    "Want it to move? Put the picture into Kling with the short video prompt below."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: your pet as the snow bird",
+      "text": "Use my photo of my pet. Turn my pet into a tall, mysterious creature standing on a windswept snowy mountain peak. It wears a long, shaggy coat of white feathers like a heavy winter cloak, with a high feathered collar. Its face is my pet's real face, calm and serious, staring into the distance. Pale grey sky, light snow blowing sideways, soft and eerie but not scary. Slightly grainy, like an old mysterious photo. Keep my pet's face, eye colour and markings exactly like the photo. Vertical. No text, no logos."
+    },
+    {
+      "label": "Variation: you finally get it",
+      "text": "Use my photo. I sit on a cosy couch in a warm living room on New Year's morning, wrapped in a blanket, holding a mug. On the TV screen behind me is a picture of a shaggy white feathered creature on a snowy peak. I look at the camera with a slow, wise nod, like I finally understand something deep. Keep my face, hair and body exactly like the photo. Warm, funny, natural light. Vertical. No text on the TV, no logos."
+    },
+    {
+      "label": "Video: the slow head turn",
+      "text": "Animate this picture. Snow blows across the peak. The feathered creature stands still for two seconds, then slowly turns its head to look straight at the camera and blinks once. Wind ruffles the feathers. Quiet, mysterious, a little funny. Keep the face exactly the same. 5 seconds, vertical."
+    },
+    {
+      "label": "Text: captions for the big reveal",
+      "text": "Write 8 short, funny captions for a January 1, 2027 post. The joke: for years people said you'd only understand a mysterious snowy bird meme in 2027, and now it's 2027. My post shows [MY PET OR ME] as the bird. Keep each caption under 10 words. Some can pretend to reveal a deep meaning, then undercut it. Keep it kind and silly. Add two versions that work for a small business that sells [WHAT I SELL]."
+    }
+  ],
+  "tips": [
+    "The joke works best posted on January 1, when everyone remembers the promise.",
+    "Fluffy pets look the most like the feathered coat. Short-haired pets look great too, they just get a bigger cloak.",
+    "Keep the mood eerie but soft. Skip anything creepy or gross.",
+    "Say in your caption that the picture was made with AI."
+  ],
+  "tags": ["new-year", "2027", "meme", "pets", "business"]
+}

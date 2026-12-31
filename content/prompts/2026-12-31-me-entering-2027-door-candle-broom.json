@@ -1,0 +1,40 @@
+{
+  "slug": "me-entering-2027-door-candle-broom",
+  "title": "\"Me entering 2027\": you or your pet nudge open the 2027 door with a broom and a candle",
+  "published": "2026-12-31T00:45:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Gemini", "ChatGPT"],
+  "summary": "A dark hallway, a door marked 2027, a candle and a broom. You or your pet poke it open, peek in, and decide that's enough for now.",
+  "why": "A trend tracker (Trend Rundown) listed the \"Entering 2027\" cat among the top memes of December 24 to 30, 2026. It started with an AI clip dated December 18: a tuxedo cat pokes a \"2027\" door open with a broom, holds up a candle and backs off. People caption it \"me entering 2027\" to show how nervous they feel about the new year. This pack lets you make your own version with your pet or yourself.",
+  "steps": [
+    "Pick one clear photo of your pet or yourself, full body if you can, in soft light.",
+    "Paste the main prompt into an image-to-video tool like Kling, Veo or Gemini with your photo. Make a 6 to 10 second vertical clip.",
+    "Add the caption \"me entering 2027\" on screen, or write your own with the ChatGPT prompt below.",
+    "Post it before or just after midnight, when everyone feels the same mix of nerves and hope."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: your pet at the 2027 door",
+      "text": "Use my photo of my pet. A dim, old-fashioned hallway with faded patterned wallpaper. My pet stands on its back legs, holding a small lit candle in one paw and a wooden broom in the other. In front of it is a plain cream door with \"2027\" painted on it. My pet slowly reaches out with the broom handle and pushes the door open a crack. Warm candlelight flickers. My pet leans in, peeks through the gap with wide eyes, then slowly steps back and pulls the door shut again. Keep my pet's face, fur colour and markings exactly like the photo. Quiet, spooky-funny mood, not scary. Vertical, 6 to 10 seconds. No other text, no logos."
+    },
+    {
+      "label": "Variation: you at the door",
+      "text": "Use my photo. A dim hallway with old patterned wallpaper and creaky wooden floors. I am in cosy pyjamas and thick wool socks, holding a lit candle and a broom. A cream door ahead has \"2027\" painted on it. I tiptoe up, push the door open with the end of the broom, and peek in. Behind it is a second, identical door that also says \"2027\". I look at the camera with a tired, comic stare. Keep my face, hair and body exactly like the photo. Soft candlelight, gentle comic timing, vertical, 6 to 10 seconds. No other text, no logos."
+    },
+    {
+      "label": "Text: captions for your clip",
+      "text": "Write 8 short on-screen captions for a funny video where my [PET OR I] nervously open a door marked 2027 with a broom and a candle, then back away. The mood is \"nervous but hopeful about the new year\". Keep each caption under 8 words. Make them kind and relatable, not gloomy. Include two that fit a [MY JOB OR HOBBY] angle."
+    },
+    {
+      "label": "Variation for a small business: opening the 2027 door",
+      "text": "Use my photo of my small shop or studio. Night time, lights off, one lit candle on the counter. A door at the back of the room has \"2027\" painted on it. A hand holds a broom and gently pushes the door open. Behind it, warm light spills out and shows a glimpse of [ONE THING I'M LAUNCHING OR DOING IN 2027, LIKE A NEW MENU OR A NEW CLASS]. Keep my space looking like the photo. Cosy, funny, a little mysterious, vertical, 6 to 10 seconds. No other text, no logos, no brand names."
+    }
+  ],
+  "tips": [
+    "The slow peek and the step back are the joke. Ask for a short pause before your pet or you retreat.",
+    "If the candle flame jumps around or the broom melts into a hand, add \"keep the candle and broom solid and steady\" and try again.",
+    "Keep it light. It's about the nerves of a fresh start, not dread.",
+    "Say in your caption that the clip was made with AI from your photo."
+  ],
+  "tags": ["new-year", "2027", "pets", "meme", "business"]
+}

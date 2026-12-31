@@ -1,0 +1,40 @@
+{
+  "slug": "stone-statue-breaks-free-2027",
+  "title": "Stone in 2026, free in 2027: you crack out of a stone statue and walk into the sun",
+  "published": "2026-12-31T00:45:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Gemini", "Higgsfield"],
+  "summary": "Your photo becomes a grey stone statue under a \"2026\" title. At \"2027\" the stone cracks, your eyes open, and you shake off the dust and step into warm light.",
+  "why": "On December 30, 2026, a trend roundup (Trend Rundown) listed \"2026 stone statue 2027\" first among New Year's Eve TikTok trends: an AI template where you start as a statue in a quarry and step out into sunshine when the year changes to 2027. Template sites describe it as made popular by a TikTok creator in late December. This pack is a gentler version with no hammers: the stone just cracks and falls away.",
+  "steps": [
+    "Pick one clear photo of yourself, standing, full body if you can, with your face in good light.",
+    "Paste the main prompt into an image-to-video tool like Kling, Veo, Gemini or Higgsfield with your photo. Ask for 8 to 10 seconds, vertical.",
+    "Add the year titles on screen in your editing app: \"2026\" in grey at the start, \"2027\" in warm yellow when the stone cracks.",
+    "Put the switch to 2027 on a beat drop in your sound, so the crack lands with the music."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: crack out of the stone",
+      "text": "Use my photo. Start with me as a grey stone statue standing in a quiet, dusty stone quarry under a cloudy sky. I am completely still, covered in fine grey dust. After about four seconds, thin cracks spread across the stone. One stone hand slowly curls into a fist. Flakes of stone fall from my face and my eyes open. Golden sunlight breaks through the clouds and floods the quarry. I stand tall, brush the dust off my shoulders and walk calmly toward the sun. Keep my face, hair, body and clothes exactly like the photo once the stone falls away. Cinematic, hopeful, slow, vertical, 8 to 10 seconds. No text, no logos."
+    },
+    {
+      "label": "Variation: your pet as the statue",
+      "text": "Use my photo of my pet. My pet sits as a grey stone statue on a small stone base in a snowy town square. Everything is still and grey. Then the stone cracks, flakes fall off, and my pet's real fur and colours show through. It shakes off the dust like after a bath, sneezes once, and trots off toward warm golden morning light. Keep my pet's face, fur colour and markings exactly like the photo. Gentle, funny, hopeful, vertical, 8 seconds. No text, no logos."
+    },
+    {
+      "label": "Text: what you're leaving in the stone",
+      "text": "Help me write on-screen text for a short video where I start as a stone statue in 2026 and break free in 2027. I want two short lines. Line one is what kept me stuck in 2026, in five words or less, and it must be light and not too personal. Line two is what I'm stepping into in 2027, in five words or less. My year was about [ONE OR TWO THINGS]. Give me six pairs to choose from, some funny and some sincere."
+    },
+    {
+      "label": "Variation for a small business: the shop wakes up",
+      "text": "Use my photo of my shop front or workspace. The whole scene starts as grey stone, like a carved model, under a cloudy sky. Then cracks spread, the stone flakes away, and the real colours, lights and [ONE THING I SELL OR MAKE] show through. Warm sunlight fills the space and the door swings open. Keep my space looking exactly like the photo once the stone falls away. Hopeful, cinematic, vertical, 8 seconds. No other text, no logos, no brand names."
+    }
+  ],
+  "tips": [
+    "Ask for the stone to \"crack and flake away\" rather than smash. It looks better and keeps your face intact.",
+    "If your face changes when the stone falls off, add \"my face must match the photo exactly\" and try a photo where you face the camera.",
+    "Keep the 2026 part short. The payoff is the light and the walk.",
+    "Say in your caption that the clip was made with AI from your photo."
+  ],
+  "tags": ["new-year", "2027", "transformation", "image-to-video", "business"]
+}
