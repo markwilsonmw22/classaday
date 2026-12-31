@@ -1,0 +1,40 @@
+{
+  "slug": "2027-ins-and-outs-list",
+  "title": "Your 2027 ins and outs: a two-column list instead of resolutions",
+  "published": "2026-12-31T12:37:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Claude", "Gemini", "Meta AI"],
+  "summary": "Skip resolutions. AI helps you sort your habits into a short, specific \"in for 2027\" and \"out for 2027\" list, then lays it out as a clean two-column graphic.",
+  "why": "A New Year's Eve trend roundup updated December 30, 2026 lists \"ins and outs\" lists next to joke resolution slideshows as a current night-in format. Several newsletters posted their own 2027 ins and outs on December 29 and 30, and an explainer published December 30 calls it a gentler swap for big resolutions. It's the two-sided version of our \"things I'm leaving behind in 2026\" pack.",
+  "steps": [
+    "Brain-dump for two minutes: what you want more of next year, and what you're done with. Messy is fine.",
+    "Paste the main prompt with your notes. Pick the 5 to 7 lines per side that sound most like you.",
+    "Use the design prompt to turn the list into a graphic, or type it into a plain two-column slide yourself.",
+    "Post it as one image or a two-slide carousel (ins first, outs second), and ask people to share one of theirs in the comments."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: from brain dump to list",
+      "text": "Help me write my 2027 ins and outs list. Here are my messy notes: [PASTE YOUR NOTES]. Make two columns, IN and OUT, with 6 lines each. Each line is 2 to 6 words, specific and a bit playful, like 'IN: walking to get coffee' and 'OUT: replying to emails at midnight'. Mix small daily habits with a few bigger ideas. Pair some lines so an out has a matching in. Keep it kind, not preachy. Leave out anything about money amounts, weight, diets or other people's flaws. Give me two versions: one sincere and one funnier."
+    },
+    {
+      "label": "Design prompt: the two-column graphic",
+      "text": "Make a clean graphic of my 2027 ins and outs list in a 4:5 shape. Title at the top: 'IN & OUT 2027' in big bold letters. Two columns below: IN on the left with a small upward arrow, OUT on the right with a small crossed-out mark. Off-white paper background, black text, one accent colour [PICK A COLOUR] for the headings. Large, easy-to-read type and plenty of space. No logos, no photos of people. Spell every word exactly as I give it here: [PASTE YOUR FINAL LIST]."
+    },
+    {
+      "label": "Variation: oddly specific edition",
+      "text": "Rewrite my 2027 ins and outs list so every line is oddly specific to my real life, the kind of detail that makes friends laugh because it's true. My life in a few lines: [WHERE YOU LIVE, YOUR ROUTINE, A HOBBY, A PET, A RUNNING JOKE]. Keep 5 lines per side, 3 to 8 words each. Canadian details welcome, like winter boots, the long commute or the first patio day. No names of real people or brands."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "Write a 2027 ins and outs list for my business, [TYPE OF BUSINESS] in [TOWN], to post on social media. IN: 5 things we're doing more of next year (for example new hours, a new product, a workshop, a local event). OUT: 5 things we're dropping that customers will be glad to hear (for example long waits, a confusing order form, plastic bags). Only use changes I list here: [YOUR REAL PLANS]. Don't invent offers, prices or numbers. Short, friendly lines, then a one-line caption that asks customers for one thing they'd like to see in 2027."
+    }
+  ],
+  "tips": [
+    "Specific beats grand. 'IN: lunch away from my desk' gets more replies than 'IN: balance'.",
+    "AI image tools still misspell words sometimes. Check every line on the graphic before you post, or add the text yourself in a free design app.",
+    "Keep private things off a public list. Money, health and family details can stay in your own notes.",
+    "Save the list and look at it again in March. A short list is easier to keep than a long one."
+  ],
+  "tags": ["new-year", "2027", "list", "carousel", "business"]
+}
