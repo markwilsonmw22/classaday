@@ -1,0 +1,40 @@
+{
+  "slug": "confetti-pop-on-the-beat",
+  "title": "Confetti pop on the beat: you sing the chorus, and the sky bursts on the big hit",
+  "published": "2026-12-31T18:50:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Runway", "Higgsfield"],
+  "summary": "One photo of you becomes a short clip: you sing to the camera, and confetti, or a puff of Canadian snow, bursts over you right on the beat.",
+  "why": "Virlo's trend tracker (checked December 31, 2026) lists the \"Boom Clap confetti pop\" format: people lip-sync a 2014 pop chorus and a friend fires confetti on the big beat. It counts about 1,550 TikTok and Instagram videos and 55 creators posting it in the last week. Oakgen's guide (updated December 10) shows a snowy version where the singer throws snow over their own head. It fits a midnight post, and none of our packs cover the pop itself.",
+  "steps": [
+    "Pick one clear photo of you facing the camera, waist up, with your hands free. Good light on your face matters more than the background.",
+    "Give the photo to your video tool with the main prompt. Ask for 6 to 8 seconds, vertical, and keep the burst in the second half so there's a build-up.",
+    "Add the trending sound in TikTok or Reels, not in the AI tool. Slide the clip until the burst lands exactly on the big beat.",
+    "Want the real thing too? Film it at midnight with a friend holding the popper behind the camera, then post both side by side."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the confetti pop",
+      "text": "Use my photo. Keep my face, hair, body and clothes exactly as they are. I stand facing the camera in [PLACE, for example my living room with fairy lights], singing happily along to an upbeat pop chorus. I clap twice, make a heart with my hands, then point at the camera. On the big beat, a burst of [COLOURS, for example gold and silver] confetti explodes from just above the frame and rains down over me. I laugh and keep singing as it falls. Handheld phone feel, warm evening light, the confetti catching the light. Vertical, 6 to 8 seconds. No text, no logos."
+    },
+    {
+      "label": "Variation: the Canadian snow version",
+      "text": "Use my photo. Keep my face, hair and winter clothes exactly as they are. I stand in a snowy backyard or park at dusk, in a toque and a warm coat, singing along to an upbeat chorus. I clap, then scoop up a big double handful of fresh powder. On the big beat, I toss it straight up and it falls back over me in a soft sparkly cloud. I shake my head, laughing. Blue evening light, a string of warm lights on a fence behind me, my breath showing in the cold. Vertical, 6 to 8 seconds. No text, no logos."
+    },
+    {
+      "label": "Variation: midnight with your crew or your pet",
+      "text": "Use my photo of [ME AND MY FRIENDS / ME AND MY DOG]. Keep everyone looking exactly as they do in the photo. We're on a couch in party hats just before midnight, singing along to an upbeat chorus while my pet looks on calmly. On the big beat, streamers and confetti burst over all of us. Everyone cheers, and the pet blinks, totally unbothered, with a piece of confetti on its head. Warm lamp light, a small sign reading \"2027\" behind us. Vertical, 6 to 8 seconds. No logos."
+    },
+    {
+      "label": "Variation for a small business: the big reveal",
+      "text": "Use my photo of me behind my counter or worktable, holding [MY PRODUCT, for example a new candle scent or a fresh cake]. Keep me, my product and my space exactly as they are. I smile and sing along to an upbeat chorus, then lift the product toward the camera. On the big beat, confetti in [MY BRAND COLOURS] bursts down from above and settles around it. I give a little bow. Bright, clean light, realistic, like a real phone video in my shop. Vertical, 6 to 8 seconds. No other text, no logos, no prices."
+    }
+  ],
+  "tips": [
+    "Add the music in the app, not the AI tool. The trending sound gets you into the trend's feed, and you don't need the lyrics in your prompt.",
+    "If the burst comes too early, add \"the confetti bursts at second 4\" to your prompt and try again.",
+    "Filming it for real? Point the popper up and away from faces, and keep it away from candles. Biodegradable or paper confetti is easier to clean up.",
+    "If you post the AI version, say it's AI in your caption."
+  ],
+  "tags": ["new-year", "confetti", "lip-sync", "image-to-video", "business"]
+}
