@@ -1,0 +1,40 @@
+{
+  "slug": "three-kings-day-hidden-figurine-table",
+  "title": "Three Kings Day: your family around the king cake, and a card for whoever finds the figurine",
+  "published": "2027-01-01T06:40:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini"],
+  "summary": "Turn a family photo into a warm January 6 table picture with a ring-shaped rosca or a galette des rois, then make a fun \"you found it!\" card.",
+  "why": "Three Kings Day (Día de Reyes, Epiphany) is on January 6, 2027. A December 30, 2026 roundup of TikTok trends in Qué!, citing SocialPilot's weekly report, lists #roscadereyes with about 171,400 videos about the king cake with a hidden figurine.",
+  "steps": [
+    "Pick a clear photo of your family or friends, with everyone who agreed to be in it. Faces should be easy to see.",
+    "Choose your cake: a ring-shaped rosca with candied fruit, or a flat, golden galette des rois with a paper crown, as many families in Quebec have.",
+    "Paste the main prompt with your photo. Then make the \"you found it\" card for the person who gets the figurine.",
+    "Post the table picture on January 5 or 6 with a greeting in your family's own words."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the family table",
+      "text": "Use my photo. Keep every person's face, hair, skin tone and age exactly as they are, and keep the same number of people. Seat us around a dining table on the evening of January 6, laughing and leaning in. In the centre, put a large [RING-SHAPED SWEET BREAD TOPPED WITH STRIPS OF CANDIED FRUIT AND SUGAR / FLAT, GOLDEN PUFF PASTRY CAKE WITH A SCORED TOP AND A GOLD PAPER CROWN ON IT], with one slice cut out and a tiny figurine peeking out. Add mugs of hot chocolate, warm lamp light, and a window with snow falling outside. Natural photo look, vertical 4:5 shape, no text, no logos."
+    },
+    {
+      "label": "\"You found it!\" card",
+      "text": "Make a cheerful card for the person who found the hidden figurine in our king cake. In the centre, a small, shiny figurine sitting on a slice of cake on a plate. Around it, a ring of gold stars and tiny paper crowns. At the top, the words \"You found it!\" and at the bottom, \"[NAME], Three Kings Day 2027\". Warm gold, cream and deep red colours. Square shape. Spell the words exactly as written. No other text, no logos."
+    },
+    {
+      "label": "Variation: three crowns for the kids",
+      "text": "Use this photo of my kids. Keep their faces, hair and ages exactly the same. Put a simple gold paper crown on each head and dress them in bright, flowing robes in deep blue, red and green, like a school play. Have them holding up one slice of king cake together and grinning. Soft, warm light, snowy window behind them. Natural photo look, vertical 4:5 shape, no text."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "Use this photo of the king cake I sell: [DESCRIBE IT]. Keep the cake exactly as it is: shape, topping and size. Place it on a wooden counter with a gold paper crown beside it, a handwritten chalkboard behind it, and warm bakery light. Leave clear space at the top for my own text. Vertical 4:5 shape, clean photo look, no added text or logos. Only show the cake I really make."
+    }
+  ],
+  "tips": [
+    "Families share the king cake in different ways. Ask your elders what yours does, and say it in your own caption.",
+    "If the AI changes someone's face, redo the picture and repeat \"keep every face exactly the same\".",
+    "Tell people the picture was made with AI if they might think it's a real photo.",
+    "Only use photos of people who have agreed, and ask before you post them."
+  ],
+  "tags": ["three-kings-day", "holiday", "family", "baking", "business"]
+}

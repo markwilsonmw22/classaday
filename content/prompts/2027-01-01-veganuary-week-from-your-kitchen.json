@@ -1,0 +1,40 @@
+{
+  "slug": "veganuary-week-from-your-kitchen",
+  "title": "Veganuary week one: a plant-based meal plan built from what's already in your kitchen",
+  "published": "2027-01-01T06:40:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Snap or list what's in your fridge and pantry, and get seven easy plant-based dinners, a short grocery list and one recipe card to share.",
+  "why": "Veganuary runs from January 1 to 31. A December 30, 2026 roundup of TikTok trends in Qué!, citing SocialPilot's weekly report, lists #veganuary with about 79,800 videos, and a YouGov poll from December 18 found 3% of Britons plan a vegan January 2027.",
+  "steps": [
+    "Take a quick photo of your fridge and pantry shelves, or type a list of what you have. Include spices and sauces.",
+    "Paste the main prompt with your photo or list. Say how many people you cook for and how much time you have on weeknights.",
+    "Pick your favourite dinner from the plan and ask for the recipe card prompt, so you have something to post or stick on the fridge.",
+    "Post day one as a Story or Reel with #veganuary, then share how the week went."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: seven dinners from what I have",
+      "text": "I'm trying Veganuary this month. Here is what's in my kitchen: [PHOTO OR LIST]. I cook for [NUMBER] people and have about [MINUTES] minutes on weeknights. Plan seven simple plant-based dinners that use as much of what I already have as possible. Keep each one to a short name, one line on how to make it, and the time it takes. Use winter produce that's easy to find in Canada, like squash, cabbage, carrots, potatoes, lentils and frozen peas. Then give me one short grocery list for the week, grouped by store section. Use plain English. Don't give health or diet advice, just the food."
+    },
+    {
+      "label": "Recipe card to share",
+      "text": "Make a clean, cosy recipe card for [DISH NAME]. Top: the dish name in big friendly letters and \"Veganuary, day [NUMBER]\" in small letters. Middle: a bright overhead photo of the finished dish in a simple bowl on a wooden table, with winter light from a window. Bottom: [PASTE INGREDIENTS] on the left and [PASTE 4 TO 6 SHORT STEPS] on the right. Vertical 4:5 shape. Spell every word exactly as written. No logos or brand names."
+    },
+    {
+      "label": "Variation: swap one family favourite",
+      "text": "Our family loves [DISH, FOR EXAMPLE SHEPHERD'S PIE OR CHILI]. Make a plant-based version that still feels like the same meal. Keep the flavours and the look close to the original. Give me the ingredients, short steps, and one tip for picky eaters. Use ingredients I can get at a regular Canadian grocery store."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "I run [TYPE OF BUSINESS, FOR EXAMPLE A CAFÉ OR BAKERY]. Here is my current menu: [PASTE MENU]. Suggest three plant-based items I could add for January using ingredients I already stock, with a short, honest menu description for each. Then write one Instagram caption announcing them, under 60 words, with no made-up claims. Only include items I confirm I can actually make."
+    }
+  ],
+  "tips": [
+    "A photo of your shelves works better than a vague list. The AI can see the half-used jar of peanut butter you forgot about.",
+    "If a recipe looks odd, ask for a simpler version. You can also ask for \"one pot\" or \"no oven\" meals.",
+    "Check labels yourself for ingredients you need to avoid. AI can miss what's inside packaged foods.",
+    "Keep it about food. For health or diet questions, talk to a doctor or dietitian."
+  ],
+  "tags": ["veganuary", "food", "recipes", "planning", "business"]
+}

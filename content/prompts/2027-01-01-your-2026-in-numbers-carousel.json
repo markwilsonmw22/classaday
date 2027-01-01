@@ -1,0 +1,40 @@
+{
+  "slug": "your-2026-in-numbers-carousel",
+  "title": "Your 2026 in numbers: the big stats of your year, one bold slide at a time",
+  "published": "2027-01-01T06:40:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "Dump your notes about the year and get eight fun, true stats, then turn each one into a big-number slide for a carousel or Reel.",
+  "why": "A December 30, 2026 roundup of TikTok trends in Qué!, citing SocialPilot's weekly report, says the song \"Seasons of Love\" is in about 2.9 million videos, with its famous count of minutes in a year fitting year-in-numbers recaps. It also says TikTok's Recap Your 2026 stays open until January 6. Our other recap packs use photos; this one is all about the numbers.",
+  "steps": [
+    "Write a messy list of things you can count from 2026: books read, trips, kilometres walked, coffees, new skills, pets adopted, hockey games watched. Rough numbers are fine if you say so.",
+    "Paste the main prompt with your list. Pick your favourite eight stats from what comes back.",
+    "Make one slide per stat with the slide prompt, plus a cover. Keep the same colours on every slide.",
+    "Post them as a carousel, or line them up in a Reel with a trending sound, one number per beat."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: find the stats",
+      "text": "Here are my notes about my 2026: [PASTE YOUR LIST]. Turn them into eight short, fun stats for a \"My 2026 in numbers\" post. Each stat is one big number and a short line under it, under 10 words, for example \"212 / cups of coffee, mostly reheated\". Use only the numbers I gave you. If a number is a guess, add \"about\". Mix proud moments with small, funny ones. End with one number for 2027 that's a goal, not a fact. Plain English, a little playful."
+    },
+    {
+      "label": "Slide design for each number",
+      "text": "Make a bold, simple slide for a year-in-numbers carousel. A big number in the centre: \"[NUMBER]\". Under it, in smaller letters: \"[SHORT LINE]\". Plain cream background with one small doodle in the corner that matches the stat, like [A COFFEE CUP / A BOOK / A PAW PRINT / A SNOWFLAKE]. Deep navy and warm coral colours only. Vertical 4:5 shape. Spell the words and number exactly as written. No other text, no logos."
+    },
+    {
+      "label": "Variation: your pet's year in numbers",
+      "text": "Here are notes about my pet's 2026: [PASTE, FOR EXAMPLE WALKS, NAPS, SOCKS STOLEN, VET-FREE MONTHS]. Write six short, funny stats in my pet's voice, one big number and a line under 10 words each. Use only the numbers I gave you, with \"about\" for guesses. End with one cheeky goal for 2027."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "I run [TYPE OF BUSINESS]. Here are real numbers from my 2026: [PASTE, FOR EXAMPLE ORDERS PACKED, NEW PRODUCTS, MARKETS ATTENDED, CUPS POURED]. Write six short stats for a \"Our 2026 in numbers\" post, one big number and a warm line under 10 words each. Use only the numbers I gave you. Don't add customer counts, reviews or sales figures I didn't give you. End with a thank-you line to our customers."
+    }
+  ],
+  "tips": [
+    "Only post numbers you're happy to share. Skip money, health and anything private.",
+    "The small, silly stats get the most comments. One \"socks lost in the dryer\" beats three serious ones.",
+    "Use the trending sound in the app itself. Don't paste song lyrics onto your slides.",
+    "Keep every slide in the same colours and font, so the carousel feels like one piece."
+  ],
+  "tags": ["year-in-review", "carousel", "stats", "pets", "business"]
+}
