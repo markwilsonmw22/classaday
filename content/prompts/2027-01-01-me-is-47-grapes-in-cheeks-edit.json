@@ -1,0 +1,40 @@
+{
+  "slug": "me-is-47-grapes-in-cheeks-edit",
+  "title": "\"Me is 47\": an AI edit that stuffs your cheeks with grapes (no real grapes needed)",
+  "published": "2027-01-01T18:45:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "Kling"],
+  "summary": "The deadpan \"How many grapes can you fit in your mouth? Me is 47\" meme, made safely with AI from your own selfie or pet photo.",
+  "why": "Trend Rundown traces the \"me is 47\" grapes meme to a TikTok post from October 27, 2026, with X listing it as a trending topic on November 11. It reports that in December 2026 the new twist was AI-edited selfies and pet photos with cheeks full of grapes, shared in comment sections, often pushing the count to 100 or 1,000.",
+  "steps": [
+    "Pick a clear, front-facing selfie (or a photo of your pet) with a calm, serious face.",
+    "Paste the main prompt into ChatGPT or Gemini with the photo.",
+    "Post it with the caption \"How many grapes can you fit in your mouth? Me is 47\", or pick a bigger number for the escalating version.",
+    "Want it to move? Put the picture into Kling with the video prompt below."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: your 47-grape selfie",
+      "text": "Use my photo. Edit it so my cheeks are puffed out round and full, and my lips are slightly parted to show they are packed with shiny green grapes, a few peeking out at the corners. My face stays completely serious and deadpan, looking straight at the camera, like this is a normal thing to do. Keep my eyes, eyebrows, hair, skin, clothes and background exactly like the photo. Natural phone-camera look, same lighting. Vertical. No text, no logos."
+    },
+    {
+      "label": "Variation: the escalation (100, then 1,000)",
+      "text": "Use my photo. Make a silly, impossible version of the grapes meme: my whole head is now a giant round ball of shiny green grapes, with my own eyes and eyebrows still showing on the front, looking calm and serious. Grapes spill onto my shoulders and the floor. Keep my hair colour, clothes and background the same as the photo so it is clearly me. Bright, cartoonish and funny, not gross. Vertical. No text."
+    },
+    {
+      "label": "Variation: your pet, AI only",
+      "text": "Use my photo of my pet. Edit it so my pet's cheeks look puffed out and round like a hamster's, with a few plump blueberries peeking out at the mouth. My pet looks calm and unbothered, staring at the camera. Keep my pet's face, fur colour, markings and the background exactly like the photo. Soft, natural light. Vertical. No text."
+    },
+    {
+      "label": "Variation: small business, your product instead of grapes",
+      "text": "Use my photo of me at my shop counter. Edit it so my cheeks are puffed out and full, with a few of [MY SMALL PRODUCT, e.g. mini doughnuts or cookie bites] peeking out of my mouth. I keep a straight, deadpan face. Keep my face, hair, clothes, apron and the shop behind me exactly like the photo. Warm, bright light. Vertical. Leave empty space at the top for a caption like \"How many [PRODUCT] can you fit? Me is 47\". No logos."
+    }
+  ],
+  "tips": [
+    "This is an AI edit only. Don't try it for real: stuffing your mouth with grapes is a choking risk.",
+    "Never give grapes or raisins to dogs, they're toxic to them. That's why the pet version swaps in AI-drawn blueberries.",
+    "The joke lives in the straight face. If the AI adds a smile, ask it to \"keep my expression completely serious\".",
+    "Say in your caption that the picture was made with AI."
+  ],
+  "tags": ["meme", "selfie", "pets", "funny", "business"]
+}
