@@ -1,0 +1,40 @@
+{
+  "slug": "lohri-pongal-sankranti-kite-greeting",
+  "title": "Lohri, Pongal and Sankranti: a kite-filled greeting from your own family photo",
+  "published": "2027-01-01T00:42:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "Meta AI"],
+  "summary": "Turn a family photo into a mid-January harvest festival greeting with bright kites, a warm bonfire or a rice-flour doorstep pattern, in your own words.",
+  "why": "Lohri and Bhogi fall on Thursday, January 14, 2027, and Makar Sankranti and Thai Pongal on Friday, January 15, according to a 2027 festival date guide (dates can differ by one day locally). Many families in Canada mark these days with kites, evening bonfires, doorstep patterns and sesame sweets, so now is the time to make a greeting. This is a planning pack for an upcoming date, not a trend we measured.",
+  "steps": [
+    "Pick a clear photo of your family, or just yourself, taken outside or by a window. Ask everyone in it if they're happy to be on the card.",
+    "Choose which day you celebrate and the two or three details your family actually does: kites, a bonfire, a doorstep pattern, a pot of sweet rice or sesame sweets.",
+    "Paste the main prompt with your photo and details. Write the greeting in your own words, in English, your family's language, or both.",
+    "Check every word on the picture, then send it in the family chat a day or two before, or post it on the day."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: family kite greeting",
+      "text": "Use my photo. Keep every person's face, hair, clothes and body exactly the same. Place us on a sunny rooftop or snowy backyard in mid-January, looking up at a sky full of bright paper kites in pink, yellow, green and orange, with long tails. Add warm late-afternoon light and a few kite strings in our hands. Keep it joyful and family-friendly. Leave clear space at the top for this greeting, spelled exactly as written: \"[YOUR GREETING, FOR EXAMPLE: HAPPY LOHRI FROM OUR FAMILY]\". Clean, easy-to-read letters. Vertical 4:5 shape. No logos and no other text."
+    },
+    {
+      "label": "Variation: bonfire evening",
+      "text": "Use my photo and keep everyone's faces and clothes exactly the same. Show us standing around a small, safe backyard bonfire on a cold clear evening in January, with snow on the ground, warm orange light on our faces and a dark blue sky. Add a little bowl of popcorn and sesame sweets on a table nearby. Cozy and happy, no smoke in our faces. Add this greeting at the bottom, spelled exactly: \"[YOUR GREETING]\". Vertical 4:5 shape, no logos."
+    },
+    {
+      "label": "Variation: doorstep pattern and sweet rice",
+      "text": "Make a festive greeting picture without people. Show a front doorstep on a crisp January morning with a large symmetrical pattern drawn in white rice flour, with dots, curves and small flower shapes, plus a few touches of colour powder. Beside it, a clay pot of sweet rice bubbling over, sugarcane stalks and a small bowl of sesame sweets. Soft morning sun and a little snow at the edges. Add this greeting in the clear space above, spelled exactly: \"[YOUR GREETING]\". Square shape, no logos."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "Make a warm festival greeting for my business, [TYPE OF BUSINESS] in [TOWN], for January 14 and 15. Show my real storefront or product from this photo [DESCRIBE IT], kept exactly the same, with a few bright paper kites in the sky above and a string of marigold-coloured garlands along the top. Add this message, spelled exactly: \"[YOUR MESSAGE, FOR EXAMPLE: WARM WISHES FOR LOHRI, PONGAL AND SANKRANTI]\". Only add real hours or offers I give you here: [YOUR REAL DETAILS]. Vertical 4:5 shape, no other logos."
+    }
+  ],
+  "tips": [
+    "Name the day your family celebrates. A greeting that says Lohri, Pongal or Sankranti feels more personal than a general one.",
+    "AI still misspells words, especially in languages other than English. If your greeting uses another script, add the text yourself in a free design app instead.",
+    "Skip gods, temples and religious symbols in the prompt unless you know exactly how your family wants them shown. Kites, sweets and harvest details are safe and cheerful.",
+    "If your kids fly kites, use cotton string and open spaces well away from power lines."
+  ],
+  "tags": ["lohri", "pongal", "sankranti", "family", "business"]
+}

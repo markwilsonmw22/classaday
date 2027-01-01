@@ -1,0 +1,40 @@
+{
+  "slug": "five-perfect-trios-list",
+  "title": "\"5 perfect trios\": three things that always go together, with a sneaky last line",
+  "published": "2027-01-01T00:41:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Claude", "Gemini", "Meta AI"],
+  "summary": "Let AI help you write five relatable trios from your own life, ending on a phrase split into three words. Then film a 12-second clip as each line pops up.",
+  "why": "Ramdam's TikTok trend page, dated December 29, 2026, lists \"5 perfect trios\" as a new format: you talk, eat or react to the camera while a numbered list of trios appears one line at a time, and the last trio is a phrase split word by word, like \"Do / not / disturb\". Ramdam also shows versions for fitness, productivity and small shops.",
+  "steps": [
+    "Jot down a few things from your real routine: your usual order, your go-to spots, your winter must-haves, your daily habits.",
+    "Paste the main prompt with your notes. Pick the five trios that sound most like you, and keep the split-phrase one for last.",
+    "Film about 12 seconds of yourself doing something ordinary: sipping a drink, eating, or just looking at the camera.",
+    "Add \"5 perfect trios\" as the title, then reveal one line about every 2 seconds. End on the punchline."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: your five trios",
+      "text": "Help me write a \"5 perfect trios\" list for a short video. Here's some of my real life: [YOUR ROUTINE, FAVOURITE FOODS, HOBBIES, WHERE YOU LIVE, A PET]. Write 10 trios so I can pick 5. Each trio is three short items joined with commas, like 'toque, mitts, scarf' or 'coffee, playlist, long walk'. They should feel true and a little funny. Then write 5 options for the final line: a common three-word phrase split into three items, like 'do, not, disturb' or 'see, you, tomorrow', that fits my life. No real people's names and no brand names."
+    },
+    {
+      "label": "Variation: Canadian winter edition",
+      "text": "Write 10 \"perfect trios\" about a Canadian winter, three short items each, joined with commas. Think of things like the boot tray, the car scraper, the long commute, hot drinks and snow days. Make them feel oddly specific and true. Then give me 5 split-phrase endings, three words that make a common saying, like 'stay, inside, today'. Keep it light and friendly. No brand names."
+    },
+    {
+      "label": "Variation: duo or family version",
+      "text": "Help me and [WHO: MY PARTNER / MY SISTER / MY ROOMMATE] write a \"5 perfect trios\" list about us. Here's what we always do together: [YOUR SHARED HABITS, SNACKS, SHOWS, RUNNING JOKES]. Write 8 trios from our life, three short items each, then 4 split-phrase endings of three words, like 'same, time, tomorrow'. Keep it warm and funny, and nothing that would embarrass either of us."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "Write a \"5 perfect trios\" list for my business, [TYPE OF BUSINESS] in [TOWN], for a short behind-the-scenes video. Use only things that are really part of our day: [YOUR REAL TOOLS, PRODUCTS, STEPS]. Write 8 trios, three short items each, like 'tape, box, label' or 'order, packed, shipped'. Then give 4 split-phrase endings of three words, like 'see, you, soon' or 'open, all, week', only if they're true for us. No prices, offers or claims I didn't give you."
+    }
+  ],
+  "tips": [
+    "Keep every line short. Viewers get about 2 seconds to read each one.",
+    "The last line is the laugh. Save the split phrase for number 5 and make the pause before it a little longer.",
+    "True beats clever. A trio people recognize from their own kitchen gets more comments than a joke that tries too hard.",
+    "Put the list in big text near the middle of the screen, away from the buttons on the side and the caption at the bottom."
+  ],
+  "tags": ["text", "tiktok", "list", "funny", "business"]
+}

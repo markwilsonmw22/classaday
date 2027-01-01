@@ -1,0 +1,40 @@
+{
+  "slug": "one-you-four-seasons-carousel",
+  "title": "One you, four seasons: the same pose in winter, spring, summer and fall",
+  "published": "2027-01-01T00:40:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "Meta AI"],
+  "summary": "Start from one full-length photo and get four matching pictures of you, one for each season, same spot and same pose. Post them as a five-slide carousel.",
+  "why": "Ramdam's TikTok trend page, dated December 29, 2026, lists \"1 girl 4 seasons\" as a new photo carousel: slide 1 is a full-length shot with a small title, and slides 2 to 5 show the same person styled for each season, with the backdrop and pose kept the same. Our \"how I've looked throughout the year\" pack uses your real photos month by month; this one builds all four seasons from a single picture.",
+  "steps": [
+    "Pick one clear full-length photo of yourself, standing, with some background showing. A porch, a park path or a plain street corner works well.",
+    "Paste the main prompt with your photo. Ask for one season at a time, and say \"same face, same pose, same spot\" every time.",
+    "Put the slides in order: your original (or your favourite) first with the small title, then the four seasons. Add a one-word label to each.",
+    "Post it as a photo carousel, not a video, with a short caption asking which season is yours."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: one season at a time",
+      "text": "Use my photo as the base. Keep my face, hair, body shape and pose exactly the same, and keep the camera angle and the place the same. Change only the season to [WINTER / SPRING / SUMMER / FALL]. Dress me in a simple outfit that suits that season and my own style [DESCRIBE YOUR STYLE IN A FEW WORDS]. Change the light, the trees, the ground and the sky to match: fresh snow and soft grey light for winter, new green leaves and light rain for spring, bright sun and full trees for summer, orange and red leaves on the ground for fall. Full-length, vertical 4:5 shape, natural photo look, no text, no logos."
+    },
+    {
+      "label": "Cover slide with the title",
+      "text": "Make a cover slide from my photo for a carousel called \"1 me, 4 seasons\". Keep me exactly as I am in the photo, full-length, in the centre. Split the background softly into four wedges behind me: snow, spring blossoms, summer sun and fall leaves, blending into each other. Put the words \"1 me, 4 seasons\" small at the bottom in clean white letters. Vertical 4:5 shape. Spell the words exactly as written. No other text, no logos."
+    },
+    {
+      "label": "Variation: your pet, four seasons",
+      "text": "Use this photo of my pet. Keep its face, markings, size and pose exactly the same, in the same spot. Make four versions, one per season: a snug knit sweater in the snow for winter, a little raincoat by puddles for spring, a sun hat on green grass for summer, and a scarf in a pile of fall leaves. Keep the camera angle the same in all four so they line up as a carousel. Natural photo look, vertical 4:5 shape, no text."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "Use this photo of my product or shop shelf: [DESCRIBE IT]. Keep the product exactly the same: shape, colours and any label I already have. Keep the same angle and framing. Make four versions, one per season, by changing only the props and the light around it: winter with a wool blanket and snow outside the window, spring with fresh flowers, summer with bright sun and a cold drink, fall with leaves and a warm mug. Vertical 4:5 shape, clean photo look, no added text or logos. Only show items I really sell."
+    }
+  ],
+  "tips": [
+    "Consistency is the whole trick. If one season changes your face or pose too much, redo just that slide and repeat \"same face, same pose, same spot\".",
+    "A Canadian twist lands well: real snowbanks for winter, a slushy spring sidewalk, a dock for summer, a maple tree for fall.",
+    "Say on the post that the seasons were made with AI, so no one thinks you shot it all year.",
+    "Only use photos of other people if they've agreed, and ask before you post them."
+  ],
+  "tags": ["carousel", "seasons", "portrait", "pets", "business"]
+}
