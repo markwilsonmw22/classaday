@@ -1,0 +1,40 @@
+{
+  "slug": "upside-down-city-meets-yours",
+  "title": "Two worlds meet: an upside-down city drifts down from the sky, and you toast yourself",
+  "published": "2027-01-02T06:55:00Z",
+  "kind": "video",
+  "tools": ["Higgsfield", "Kling", "Veo", "ChatGPT"],
+  "summary": "Turn one selfie into a calm, giant-scale AI shot: a second, upside-down city lowers from the sky over your street, and the other you raises a glass.",
+  "why": "Creators on Higgsfield's community blog posted guides for this upside-down sky city format between December 24, 2026 and January 1, 2027, including a December 27 version where two of you toast as the worlds close in. A January 2, 2027 roundup traces a still-photo version made in ChatGPT to December 22 and says the idea comes from a superhero movie out in December.",
+  "steps": [
+    "Pick a clear photo of yourself from the waist up or full body, in good light, with your face easy to see.",
+    "For a still picture, put the photo into ChatGPT or Gemini with the photo prompt. For a video, use image to video in Higgsfield, Kling or Veo with the main prompt.",
+    "If the scene looks scary or messy, add \"calm, slow, peaceful, no damage\" and try again. Keep the take where your face still looks like you.",
+    "Post it with a caption like \"2026 me, meet 2027 me\", and say it was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the other you",
+      "text": "Animate my photo. I stand on a flat city rooftop at dusk, holding a glass of sparkling juice. Above me, a whole second city hangs upside down in the sky, its towers pointing down toward mine, lit with warm windows. It lowers slowly and gently. On a rooftop in the upside-down city, a second version of me, wearing a winter coat, stands upside down and raises a glass too. The two rooftops drift closer until our glasses touch in the middle, and soft fireworks open between the two cities. Keep my face, hair and clothes exactly like the photo. Calm and peaceful, no damage, no crowds. Slow camera tilt from me up to the sky city, one continuous shot, about 10 seconds. No text, no logos."
+    },
+    {
+      "label": "Variation: a still photo",
+      "text": "Edit my photo into a wide, cinematic picture. I stand in the middle of a quiet street at blue hour, looking up. The sky is filled by a second city hanging upside down, its tallest towers almost touching the rooftops around me. Fog drifts between the two cities and warm lights glow in both. Keep my face, hair and clothes exactly like the photo, and make me small in the frame to show the huge scale. Realistic lighting, tall vertical format. No text, no logos."
+    },
+    {
+      "label": "Variation: your hometown in winter",
+      "text": "Animate my photo. I sit on a park bench on a snowy Canadian street at night. Above me, an upside-down copy of the same street hangs in the sky in full summer, with green trees and warm sunlight. Snow falls up here; leaves drift down from up there. The summer street slowly lowers until a single leaf lands on my knee, and I look up and smile. Keep my face and clothes exactly like the photo. Gentle and dreamy, no damage. One steady shot, about 8 seconds. No text."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "Animate my photo of me standing in front of my shop. Above the street, an upside-down copy of my shop hangs in the sky, with its sign area left blank and its windows glowing. The upside-down shop lowers slowly, its door opens, and a wrapped gift floats down from it into my hands. I smile and hold it up to the camera. Keep my face, clothes and my real shopfront exactly like the photo. Calm, warm evening light, steady camera, about 10 seconds. Leave empty sky at the top for a caption. No logos, no text."
+    }
+  ],
+  "tips": [
+    "Describe the upside-down city in plain words. Naming a movie or its heroes can get your prompt blocked, and it isn't needed.",
+    "Say \"slow\", \"gentle\" and \"no damage\". Without them, many tools add falling debris and panic.",
+    "For the two-of-you version, say exactly what the second you wears so the AI can tell you apart.",
+    "Only use photos of people who have said yes, and say in your caption that it was made with AI."
+  ],
+  "tags": ["image-to-video", "cinematic", "new-year", "higgsfield", "business"]
+}
