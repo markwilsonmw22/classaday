@@ -1,0 +1,40 @@
+{
+  "slug": "nine-poses-one-selfie-doodle-grid",
+  "title": "Nine poses, one selfie: a 3×3 photo grid with pastel doodle borders",
+  "published": "2027-01-02T18:55:00Z",
+  "kind": "image",
+  "tools": ["Meta AI", "ChatGPT", "Gemini"],
+  "summary": "Turn one clear selfie into nine cute poses in a single 3×3 grid, with bright backgrounds and hand-drawn pastel doodles around each square.",
+  "why": "A December 31, 2026 article in The Sunday Guardian reports a new Instagram photo trend: one photo turned into a 3×3 collage of the same person in nine poses, with colourful backgrounds and pastel doodle borders. It says people make it with a Stories effect where it's available, or by asking Meta AI.",
+  "steps": [
+    "Pick one clear, well-lit photo of yourself facing the camera, with your face and hair easy to see.",
+    "Upload it to Meta AI, ChatGPT or Gemini and paste the main prompt. Change the background colour or the poses if you like.",
+    "Check all nine squares. If a face drifts or a hand looks odd, ask it to redo only that square and keep the rest.",
+    "Post it as a Story or a single post, and say it was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: nine cute poses",
+      "text": "Use my photo to make one square image split into a 3×3 grid of nine photos of me. Keep my face, hair, skin tone and outfit exactly the same in every square. Give me a different pose or expression in each one: big smile, wink, peace sign, chin on my hand, looking over my shoulder, surprised face, laughing with eyes closed, blowing a kiss, and a calm look straight at the camera. Use a warm mustard-yellow background behind me in every square. Around each square, draw a thin pastel pink border with little hand-drawn doodles: hearts, stars, sparkles and tiny flowers. Bright, soft, cheerful light. No text, no logos."
+    },
+    {
+      "label": "Variation: a winter grid",
+      "text": "Use my photo to make a 3×3 grid of nine photos of me, all in the same cosy winter look: a knit hat, a scarf and mittens. Keep my face and hair exactly like the photo. Nine different moments: catching a snowflake on my tongue, holding a mug of hot chocolate, peeking out from my scarf, waving, laughing, blowing on my hands, making a snow angel from above, holding up a snowball, and a calm smile. Pale icy-blue background in every square. Thin white borders with doodled snowflakes, little stars and steam swirls. No text, no logos."
+    },
+    {
+      "label": "Variation: you and your pet",
+      "text": "Use my two photos, one of me and one of my pet, to make a 3×3 grid of nine photos of us together. Keep my face and my pet's markings exactly like the photos. Nine poses: cheek to cheek, my pet on my lap, both looking up, my pet licking my nose, both sleepy, a high five with a paw, both tilting our heads, me laughing while my pet looks away, and a calm shot straight at the camera. Soft mint-green background. Pastel yellow borders with doodled paw prints, hearts and bones. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "Use my photo of me holding one of my products to make a 3×3 grid of nine photos. Keep my face, my clothes and the product exactly like the photo, including its real shape and colours. Nine poses: holding it up, pointing at it, hugging it, showing it close to the camera, using it, a surprised face beside it, a wink, a thumbs up, and a calm smile. Plain warm peach background in every square. Thin pastel lilac borders with small doodled sparkles and arrows. Leave no text on the product and add no logos."
+    }
+  ],
+  "tips": [
+    "One sharp, front-facing photo works best. Sunglasses, hats and busy backgrounds make the nine faces drift apart.",
+    "Say \"keep my face exactly the same in every square\". Without it, some squares can look like a different person.",
+    "Pick one background colour and one border colour. Mixing many colours makes the grid look messy.",
+    "Only use photos of people who have said yes, and say in your caption that it was made with AI."
+  ],
+  "tags": ["selfie", "collage", "instagram", "pets", "business"]
+}
