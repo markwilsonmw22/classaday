@@ -1,0 +1,40 @@
+{
+  "slug": "dance-off-with-a-gorilla",
+  "title": "Dance-off with a gorilla: you, a silverback and a heart meter that can't decide",
+  "published": "2027-01-02T00:45:00Z",
+  "kind": "video",
+  "tools": ["Kling", "Veo", "Higgsfield", "CapCut"],
+  "summary": "Turn one full-body photo into a short AI clip of you dancing face to face with a big, friendly silverback while a heart meter fills and drains above you.",
+  "why": "An explainer published December 26, 2026 traces this one-photo format to an AI video template shared on TikTok on December 24 and says creators in several countries picked it up within days. TrendRundown's tracker listed the AI gorilla dance trend on December 29, 2026.",
+  "steps": [
+    "Pick a clear, full-body photo of yourself standing, with your arms and feet in the frame.",
+    "Put the photo into Kling, Veo or Higgsfield (image to video) and paste the main prompt. Or use an AI dance template in CapCut if one is offered.",
+    "If the gorilla looks scary, add \"gentle, playful, goofy\" and try again. Pick the take where your face still looks like you.",
+    "Post it with a caption like \"he won\" or \"tie game\", and say the clip was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the dance-off",
+      "text": "Animate my photo. I stand in an empty room with bare concrete walls and warm, golden light. A huge, friendly silverback gorilla faces me about two steps away. We take turns dancing: I do a simple bounce and shoulder shimmy, then the gorilla copies me with big, goofy moves, then we dance at the same time. A glowing pink heart meter floats above us, filling up when we match and draining when we don't. Keep my face, hair, body and clothes exactly like the photo. One continuous shot, steady camera at chest height, about 10 seconds. Playful, not scary. No text, no logos."
+    },
+    {
+      "label": "Variation: the gorilla wins",
+      "text": "Animate my photo. Same empty concrete room with warm light. I start a confident dance move, then a big friendly silverback gorilla answers with a smooth spin and a slow, proud chest pat. I stop, stare at the camera with a deadpan face, and clap for the gorilla. A pink heart meter above the gorilla fills all the way and sparkles. Keep my face, hair and clothes exactly like the photo. One steady shot, about 8 seconds. Funny and gentle. No text."
+    },
+    {
+      "label": "Variation: your pet joins in",
+      "text": "Animate my photo of my pet. My pet sits in an empty room with warm light, facing a large, gentle silverback gorilla that sits down to its level. The gorilla sways side to side, and my pet bobs its head along with it. A small pink heart meter above them fills up slowly. Keep my pet's face, fur colour and markings exactly like the photo. Soft and cute, nothing scary. One steady shot, about 8 seconds. No text."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "Animate my photo of me in my shop or studio. A big, friendly silverback gorilla in a matching staff apron appears beside the counter, and we do a short, goofy dance-off between the shelves. A pink heart meter above us fills up when we finally dance in sync, then we both point at the empty space on the right side of the frame for a caption. Keep my face, clothes and my real shop exactly like the photo. Warm light, steady camera, about 10 seconds. No logos, no text."
+    }
+  ],
+  "tips": [
+    "Full-body photos work best. If your feet are cut off, the AI invents legs that can look odd.",
+    "Keep your own moves simple in the prompt. Big flips and spins tend to warp your face.",
+    "Add a trending song in the app after the clip is made, not in the prompt.",
+    "Only use photos of people who have said yes, and say in your caption that the clip was made with AI."
+  ],
+  "tags": ["dance", "animals", "video", "funny", "business"]
+}

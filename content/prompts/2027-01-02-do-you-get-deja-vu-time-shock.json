@@ -1,0 +1,40 @@
+{
+  "slug": "do-you-get-deja-vu-time-shock",
+  "title": "\"Do you get deja vu?\": the time-shock captions that make 2017 feel like last week",
+  "published": "2027-01-02T00:46:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "A close-up lip-sync asking \"do you get deja vu?\" with a caption that hits hard, like a year or a memory that's older than it feels. AI helps you write yours.",
+  "why": "TrendRundown's TikTok tracker ranked the \"do you get deja vu?\" lip-sync No. 2 on January 1, 2027. An explainer citing trend tracker Virlo says the first posts appeared December 29, 2026 and that it counted 81 videos on TikTok and Instagram by January 1, with about 29 million views combined.",
+  "steps": [
+    "Film a simple close-up of yourself mouthing \"do you get deja vu?\" to the trending sound. Nothing else needs to happen on screen.",
+    "Paste the main prompt into ChatGPT, Gemini or Claude to get time-shock caption ideas that fit your life.",
+    "Put your favourite line on screen as text, big and centred, for the whole clip.",
+    "Post it and invite people to share their own \"that was how long ago?\" moment in the comments."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: your time-shock captions",
+      "text": "I'm making a 'do you get deja vu?' video. The joke is an on-screen caption about time that makes people feel old, like a memory that feels recent but was years ago. It's now January 2027. Here's a bit about me: [YOUR BIRTH YEAR OR AGE RANGE, WHERE YOU GREW UP, A FEW THINGS YOU REMEMBER FROM SCHOOL OR YOUR TEENS]. Write 10 short captions, each under 15 words, like 'when you realize 2017 was ten years ago' or 'when the kids you babysat are now driving'. Only use math that is true for 2027. Keep it warm and funny, not mean. No real people or brand names."
+    },
+    {
+      "label": "Variation: Canadian edition",
+      "text": "Write 8 'do you get deja vu?' time-shock captions for people who grew up in Canada. Each caption is under 15 words and points to something everyday that feels recent but isn't, like old-school snow days, the first smartphone in your class or a hometown store that closed. It's now January 2027, so check every number of years. No real people, brands, shows or songs. Friendly and nostalgic."
+    },
+    {
+      "label": "Variation: for parents",
+      "text": "Write 8 'do you get deja vu?' captions for a parent, under 15 words each, about how fast kids grow. Base them on my real details: [YOUR CHILD'S CURRENT GRADE OR STAGE, A FEW MILESTONES YOU REMEMBER]. Example style: 'when the baby who couldn't sleep now asks for the car keys'. Don't include my child's name, school or age in years. Sweet and funny."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "Write 6 'do you get deja vu?' captions for my business to post with a short lip-sync video. We are a [TYPE OF BUSINESS] in [TOWN] and opened in [YEAR]. The joke is how fast time goes, for example 'when our first regular now brings their own kids in' or 'when you realize we've been making this recipe since [YEAR]'. It's January 2027, so do the math right. Only use facts I give you here: [YOUR REAL STORIES]. Don't invent customer numbers or milestones."
+    }
+  ],
+  "tips": [
+    "Check the math. A caption that gets the number of years wrong ruins the joke, so count from 2027.",
+    "Keep the video plain. The caption does all the work, so use a close-up and steady light.",
+    "Big, high-contrast text in the middle of the screen is easier to read than a small caption at the bottom.",
+    "The trending sound is an original audio clip, so use it from inside the app rather than downloading it."
+  ],
+  "tags": ["text", "nostalgia", "lip-sync", "tiktok", "business"]
+}

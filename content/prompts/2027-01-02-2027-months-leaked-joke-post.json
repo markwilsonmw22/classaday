@@ -1,0 +1,40 @@
+{
+  "slug": "2027-months-leaked-joke-post",
+  "title": "\"2027 months (LEAKED)\": the silliest breaking news post of the year, made your own",
+  "published": "2027-01-02T00:47:00Z",
+  "kind": "text",
+  "tools": ["ChatGPT", "Gemini", "Claude"],
+  "summary": "The joke post that \"leaks\" the months of 2027 (January to December). AI helps you write your own obviously-silly leak about your life, pet or shop.",
+  "why": "An explainer published December 31, 2026 traces the \"2027 months (LEAKED)\" joke on X to December 24, with copies through December 30 and one version at about 2.7 million views. TrendRundown listed it on January 1, 2027, and copies also showed up on Threads and YouTube Shorts.",
+  "steps": [
+    "Decide what your \"leak\" is about: something everyone already knows, like the months, your pet's daily routine or your shop's opening hours.",
+    "Paste the main prompt into ChatGPT, Gemini or Claude and pick the version that makes you laugh.",
+    "Post it as plain text, or use the design prompt to make a dramatic \"breaking\" graphic.",
+    "Reply to comments in character, like a very serious news anchor with nothing to report."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: your own obvious leak",
+      "text": "Write a joke social media post in the style of the '2027 months (LEAKED)' meme. The joke: a dramatic 'leak' that reveals something everyone already knows. My topic: [FOR EXAMPLE MY MORNING ROUTINE, MY CAT'S SCHEDULE, MY FAMILY'S WEEKEND PLANS]. Start with a short dramatic headline and two siren emoji, then the 'leaked' list, then one dry closing line like 'You heard it here first.' Give me 3 versions: one very short, one with fake-serious 'sources say' lines, one with a twist at the end. Keep it kind and obviously silly. No real people, brands or real news events."
+    },
+    {
+      "label": "Variation: your pet's 2027 schedule (LEAKED)",
+      "text": "Write a 'LEAKED' joke post revealing my pet's 2027 schedule, which is exactly the same every single day. My pet: [TYPE OF PET, NAME, 3 TO 5 THINGS IT DOES DAILY]. Dramatic headline with siren emoji, a short list of 'leaked' plans, then a deadpan line like 'Insiders expect the same for 2028.' Under 60 words. Funny and affectionate."
+    },
+    {
+      "label": "Design prompt: the breaking graphic",
+      "text": "Make a square graphic styled like a dramatic breaking-news banner, but clearly a joke. Bold red and white bar across the top that says 'LEAKED' with two siren icons. Below it, on a plain dark background, this text in big white letters, spelled exactly as written: [PASTE YOUR LEAKED LIST]. At the bottom in small letters: 'a joke, obviously'. No real channel names, no logos, no photos of real people."
+    },
+    {
+      "label": "Variation for a small business",
+      "text": "Write a 'LEAKED' joke post for my business, a [TYPE OF BUSINESS] in [TOWN]. The 'leak' is something customers already know or can easily find, like our regular opening hours, our most popular item or that we'll still have the same friendly staff. Use only these real details: [YOUR HOURS, BEST-SELLER, A FUN FACT]. Dramatic headline with siren emoji, the 'leaked' info, then a dry closing line and a friendly invite to drop by. Under 70 words. Don't invent sales, discounts or announcements we haven't made."
+    }
+  ],
+  "tips": [
+    "The joke only works when the leak is something everyone already knows. Never use a \"leak\" format for anything that could be mistaken for real news.",
+    "Don't \"leak\" anything about other people, even as a joke, unless they're in on it.",
+    "Shorter is funnier. The original is just a headline and twelve words.",
+    "For a business, keep the facts true: real hours, real products, no made-up deals."
+  ],
+  "tags": ["text", "meme", "new-year", "funny", "business"]
+}
