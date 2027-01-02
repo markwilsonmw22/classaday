@@ -1,0 +1,40 @@
+{
+  "slug": "lucky-seven-2027-is-my-year",
+  "title": "\"2027 is my year\": seven is lucky, so here are my seven wishes",
+  "published": "2027-01-02T12:37:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Veo"],
+  "summary": "Seven is a lucky number, so 2027 is your year. Make a night-sky photo, a seven-wish carousel or a lantern clip that ends on a glowing 7.",
+  "why": "Virlo's trend tracker, checked January 2, 2027, lists a new \"2027, I swear it's going to be my year\" format: 263 creators posted it in the week before, none the week earlier, across 321 videos with 70.6M views. People post their goals over a new Spanish song called \"Siete\" (seven), which says 2027 will be lucky because of the seven. Our six-seven countdown pack was a number joke; this one is about wishes.",
+  "steps": [
+    "Write down up to seven short wishes for 2027. Three or four words each is best, like \"learn to skate\" or \"visit my cousins\".",
+    "Pick a format: the night-sky photo from your own picture, the seven-wish carousel, or the lantern video. Paste the prompt into ChatGPT or Gemini and swap in your words.",
+    "Check that every number and word is spelled right. If the 7 looks odd, ask for \"one big, simple number 7\" and try again.",
+    "Add the trending seven song in the app, put your wishes on screen, and say in the caption that the picture was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: seven shooting stars",
+      "text": "Edit my photo into a tall 9:16 picture. I stand on a snowy hill at night, looking up with a small smile. Above me, seven bright shooting stars cross the deep blue sky, and their glowing trails join to draw one big, simple number 7. Below it, the year \"2027\" glows softly in thin gold light, like it is written in the stars. Keep my face, hair and clothes exactly like the photo. Calm, hopeful mood, gentle moonlight on the snow, realistic lighting. No other text, no logos."
+    },
+    {
+      "label": "Variation: my seven wishes carousel",
+      "text": "Make a set of 8 square images in the same style, to post as a carousel. Image 1: a big hand-painted number 7 on cream paper with \"2027 is my year\" written underneath in neat brush letters. Images 2 to 8: one wish each, painted on the same cream paper with a small star in the corner and the number of the wish at the top. The wishes are: 1 \"[wish 1]\", 2 \"[wish 2]\", 3 \"[wish 3]\", 4 \"[wish 4]\", 5 \"[wish 5]\", 6 \"[wish 6]\", 7 \"[wish 7]\". Soft watercolour, warm gold and deep blue only, lots of empty space, every word spelled exactly as written."
+    },
+    {
+      "label": "Variation: seven lanterns (image-to-video)",
+      "text": "Animate my photo. I stand by a frozen lake at dusk holding a paper lantern. I let it go, and six more glowing lanterns rise from behind me, one at a time, until there are seven. High in the sky, the seven lanterns drift into the shape of a big number 7, and I look up and laugh. Keep my face, hair and clothes exactly like the photo. Slow, peaceful, warm light against blue snow. Vertical 9:16, one steady shot, about 10 seconds. No text, no logos."
+    },
+    {
+      "label": "Variation for a small business: seven things coming in 2027",
+      "text": "A tall 4:5 photo of a neat flat lay on a clean wooden counter in my [type of business, for example bakery, salon or craft studio]. Seven small kraft paper tags are laid out in a gentle curve, each tied with string and numbered 1 to 7. Each tag has one short line in neat handwriting: \"[plan 1]\", \"[plan 2]\", \"[plan 3]\", \"[plan 4]\", \"[plan 5]\", \"[plan 6]\", \"[plan 7]\". In the middle sits a big wooden number 7. Bright, soft morning light, a few real items from my work around the edges. Leave plain space at the top for my own caption. Every word spelled exactly as written. No logos, no other text."
+    }
+  ],
+  "tips": [
+    "Keep the wishes about you and the people you love, like trips, skills and habits. Goals you can picture make better slides.",
+    "Seven short wishes fit a carousel. If you have fewer, fill the last slides with \"and more\".",
+    "Add the song inside TikTok or Instagram. The AI picture has no sound, and the app keeps the music legal.",
+    "Only use photos of people who have said yes, and say in your caption that it was made with AI."
+  ],
+  "tags": ["new-year", "2027", "wishes", "carousel", "business"]
+}

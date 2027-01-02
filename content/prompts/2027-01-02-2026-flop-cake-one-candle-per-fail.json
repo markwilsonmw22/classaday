@@ -1,0 +1,40 @@
+{
+  "slug": "2026-flop-cake-one-candle-per-fail",
+  "title": "The 2026 flop cake: one candle for every plan that went wrong",
+  "published": "2027-01-02T12:37:00Z",
+  "kind": "image",
+  "tools": ["ChatGPT", "Gemini", "Kling", "Veo"],
+  "summary": "Laugh at your year: make a lopsided cake with a little flag for each 2026 fail, then light the candles one flop at a time.",
+  "why": "Later's Instagram Reels trend list, updated January 1, 2027, adds \"flop cake\": a year-end recap where creators light a candle on a cake for each fail or plan that went wrong in 2026. It is the funny flip side of the 2026 accomplishment cake we posted in December, which put your wins on a cake.",
+  "steps": [
+    "Write down four to eight small, funny flops from your year. Keep them light and about you, like \"gym, 3 visits\" or \"sourdough starter, RIP\".",
+    "Paste the main prompt into ChatGPT or Gemini and swap in your flops. Check every flag's spelling and ask it to fix any word that came out wrong.",
+    "Want it to move? Upload the picture to an image-to-video tool with the candle prompt. Set vertical 9:16.",
+    "Post it with a caption like \"My 2026 flop cake\" and read each flop out loud or put one per cut. Say it was made with AI."
+  ],
+  "prompts": [
+    {
+      "label": "Main prompt: the flop cake",
+      "text": "A vertical 4:5 photo of a homemade round cake on a kitchen counter. It is a little lopsided, the icing is uneven and one side has slumped, and a few sprinkles have missed the cake. Stuck in the top are six small paper flags on toothpicks, each with one short handwritten flop: \"[flop 1]\", \"[flop 2]\", \"[flop 3]\", \"[flop 4]\", \"[flop 5]\", \"[flop 6]\". Thin, slightly crooked candles stand between the flags. Neat handwriting in black marker, every word spelled exactly as written. Warm, cosy kitchen light, shot a little from above so all flags are easy to read. Funny and kind, like a real phone photo. No other text."
+    },
+    {
+      "label": "Variation: light it up, one flop at a time (image-to-video)",
+      "text": "Vertical 9:16 video, about 10 seconds, starting from my photo of the lopsided cake with paper flags. A hand comes in with a long match and lights the candles one by one. Each time a candle lights, its flag gives a tiny droop. When the last candle is lit, the whole cake slowly leans a little further to one side, then stops. The camera pushes in gently. Keep every flag and its writing exactly as in the photo. Warm and playful, no faces, no extra text."
+    },
+    {
+      "label": "Variation: flops on the front, one win on top",
+      "text": "A vertical 4:5 photo of a wobbly two-layer homemade cake on a plate. Around the side, piped in slightly messy blue icing, are short flops from my year: \"[flop 1]\", \"[flop 2]\", \"[flop 3]\". On the very top stands one single tall gold candle, lit, with a small flag that says \"[one thing that went right]\". Kitchen window light, a little flour on the counter. Every word spelled exactly as written. Hopeful and funny. No other text."
+    },
+    {
+      "label": "Variation for a small business: the flops behind the scenes",
+      "text": "A vertical 4:5 photo of a slightly wonky cake on the counter of my [type of business, for example café, studio or shop], the space softly blurred behind it. Small paper flags on top share honest, light-hearted behind-the-scenes flops from the year: \"[for example: printer jam on launch day]\", \"[the sign we hung upside down]\", \"[30 cookies, 2 customers]\", \"[the Wi-Fi in June]\". Lit candles stand between them. Neat handwriting, every word spelled exactly as written. Leave plain space at the bottom for my own text, like \"thanks for sticking with us\". No logos, no other text."
+    }
+  ],
+  "tips": [
+    "Keep the flops small and funny. Skip anything about money, health or other people, and never poke fun at someone else.",
+    "Ask for the cake to be \"a little lopsided, homemade\". A perfect bakery cake loses the joke.",
+    "Five or six flags is the sweet spot. More than eight and the words get too small to read.",
+    "Post it next to your accomplishment cake if you made one: flops on one side, wins on the other."
+  ],
+  "tags": ["year-in-review", "cake", "funny", "image-to-video", "business"]
+}
